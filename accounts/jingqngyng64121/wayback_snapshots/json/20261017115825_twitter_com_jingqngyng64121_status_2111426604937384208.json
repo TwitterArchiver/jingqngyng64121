@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2111426604937384208",
+    "created_at": "2026-10-17T11:58:25.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T12:58:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111426604937384208"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2092517131552423936",
+          "start": 3,
+          "username": "MT7276"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111426604937384208",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111294491315589476",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MT7276: 你是做不了杀手的，因为你蹲下膝盖会响，起来眼前发黑，爬楼梯需要扶栏杆，狙击老花眼，腰间盘突出拖不了重物，一紧张手心就出汗拿不住刀，犯罪现场全是你掉的头发，不认识路找不到车停哪的，掏出手机看一眼时间顺手刷起了视频，这些都是次要的啊，最主要的是目标照片一烧掉…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2111426604937384208",
+        "created_at": "2026-10-17T11:58:25.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T12:58:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111426604937384208"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2092517131552423936",
+              "start": 3,
+              "username": "MT7276"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111426604937384208",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111294491315589476",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MT7276: 你是做不了杀手的，因为你蹲下膝盖会响，起来眼前发黑，爬楼梯需要扶栏杆，狙击老花眼，腰间盘突出拖不了重物，一紧张手心就出汗拿不住刀，犯罪现场全是你掉的头发，不认识路找不到车停哪的，掏出手机看一眼时间顺手刷起了视频，这些都是次要的啊，最主要的是目标照片一烧掉…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2092517131552423936",
+        "conversation_id": "2111294491315589476",
+        "created_at": "2026-10-17T03:13:27.000Z",
+        "display_text_range": [
+          0,
+          136
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T04:13:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111294491315589476"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111294491315589476",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 356,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "你是做不了杀手的，因为你蹲下膝盖会响，起来眼前发黑，爬楼梯需要扶栏杆，狙击老花眼，腰间盘突出拖不了重物，一紧张手心就出汗拿不住刀，犯罪现场全是你掉的头发，不认识路找不到车停哪的，掏出手机看一眼时间顺手刷起了视频，这些都是次要的啊，最主要的是目标照片一烧掉你就不记得长啥样了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2111426604937384208",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 795,
+          "following_count": 568,
+          "like_count": 11554,
+          "listed_count": 0,
+          "media_count": 79,
+          "tweet_count": 2601
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-26T07:43:46.000Z",
+        "description": "友所有人\n会回fo同类喵💊😺👻\n简介施工中\nhttps://t.co/6gBhlfU4Bv",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/mt17276",
+                "end": 45,
+                "expanded_url": "https://ngl.link/mt17276",
+                "start": 22,
+                "url": "https://t.co/6gBhlfU4Bv"
+              }
+            ]
+          }
+        },
+        "id": "2092517131552423936",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111422449283936543",
+        "name": "MT",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092519007610118145/cevOQhIq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 332,
+          "following_count": 397,
+          "like_count": 10806,
+          "listed_count": 1,
+          "media_count": 71,
+          "tweet_count": 1518
+        },
+        "url": "",
+        "username": "MT7276",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

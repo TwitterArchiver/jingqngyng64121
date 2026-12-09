@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111301016666955776"
+      ],
+      "media_source_tweet_id": [
+        "2111301024820674680"
+      ]
+    },
+    "author_id": "1992506703678705664",
+    "conversation_id": "2111427666264076298",
+    "created_at": "2026-10-17T12:02:38.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T13:02:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111427666264076298"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2040709566623866880",
+          "start": 3,
+          "username": "umi8766"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/et3rUJ0ILt",
+          "end": 47,
+          "expanded_url": "https://x.com/umi8766/status/2111301024820674680/photo/1",
+          "media_key": "3_2111301016666955776",
+          "start": 24,
+          "url": "https://t.co/et3rUJ0ILt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111427666264076298",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2111301016666955776"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 281
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111301024820674680",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @umi8766: 糊糊的很安心 ᗜ𖥦ᗜ https://t.co/et3rUJ0ILt"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2111301016666955776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUzZFqha4AAvjgd.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111301016666955776"
+          ],
+          "media_source_tweet_id": [
+            "2111301024820674680"
+          ]
+        },
+        "author_id": "1992506703678705664",
+        "conversation_id": "2111427666264076298",
+        "created_at": "2026-10-17T12:02:38.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T13:02:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111427666264076298"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2040709566623866880",
+              "start": 3,
+              "username": "umi8766"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/et3rUJ0ILt",
+              "end": 47,
+              "expanded_url": "https://x.com/umi8766/status/2111301024820674680/photo/1",
+              "media_key": "3_2111301016666955776",
+              "start": 24,
+              "url": "https://t.co/et3rUJ0ILt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111427666264076298",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111301016666955776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 281
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111301024820674680",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @umi8766: 糊糊的很安心 ᗜ𖥦ᗜ https://t.co/et3rUJ0ILt"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111301016666955776"
+          ]
+        },
+        "author_id": "2040709566623866880",
+        "conversation_id": "2111301024820674680",
+        "created_at": "2026-10-17T03:39:25.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T04:39:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111301024820674680"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/et3rUJ0ILt",
+              "end": 34,
+              "expanded_url": "https://x.com/umi8766/status/2111301024820674680/photo/1",
+              "media_key": "3_2111301016666955776",
+              "start": 11,
+              "url": "https://t.co/et3rUJ0ILt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111301024820674680",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111301016666955776"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 987,
+          "impression_count": 57373,
+          "like_count": 7979,
+          "quote_count": 5,
+          "reply_count": 40,
+          "retweet_count": 281
+        },
+        "reply_settings": "everyone",
+        "text": "糊糊的很安心 ᗜ𖥦ᗜ https://t.co/et3rUJ0ILt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2111427666264076298",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 795,
+          "following_count": 568,
+          "like_count": 11580,
+          "listed_count": 0,
+          "media_count": 79,
+          "tweet_count": 2606
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-05T08:35:47.000Z",
+        "description": "我一直真心為妳",
+        "id": "2040709566623866880",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111303278646718783",
+        "name": "‎支原體",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040709566623866880/1775424740",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110769361829154817/eF09m0jr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 361,
+          "following_count": 1,
+          "like_count": 731,
+          "listed_count": 1,
+          "media_count": 2,
+          "tweet_count": 6
+        },
+        "url": "",
+        "username": "umi8766",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

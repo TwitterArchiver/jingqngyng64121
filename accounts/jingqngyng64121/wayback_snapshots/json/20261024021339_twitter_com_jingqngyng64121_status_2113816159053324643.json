@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2113816159053324643",
+    "created_at": "2026-10-24T02:13:39.000Z",
+    "display_text_range": [
+      0,
+      82
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T03:13:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113816159053324643"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1354794252790718466",
+          "start": 3,
+          "username": "yama23063121"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113816159053324643",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113465195171557431",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yama23063121: 今日霜降，秋天的最后一次回眸，马上就要入冬啦，\n在这里抽3位小宝宝每人20r【奶茶钱】呀～\n限粉丝领取，点赞评论哦，今晚十点开奖"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2113816159053324643",
+        "created_at": "2026-10-24T02:13:39.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T03:13:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113816159053324643"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1354794252790718466",
+              "start": 3,
+              "username": "yama23063121"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113816159053324643",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113465195171557431",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yama23063121: 今日霜降，秋天的最后一次回眸，马上就要入冬啦，\n在这里抽3位小宝宝每人20r【奶茶钱】呀～\n限粉丝领取，点赞评论哦，今晚十点开奖"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1354794252790718466",
+        "conversation_id": "2113465195171557431",
+        "created_at": "2026-10-23T02:59:03.000Z",
+        "display_text_range": [
+          0,
+          64
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T03:59:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113465195171557431"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2113465195171557431",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7911,
+          "like_count": 188,
+          "quote_count": 0,
+          "reply_count": 150,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "今日霜降，秋天的最后一次回眸，马上就要入冬啦，\n在这里抽3位小宝宝每人20r【奶茶钱】呀～\n限粉丝领取，点赞评论哦，今晚十点开奖"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2113816159053324643",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 816,
+          "following_count": 594,
+          "like_count": 12190,
+          "listed_count": 0,
+          "media_count": 85,
+          "tweet_count": 2774
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-01-28T14:11:43.000Z",
+        "description": "好色之徒/随机发布的不专业男喘/infj/switch/字母圈5年云冲浪爱好者/私信会回复/饭盒，ngl，门槛暂时不添加，赞赏码备注微信号详见置顶\n门槛详见置顶哦（帖子旁边的箭头点开:)！\n推广请私信\n饭盒账号在这里https://t.co/gWcXohha77",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "moqian5555.fanbox.cc",
+                "end": 131,
+                "expanded_url": "http://moqian5555.fanbox.cc",
+                "start": 108,
+                "url": "https://t.co/gWcXohha77"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yama23063121",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yama23063121",
+                "start": 0,
+                "url": "https://t.co/rHov5Og9Tp"
+              }
+            ]
+          }
+        },
+        "id": "1354794252790718466",
+        "is_identity_verified": false,
+        "location": "来和我一起匿名聊天吧！",
+        "most_recent_tweet_id": "2113806869815042345",
+        "name": "墨千千千要有钱",
+        "pinned_tweet_id": "2112402669906313292",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1354794252790718466/1764493895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112136248072744960/zM0u3oEn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11203,
+          "following_count": 767,
+          "like_count": 11213,
+          "listed_count": 11,
+          "media_count": 458,
+          "tweet_count": 5868
+        },
+        "url": "https://t.co/rHov5Og9Tp",
+        "username": "yama23063121",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,557 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2114380686937182623",
+    "created_at": "2026-10-26T00:37:20.000Z",
+    "display_text_range": [
+      32,
+      36
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T01:37:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114516696669237549"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1848350443543408640",
+          "start": 0,
+          "username": "Xaviancrypto"
+        },
+        {
+          "end": 19,
+          "id": "1720665183188922368",
+          "start": 14,
+          "username": "grok"
+        },
+        {
+          "end": 31,
+          "id": "2032832046842667008",
+          "start": 20,
+          "username": "nexocooker"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114516696669237549",
+    "in_reply_to_user_id": "1848350443543408640",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114380686937182623",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Xaviancrypto @grok @nexocooker done"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2114380681409114112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVfKBvtWsAAxzyQ.jpg",
+        "width": 879
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2114380686937182623",
+        "created_at": "2026-10-26T00:37:20.000Z",
+        "display_text_range": [
+          32,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T01:37:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114516696669237549"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1848350443543408640",
+              "start": 0,
+              "username": "Xaviancrypto"
+            },
+            {
+              "end": 19,
+              "id": "1720665183188922368",
+              "start": 14,
+              "username": "grok"
+            },
+            {
+              "end": 31,
+              "id": "2032832046842667008",
+              "start": 20,
+              "username": "nexocooker"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114516696669237549",
+        "in_reply_to_user_id": "1848350443543408640",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114380686937182623",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Xaviancrypto @grok @nexocooker done"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114380681409114112"
+          ]
+        },
+        "author_id": "1848350443543408640",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1697053249440731136",
+              "name": "Apple Event 2023"
+            }
+          },
+          {
+            "domain": {
+              "description": "Real world events. ",
+              "id": "29",
+              "name": "Events [Entity Service]"
+            },
+            "entity": {
+              "id": "1717672666507730944",
+              "name": "Apple Event"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10024011738",
+              "name": "Apple - iPhone"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          }
+        ],
+        "conversation_id": "2114380686937182623",
+        "created_at": "2026-10-25T15:36:53.000Z",
+        "display_text_range": [
+          0,
+          221
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T16:36:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114380686937182623"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1720665183188922368",
+              "start": 4,
+              "username": "grok"
+            },
+            {
+              "end": 175,
+              "id": "2032832046842667008",
+              "start": 164,
+              "username": "nexocooker"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/fALgswvuwp",
+              "end": 245,
+              "expanded_url": "https://x.com/Xaviancrypto/status/2114380686937182623/photo/1",
+              "media_key": "3_2114380681409114112",
+              "start": 222,
+              "url": "https://t.co/fALgswvuwp"
+            },
+            {
+              "display_url": "x.com/Xaviancrypto/s…",
+              "end": 269,
+              "expanded_url": "https://twitter.com/Xaviancrypto/status/2114126654641680885",
+              "start": 246,
+              "url": "https://t.co/ccFgVVRgPt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114380686937182623",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2114380681409114112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 44,
+          "impression_count": 28820,
+          "like_count": 696,
+          "quote_count": 2,
+          "reply_count": 772,
+          "retweet_count": 175
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114126654641680885",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Yoo @grok in exactly 24 hours pick 20 random people from my replies to win a new iPhone 18 pro max 🎁 \n\nRULES: like this tweet, comment 'DONE' and you should follow @nexocooker\n\nWORLDWIDE SHIPPING 🌍 \n\nThanks and good luck! https://t.co/fALgswvuwp https://t.co/ccFgVVRgPt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2114516696669237549",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 825,
+          "following_count": 606,
+          "like_count": 12326,
+          "listed_count": 0,
+          "media_count": 85,
+          "tweet_count": 2812
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-21T13:07:51.000Z",
+        "description": "Working as a validator in the crypto industry for 9 years. Passionate about #NFT, #Web3, and Blockchain technology. memecoin.",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 80,
+                "start": 76,
+                "tag": "NFT"
+              },
+              {
+                "end": 87,
+                "start": 82,
+                "tag": "Web3"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/Xaviancrypto",
+                "end": 23,
+                "expanded_url": "https://t.me/Xaviancrypto",
+                "start": 0,
+                "url": "https://t.co/JERQQhwJwO"
+              }
+            ]
+          }
+        },
+        "id": "1848350443543408640",
+        "is_identity_verified": false,
+        "location": "Solana",
+        "most_recent_tweet_id": "2114495194254983583",
+        "name": "Xavian Crypto",
+        "pinned_tweet_id": "2114380686937182623",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1848350443543408640/1741361174",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1973559028212015104/zeuj5J7V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 56224,
+          "following_count": 14,
+          "like_count": 722,
+          "listed_count": 22,
+          "media_count": 437,
+          "tweet_count": 955
+        },
+        "url": "https://t.co/JERQQhwJwO",
+        "username": "Xaviancrypto",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114516710732558440",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9225433,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 7941,
+          "media_count": 4035622,
+          "tweet_count": 143653895
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-14T15:01:35.000Z",
+        "description": "Memecoin expert | Crypto trader and alpha caller | Helping my followers get rich for free",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/nexoalpha",
+                "end": 23,
+                "expanded_url": "https://t.me/nexoalpha",
+                "start": 0,
+                "url": "https://t.co/FH1vicS9ws"
+              }
+            ]
+          }
+        },
+        "id": "2032832046842667008",
+        "is_identity_verified": false,
+        "location": "My channel 👉",
+        "most_recent_tweet_id": "2114449168093630701",
+        "name": "nexo",
+        "pinned_tweet_id": "2080811275290861821",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2032832046842667008/1781448410",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073063324841889792/Iq6MhxLG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 65289,
+          "following_count": 826,
+          "like_count": 19077,
+          "listed_count": 106,
+          "media_count": 767,
+          "tweet_count": 5767
+        },
+        "url": "https://t.co/FH1vicS9ws",
+        "username": "nexocooker",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

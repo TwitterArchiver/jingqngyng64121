@@ -1,0 +1,346 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108795580814368768"
+      ],
+      "media_source_tweet_id": [
+        "2108795589291049028"
+      ]
+    },
+    "author_id": "1992506703678705664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2109125343215022502",
+    "created_at": "2026-10-11T03:34:02.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T04:34:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109125343215022502"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1415252214763823104",
+          "start": 3,
+          "username": "lostyouinmay"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/VsFaZtwZ1j",
+          "end": 65,
+          "expanded_url": "https://x.com/lostyouinmay/status/2108795589291049028/photo/1",
+          "media_key": "3_2108795580814368768",
+          "start": 42,
+          "url": "https://t.co/VsFaZtwZ1j"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109125343215022502",
+    "lang": "th",
+    "media_metadata": [
+      {
+        "media_key": "3_2108795580814368768"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5930
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108795589291049028",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lostyouinmay: วันหยุดไม่ไปไหนหรอ\nกุ : https://t.co/VsFaZtwZ1j"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1304,
+        "media_key": "3_2108795580814368768",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUPyaGpaoAA3boe.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108795580814368768"
+          ],
+          "media_source_tweet_id": [
+            "2108795589291049028"
+          ]
+        },
+        "author_id": "1992506703678705664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2109125343215022502",
+        "created_at": "2026-10-11T03:34:02.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T04:34:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109125343215022502"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1415252214763823104",
+              "start": 3,
+              "username": "lostyouinmay"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/VsFaZtwZ1j",
+              "end": 65,
+              "expanded_url": "https://x.com/lostyouinmay/status/2108795589291049028/photo/1",
+              "media_key": "3_2108795580814368768",
+              "start": 42,
+              "url": "https://t.co/VsFaZtwZ1j"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109125343215022502",
+        "lang": "th",
+        "media_metadata": [
+          {
+            "media_key": "3_2108795580814368768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5930
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108795589291049028",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lostyouinmay: วันหยุดไม่ไปไหนหรอ\nกุ : https://t.co/VsFaZtwZ1j"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108795580814368768"
+          ]
+        },
+        "author_id": "1415252214763823104",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2108795589291049028",
+        "created_at": "2026-10-10T05:43:42.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T06:43:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108795589291049028"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/VsFaZtwZ1j",
+              "end": 47,
+              "expanded_url": "https://x.com/lostyouinmay/status/2108795589291049028/photo/1",
+              "media_key": "3_2108795580814368768",
+              "start": 24,
+              "url": "https://t.co/VsFaZtwZ1j"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108795589291049028",
+        "lang": "th",
+        "media_metadata": [
+          {
+            "media_key": "3_2108795580814368768"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 519,
+          "impression_count": 205462,
+          "like_count": 20139,
+          "quote_count": 25,
+          "reply_count": 16,
+          "retweet_count": 5930
+        },
+        "reply_settings": "everyone",
+        "text": "วันหยุดไม่ไปไหนหรอ\nกุ : https://t.co/VsFaZtwZ1j"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2109125343215022502",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 783,
+          "following_count": 550,
+          "like_count": 11141,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 2511
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-07-14T10:10:08.000Z",
+        "description": "เธอหล่นหายไปในเดือนพฤษภาคม",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@lostyouinmay",
+                "end": 23,
+                "expanded_url": "http://www.tiktok.com/@lostyouinmay",
+                "start": 0,
+                "url": "https://t.co/vmB3RntxA3"
+              }
+            ]
+          }
+        },
+        "id": "1415252214763823104",
+        "is_identity_verified": false,
+        "location": "for work (dm)",
+        "most_recent_tweet_id": "2109121613581238497",
+        "name": "小",
+        "pinned_tweet_id": "1426935137271353345",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1415252214763823104/1626259268",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1415259923043164162/Sc4E-lrM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 743108,
+          "following_count": 30,
+          "like_count": 20194,
+          "listed_count": 74,
+          "media_count": 5778,
+          "tweet_count": 27241
+        },
+        "url": "https://t.co/vmB3RntxA3",
+        "username": "lostyouinmay",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2116078763612188672"
+      ],
+      "media_source_tweet_id": [
+        "2116078788098265209"
+      ]
+    },
+    "author_id": "1992506703678705664",
+    "conversation_id": "2116541572368232916",
+    "created_at": "2026-10-31T14:43:28.000Z",
+    "display_text_range": [
+      0,
+      58
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T15:43:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116541572368232916"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "3013093352",
+          "start": 3,
+          "username": "yuda5_896"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/smIen2MfES",
+          "end": 58,
+          "expanded_url": "https://x.com/yuda5_896/status/2116078788098265209/photo/1",
+          "media_key": "16_2116078763612188672",
+          "start": 35,
+          "url": "https://t.co/smIen2MfES"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116541572368232916",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "16_2116078763612188672"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 36
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116078788098265209",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yuda5_896: OK我四代目成功封了，寻回互关\n求转发 https://t.co/smIen2MfES"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 240,
+        "media_key": "16_2116078763612188672",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HV3SbI3aMAAADzR.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HV3SbI3aMAAADzR.mp4"
+          }
+        ],
+        "width": 240
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2116078763612188672"
+          ],
+          "media_source_tweet_id": [
+            "2116078788098265209"
+          ]
+        },
+        "author_id": "1992506703678705664",
+        "conversation_id": "2116541572368232916",
+        "created_at": "2026-10-31T14:43:28.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T15:43:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116541572368232916"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "3013093352",
+              "start": 3,
+              "username": "yuda5_896"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/smIen2MfES",
+              "end": 58,
+              "expanded_url": "https://x.com/yuda5_896/status/2116078788098265209/photo/1",
+              "media_key": "16_2116078763612188672",
+              "start": 35,
+              "url": "https://t.co/smIen2MfES"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116541572368232916",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2116078763612188672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 36
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116078788098265209",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yuda5_896: OK我四代目成功封了，寻回互关\n求转发 https://t.co/smIen2MfES"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2116078763612188672"
+          ]
+        },
+        "author_id": "3013093352",
+        "conversation_id": "2116078788098265209",
+        "created_at": "2026-10-30T08:04:32.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T09:04:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116078788098265209"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/smIen2MfES",
+              "end": 43,
+              "expanded_url": "https://x.com/yuda5_896/status/2116078788098265209/photo/1",
+              "media_key": "16_2116078763612188672",
+              "start": 20,
+              "url": "https://t.co/smIen2MfES"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116078788098265209",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "16_2116078763612188672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1438,
+          "like_count": 55,
+          "quote_count": 2,
+          "reply_count": 7,
+          "retweet_count": 36
+        },
+        "reply_settings": "everyone",
+        "text": "OK我四代目成功封了，寻回互关\n求转发 https://t.co/smIen2MfES"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2116541572368232916",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116003519211954176/M-DdtCzB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 831,
+          "following_count": 602,
+          "like_count": 12548,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 2847
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-02-08T06:24:41.000Z",
+        "description": "似掉的大号@yuda4_8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 5,
+                "username": "yuda4_8964"
+              }
+            ]
+          }
+        },
+        "id": "3013093352",
+        "is_identity_verified": false,
+        "location": "马斯克家",
+        "most_recent_tweet_id": "2116538122456756363",
+        "name": "𝖞𝖚𝖉𝖆🏴‍☠️(5.0)",
+        "pinned_tweet_id": "2116078788098265209",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115468250868051968/WF0vPB86_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 112,
+          "following_count": 118,
+          "like_count": 417,
+          "listed_count": 0,
+          "media_count": 121,
+          "tweet_count": 1271
+        },
+        "url": "",
+        "username": "yuda5_896",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

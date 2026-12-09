@@ -1,0 +1,374 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2114421400488600009",
+    "created_at": "2026-10-26T00:11:08.000Z",
+    "display_text_range": [
+      13,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-26T01:11:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2114510101654720911"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1983818934957830146",
+          "start": 0,
+          "username": "PrimecoderX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2114510101654720911",
+    "in_reply_to_user_id": "1983818934957830146",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114421400488600009",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@PrimecoderX 44"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2114421385355526144",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVfvDBubAAA1h75.jpg",
+        "width": 578
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2114421394226417664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVfvDixaEAAwQ30.jpg",
+        "width": 854
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2114421400488600009",
+        "created_at": "2026-10-26T00:11:08.000Z",
+        "display_text_range": [
+          13,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-26T01:11:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2114510101654720911"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1983818934957830146",
+              "start": 0,
+              "username": "PrimecoderX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114510101654720911",
+        "in_reply_to_user_id": "1983818934957830146",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114421400488600009",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@PrimecoderX 44"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114421385355526144",
+            "3_2114421394226417664"
+          ]
+        },
+        "author_id": "1983818934957830146",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1303989823011606528",
+              "name": "Tech events"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1436053202835689485",
+              "name": "Events"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364281",
+              "name": "Apple"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10024011738",
+              "name": "Apple - iPhone"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          }
+        ],
+        "conversation_id": "2114421400488600009",
+        "created_at": "2026-10-25T18:18:40.000Z",
+        "display_text_range": [
+          0,
+          271
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-25T19:18:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114421400488600009"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gLItfbUKl9",
+              "end": 295,
+              "expanded_url": "https://x.com/PrimecoderX/status/2114421400488600009/photo/1",
+              "media_key": "3_2114421385355526144",
+              "start": 272,
+              "url": "https://t.co/gLItfbUKl9"
+            },
+            {
+              "display_url": "pic.x.com/gLItfbUKl9",
+              "end": 295,
+              "expanded_url": "https://x.com/PrimecoderX/status/2114421400488600009/photo/1",
+              "media_key": "3_2114421394226417664",
+              "start": 272,
+              "url": "https://t.co/gLItfbUKl9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114421400488600009",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2114421385355526144"
+          },
+          {
+            "media_key": "3_2114421394226417664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "🎁 iPhone 18 Pro Max Giveaway 🍎🔥\n\nPick a lucky number from 20–72 👇\n\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n32\n33\n34\n35\n36\n37\n38\n39\n40\n41\n42\n43\n44\n45\n46\n47\n48\n49\n50\n51\n52\n53\n54\n55\n56\n57\n58\n59\n60\n61\n62\n63\n64\n65\n66\n67\n68\n69\n70\n71\n72\n\n🔒 12 numbers will hide the iPhone 18 Pro Max surprise.\n\n🎉 12 winners will be selected randomly after 72 hours.\n\nTo participate:\n\n❤️ Like this post\n🔁 Repost\n👤 Follow  \n💬 Comment your chosen number\n\nChoose carefully. 👀🍎\n\nGood luck everyone! 🤞"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 37,
+          "impression_count": 95448,
+          "like_count": 478,
+          "quote_count": 5,
+          "reply_count": 853,
+          "retweet_count": 305
+        },
+        "reply_settings": "everyone",
+        "text": "🎁 iPhone 18 Pro Max Giveaway 🍎🔥\n\nPick a lucky number from 20–72 👇\n\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n32\n33\n34\n35\n36\n37\n38\n39\n40\n41\n42\n43\n44\n45\n46\n47\n48\n49\n50\n51\n52\n53\n54\n55\n56\n57\n58\n59\n60\n61\n62\n63\n64\n65\n66\n67\n68\n69\n70\n71\n72\n\n🔒 12 numbers will hide the iPhone 18 Pro Max https://t.co/gLItfbUKl9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2114510101654720911",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 825,
+          "following_count": 604,
+          "like_count": 12317,
+          "listed_count": 0,
+          "media_count": 85,
+          "tweet_count": 2808
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-10-30T08:51:12.000Z",
+        "description": "✨ Transforming Ideas into Online Reality\n💻 Growth Marketer & Freelancer\n🤝 Let's build something amazing!📩 DM for collabs.\nprimecoder404@gmail.com",
+        "id": "1983818934957830146",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2114421400488600009",
+        "name": "PrimeErox",
+        "pinned_tweet_id": "2114421400488600009",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1983818934957830146/1788545397",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092747826581413888/GlcwgoYX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12849,
+          "following_count": 419,
+          "like_count": 81232,
+          "listed_count": 16,
+          "media_count": 678,
+          "tweet_count": 90168
+        },
+        "url": "",
+        "username": "PrimecoderX",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,290 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112085116675936256"
+      ],
+      "media_source_tweet_id": [
+        "2112085125366427755"
+      ]
+    },
+    "author_id": "1992506703678705664",
+    "conversation_id": "2112129710759227877",
+    "created_at": "2026-10-19T10:32:19.000Z",
+    "display_text_range": [
+      0,
+      50
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T11:32:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112129710759227877"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2102204360327671809",
+          "start": 3,
+          "username": "4nVi2ge7Y"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/N29Q4aA2BM",
+          "end": 50,
+          "expanded_url": "https://x.com/4nVi2ge7Y/status/2112085125366427755/photo/1",
+          "media_key": "3_2112085116675936256",
+          "start": 27,
+          "url": "https://t.co/N29Q4aA2BM"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112129710759227877",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2112085116675936256"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112085125366427755",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @4nVi2ge7Y: 哈哈哈我全家死光了！！ https://t.co/N29Q4aA2BM"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 874,
+        "media_key": "3_2112085116675936256",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU-iOSrb0AAxNVM.jpg",
+        "width": 1282
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112085116675936256"
+          ],
+          "media_source_tweet_id": [
+            "2112085125366427755"
+          ]
+        },
+        "author_id": "1992506703678705664",
+        "conversation_id": "2112129710759227877",
+        "created_at": "2026-10-19T10:32:19.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T11:32:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112129710759227877"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2102204360327671809",
+              "start": 3,
+              "username": "4nVi2ge7Y"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/N29Q4aA2BM",
+              "end": 50,
+              "expanded_url": "https://x.com/4nVi2ge7Y/status/2112085125366427755/photo/1",
+              "media_key": "3_2112085116675936256",
+              "start": 27,
+              "url": "https://t.co/N29Q4aA2BM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112129710759227877",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2112085116675936256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112085125366427755",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @4nVi2ge7Y: 哈哈哈我全家死光了！！ https://t.co/N29Q4aA2BM"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112085116675936256"
+          ]
+        },
+        "author_id": "2102204360327671809",
+        "conversation_id": "2112085125366427755",
+        "created_at": "2026-10-19T07:35:09.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T08:35:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112085125366427755"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/N29Q4aA2BM",
+              "end": 35,
+              "expanded_url": "https://x.com/4nVi2ge7Y/status/2112085125366427755/photo/1",
+              "media_key": "3_2112085116675936256",
+              "start": 12,
+              "url": "https://t.co/N29Q4aA2BM"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112085125366427755",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2112085116675936256"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 556,
+          "like_count": 12,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "哈哈哈我全家死光了！！ https://t.co/N29Q4aA2BM"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2112129710759227877",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 800,
+          "following_count": 574,
+          "like_count": 11741,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 2644
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-22T01:14:40.000Z",
+        "description": "愛，愛，愛",
+        "id": "2102204360327671809",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112109827979972983",
+        "name": "zT3xL8mP0vC",
+        "pinned_tweet_id": "2102583199788593529",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102204360327671809/1790039808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102205066707156992/t_4XPOTa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 293,
+          "following_count": 269,
+          "like_count": 4126,
+          "listed_count": 0,
+          "media_count": 456,
+          "tweet_count": 1439
+        },
+        "url": "",
+        "username": "4nVi2ge7Y",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

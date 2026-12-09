@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2108116248584491446",
+    "created_at": "2026-10-08T08:44:15.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T09:44:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108116248584491446"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2037914557079769088",
+          "start": 3,
+          "username": "chiru_makuto"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108116248584491446",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 187
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107517767205446062",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @chiru_makuto: 酒飲んでる人！たばこ呑んでる人！ODしてる人！セルフネグレクトしてる人！リスカしてる人！みーーんな大好き"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2108116248584491446",
+        "created_at": "2026-10-08T08:44:15.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T09:44:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108116248584491446"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2037914557079769088",
+              "start": 3,
+              "username": "chiru_makuto"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108116248584491446",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 187
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107517767205446062",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @chiru_makuto: 酒飲んでる人！たばこ呑んでる人！ODしてる人！セルフネグレクトしてる人！リスカしてる人！みーーんな大好き"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2037914557079769088",
+        "conversation_id": "2107517767205446062",
+        "created_at": "2026-10-06T17:06:06.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T18:06:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107517767205446062"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107517767205446062",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 109,
+          "impression_count": 53757,
+          "like_count": 2978,
+          "quote_count": 67,
+          "reply_count": 15,
+          "retweet_count": 187
+        },
+        "reply_settings": "everyone",
+        "text": "酒飲んでる人！たばこ呑んでる人！ODしてる人！セルフネグレクトしてる人！リスカしてる人！みーーんな大好き"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2108116248584491446",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 744,
+          "following_count": 536,
+          "like_count": 10645,
+          "listed_count": 0,
+          "media_count": 74,
+          "tweet_count": 2425
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-28T15:28:25.000Z",
+        "description": "闘病/うつ/INFP-T/05/シナモン好きの大学生。アナフラニールのみのみ。気軽にリプしてください。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "marshmallow-qa.com/yc3m9fyposy8s3…",
+                "end": 23,
+                "expanded_url": "https://marshmallow-qa.com/yc3m9fyposy8s3j?t=SDb5A2&utm_medium=url_text&utm_source=promotion",
+                "start": 0,
+                "url": "https://t.co/TMw8XH1aJo"
+              }
+            ]
+          }
+        },
+        "id": "2037914557079769088",
+        "is_identity_verified": false,
+        "location": "東京",
+        "most_recent_tweet_id": "2108108895382315325",
+        "name": "ちるまくと",
+        "pinned_tweet_id": "2105047789260677266",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2037914557079769088/1777962029",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2050567082056835072/K1LafBBE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 311,
+          "following_count": 283,
+          "like_count": 8724,
+          "listed_count": 4,
+          "media_count": 117,
+          "tweet_count": 2160
+        },
+        "url": "https://t.co/TMw8XH1aJo",
+        "username": "chiru_makuto",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2108581589429178642",
+    "created_at": "2026-10-09T15:33:21.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-09T16:33:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108581589429178642"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1944689699207163904",
+          "start": 3,
+          "username": "beyfendibiradam"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108581589429178642",
+    "lang": "tr",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 576
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108168100273430940",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @beyfendibiradam: ANNEM KANSERİ YENDİ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2108581589429178642",
+        "created_at": "2026-10-09T15:33:21.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T16:33:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108581589429178642"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1944689699207163904",
+              "start": 3,
+              "username": "beyfendibiradam"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108581589429178642",
+        "lang": "tr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 576
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108168100273430940",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @beyfendibiradam: ANNEM KANSERİ YENDİ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1944689699207163904",
+        "conversation_id": "2108168100273430940",
+        "created_at": "2026-10-08T12:10:17.000Z",
+        "display_text_range": [
+          0,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T13:10:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108168100273430940"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2108168100273430940",
+        "lang": "tr",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 169,
+          "impression_count": 733809,
+          "like_count": 49751,
+          "quote_count": 55,
+          "reply_count": 1029,
+          "retweet_count": 576
+        },
+        "reply_settings": "everyone",
+        "text": "ANNEM KANSERİ YENDİ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2108581589429178642",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 765,
+          "following_count": 546,
+          "like_count": 10864,
+          "listed_count": 0,
+          "media_count": 76,
+          "tweet_count": 2463
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-14T09:25:46.000Z",
+        "description": "ana karakter yalnızlığa alıştı",
+        "id": "1944689699207163904",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108517124842963240",
+        "name": "َ",
+        "pinned_tweet_id": "2105198190320554046",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1944689699207163904/1790021652",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088665690257453056/Qxqe881Z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3144,
+          "following_count": 2818,
+          "like_count": 5792,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 32
+        },
+        "url": "",
+        "username": "beyfendibiradam",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

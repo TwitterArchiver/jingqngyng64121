@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2116348139821289525",
+    "created_at": "2026-10-31T01:54:51.000Z",
+    "display_text_range": [
+      0,
+      131
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T02:54:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116348139821289525"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2031216746502533120",
+          "start": 3,
+          "username": "jileshiyanshi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116348139821289525",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116309254625956306",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jileshiyanshi: 「医学药学是爱好却在极乐吗！？」\n\n让我来回答吧。\n\n医学·药学是爱好，并不意味着就不会生病啊。\n\n喜欢医学·药学，也并不意味着就不会极乐哦。\n\n其实那是因为，根源在于「精神状态」，不管喜不喜欢医学或药学，这一点都不会改变。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2116348139821289525",
+        "created_at": "2026-10-31T01:54:51.000Z",
+        "display_text_range": [
+          0,
+          131
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T02:54:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116348139821289525"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2031216746502533120",
+              "start": 3,
+              "username": "jileshiyanshi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116348139821289525",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116309254625956306",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jileshiyanshi: 「医学药学是爱好却在极乐吗！？」\n\n让我来回答吧。\n\n医学·药学是爱好，并不意味着就不会生病啊。\n\n喜欢医学·药学，也并不意味着就不会极乐哦。\n\n其实那是因为，根源在于「精神状态」，不管喜不喜欢医学或药学，这一点都不会改变。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2031216746502533120",
+        "conversation_id": "2116309254625956306",
+        "created_at": "2026-10-30T23:20:20.000Z",
+        "display_text_range": [
+          0,
+          112
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T00:20:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116309254625956306"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2116309254625956306",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 117,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "「医学药学是爱好却在极乐吗！？」\n\n让我来回答吧。\n\n医学·药学是爱好，并不意味着就不会生病啊。\n\n喜欢医学·药学，也并不意味着就不会极乐哦。\n\n其实那是因为，根源在于「精神状态」，不管喜不喜欢医学或药学，这一点都不会改变。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2116348139821289525",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116003519211954176/M-DdtCzB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 829,
+          "following_count": 598,
+          "like_count": 12497,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 2842
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-10T03:53:28.000Z",
+        "description": "本X账号不一定什么时候就没，请添加下方网址的telegram以及Discord以获得持续更新。以禁毒、法律教育及损害减少（harmreduction）为目的，通过非世俗及去道德的理念，追求真实的知识与反馈。除替代为目的，部分良性物质，以及特殊情况下的损害减少，不推荐任何人摄入我提及的物质。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "jile.bid",
+                "end": 23,
+                "expanded_url": "https://jile.bid/",
+                "start": 0,
+                "url": "https://t.co/7ZLN8vxqmC"
+              }
+            ]
+          }
+        },
+        "id": "2031216746502533120",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116333825190142053",
+        "name": "极乐实验室🍀",
+        "pinned_tweet_id": "2116003547997446334",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2031216746502533120/1793265727",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115736195959603200/ymV01Avy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 424,
+          "following_count": 250,
+          "like_count": 108,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 100
+        },
+        "url": "https://t.co/7ZLN8vxqmC",
+        "username": "jileshiyanshi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

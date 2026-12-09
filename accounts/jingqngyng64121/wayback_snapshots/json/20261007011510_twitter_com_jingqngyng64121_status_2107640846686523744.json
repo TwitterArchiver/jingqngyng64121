@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Wellness & Health",
+          "id": "903303816698671104",
+          "name": "Wellness and health"
+        }
+      }
+    ],
+    "conversation_id": "2107640846686523744",
+    "created_at": "2026-10-07T01:15:10.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T02:15:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107640846686523744"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2102578115113365506",
+          "start": 3,
+          "username": "Anyhowyyc3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107640846686523744",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 37
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107528923726655497",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Anyhowyyc3: 健全人是我这辈子见过最刻薄的群体了，自己家庭美满身心健康就去攻击那群生病的可爱女孩男孩们，自己健康就不允许有懦弱的人吗？不是所有人都和你一样健康呀。还有明明自己以前也生过病或者正在生病但是没严重到去自残的人，明明自己也经历过或正在经历，为什么要这…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2107640846686523744",
+        "created_at": "2026-10-07T01:15:10.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T02:15:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107640846686523744"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2102578115113365506",
+              "start": 3,
+              "username": "Anyhowyyc3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107640846686523744",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 37
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107528923726655497",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Anyhowyyc3: 健全人是我这辈子见过最刻薄的群体了，自己家庭美满身心健康就去攻击那群生病的可爱女孩男孩们，自己健康就不允许有懦弱的人吗？不是所有人都和你一样健康呀。还有明明自己以前也生过病或者正在生病但是没严重到去自残的人，明明自己也经历过或正在经历，为什么要这…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2102578115113365506",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2107528923726655497",
+        "created_at": "2026-10-06T17:50:26.000Z",
+        "display_text_range": [
+          0,
+          132
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T18:50:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107528923726655497"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107528923726655497",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 7852,
+          "like_count": 422,
+          "quote_count": 4,
+          "reply_count": 27,
+          "retweet_count": 37
+        },
+        "reply_settings": "everyone",
+        "text": "健全人是我这辈子见过最刻薄的群体了，自己家庭美满身心健康就去攻击那群生病的可爱女孩男孩们，自己健康就不允许有懦弱的人吗？不是所有人都和你一样健康呀。还有明明自己以前也生过病或者正在生病但是没严重到去自残的人，明明自己也经历过或正在经历，为什么要这么刻薄？你们太坏了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2107640846686523744",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 737,
+          "following_count": 529,
+          "like_count": 10479,
+          "listed_count": 0,
+          "media_count": 74,
+          "tweet_count": 2388
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-23T01:58:10.000Z",
+        "description": "当朋友圈发，说话很难听，爱看看不爱看滚",
+        "id": "2102578115113365506",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2107607965167407543",
+        "name": "坏死药💊",
+        "pinned_tweet_id": "2104706726935044108",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102578115113365506/1790626824",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104657056477163520/4HE61g9y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 82,
+          "following_count": 7,
+          "like_count": 173,
+          "listed_count": 1,
+          "media_count": 8,
+          "tweet_count": 146
+        },
+        "url": "",
+        "username": "Anyhowyyc3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

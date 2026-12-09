@@ -1,0 +1,265 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2123017503047819264"
+      ],
+      "media_source_tweet_id": [
+        "2123017518017368562"
+      ]
+    },
+    "author_id": "1992506703678705664",
+    "conversation_id": "2123211785943822737",
+    "created_at": "2026-11-19T00:28:31.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T01:28:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123211785943822737"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1992506703678705664",
+          "start": 3,
+          "username": "jingqngyng64121"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/j4m27TVTY6",
+          "end": 54,
+          "expanded_url": "https://x.com/jingqngyng64121/status/2123017518017368562/photo/1",
+          "media_key": "3_2123017503047819264",
+          "start": 31,
+          "url": "https://t.co/j4m27TVTY6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123211785943822737",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2123017503047819264"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123017518017368562",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jingqngyng64121: 我想要钱我求你们了 https://t.co/j4m27TVTY6"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2123017503047819264",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXZ5K7kaIAAm00Y.jpg",
+        "width": 754
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123017503047819264"
+          ],
+          "media_source_tweet_id": [
+            "2123017518017368562"
+          ]
+        },
+        "author_id": "1992506703678705664",
+        "conversation_id": "2123211785943822737",
+        "created_at": "2026-11-19T00:28:31.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T01:28:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123211785943822737"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1992506703678705664",
+              "start": 3,
+              "username": "jingqngyng64121"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/j4m27TVTY6",
+              "end": 54,
+              "expanded_url": "https://x.com/jingqngyng64121/status/2123017518017368562/photo/1",
+              "media_key": "3_2123017503047819264",
+              "start": 31,
+              "url": "https://t.co/j4m27TVTY6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123211785943822737",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123017503047819264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123017518017368562",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jingqngyng64121: 我想要钱我求你们了 https://t.co/j4m27TVTY6"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123017503047819264"
+          ]
+        },
+        "author_id": "1992506703678705664",
+        "conversation_id": "2123017518017368562",
+        "created_at": "2026-11-18T11:36:34.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T12:36:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123017518017368562"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/j4m27TVTY6",
+              "end": 33,
+              "expanded_url": "https://x.com/jingqngyng64121/status/2123017518017368562/photo/1",
+              "media_key": "3_2123017503047819264",
+              "start": 10,
+              "url": "https://t.co/j4m27TVTY6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123017518017368562",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123017503047819264"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 279,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我想要钱我求你们了 https://t.co/j4m27TVTY6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2123211785943822737",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2122284503825871258",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117087525814890496/l6dobyQ2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 853,
+          "following_count": 619,
+          "like_count": 13382,
+          "listed_count": 0,
+          "media_count": 93,
+          "tweet_count": 3027
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

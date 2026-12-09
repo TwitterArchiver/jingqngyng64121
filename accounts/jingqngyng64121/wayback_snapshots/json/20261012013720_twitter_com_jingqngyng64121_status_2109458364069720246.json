@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2109310904898846987",
+    "created_at": "2026-10-12T01:37:20.000Z",
+    "display_text_range": [
+      13,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T02:37:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109458364069720246"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1928052064728535049",
+          "start": 0,
+          "username": "crushon0910"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109458364069720246",
+    "in_reply_to_user_id": "1928052064728535049",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109310904898846987",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@crushon0910 想喝"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2109310886062260224",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUXHE0SbAAAETLE.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2109310904898846987",
+        "created_at": "2026-10-12T01:37:20.000Z",
+        "display_text_range": [
+          13,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T02:37:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109458364069720246"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1928052064728535049",
+              "start": 0,
+              "username": "crushon0910"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109458364069720246",
+        "in_reply_to_user_id": "1928052064728535049",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109310904898846987",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@crushon0910 想喝"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109310886062260224"
+          ]
+        },
+        "author_id": "1928052064728535049",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2109310904898846987",
+        "created_at": "2026-10-11T15:51:23.000Z",
+        "display_text_range": [
+          0,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T16:51:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109310904898846987"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3gMdKL6ua8",
+              "end": 48,
+              "expanded_url": "https://x.com/crushon0910/status/2109310904898846987/photo/1",
+              "media_key": "3_2109310886062260224",
+              "start": 25,
+              "url": "https://t.co/3gMdKL6ua8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109310904898846987",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2109310886062260224"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 342,
+          "like_count": 12,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我要庆幸全家24小时开着。不然我明天只能喝美式了 https://t.co/3gMdKL6ua8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2109458364069720246",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 787,
+          "following_count": 562,
+          "like_count": 11236,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 2528
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-29T11:33:42.000Z",
+        "description": "泽/小泽 09 isfp-a\n\n沉重的爱/负能碎碎念/人生思考\nwmc（偶尔）\n\n可直fo/但会查成分/聊骚约炮秒屏\n其实我是餐券 想多互fo\n匿名向我发消息：https://t.co/bMedcJas9B",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/x.x18117",
+                "end": 103,
+                "expanded_url": "https://ngl.link/x.x18117",
+                "start": 80,
+                "url": "https://t.co/bMedcJas9B"
+              }
+            ]
+          }
+        },
+        "id": "1928052064728535049",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109398623360528587",
+        "name": "X.X?",
+        "pinned_tweet_id": "2107185297205387638",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1928052064728535049/1791377972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103462885678788608/ryOxCm2F_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 181,
+          "following_count": 183,
+          "like_count": 2269,
+          "listed_count": 0,
+          "media_count": 116,
+          "tweet_count": 1186
+        },
+        "url": "",
+        "username": "crushon0910",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

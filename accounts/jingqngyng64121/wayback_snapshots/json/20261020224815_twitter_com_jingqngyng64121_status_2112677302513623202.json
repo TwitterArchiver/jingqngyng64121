@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2112677302513623202",
+    "created_at": "2026-10-20T22:48:15.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T23:48:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112677302513623202"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2004841505161359360",
+          "start": 3,
+          "username": "FogAfterHours"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112677302513623202",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112526574264467479",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @FogAfterHours: ngl满足了很多胆小的、怯懦的、见不得光的、阴暗的下水道老鼠发泄的心，包括你😂\n\n但ngl承载的美好和交互的便利性，是你这种带有偏见的人无法理解的。我在这里和一些比较羞涩的老师隔空交流，让我感到非常开心和满足，也给了我很多思考事情的角度～……"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 702,
+        "media_key": "3_2112526566970597376",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVEzuFLboAAa6A-.jpg",
+        "width": 966
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2112677302513623202",
+        "created_at": "2026-10-20T22:48:15.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T23:48:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112677302513623202"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2004841505161359360",
+              "start": 3,
+              "username": "FogAfterHours"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112677302513623202",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112526574264467479",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @FogAfterHours: ngl满足了很多胆小的、怯懦的、见不得光的、阴暗的下水道老鼠发泄的心，包括你😂\n\n但ngl承载的美好和交互的便利性，是你这种带有偏见的人无法理解的。我在这里和一些比较羞涩的老师隔空交流，让我感到非常开心和满足，也给了我很多思考事情的角度～……"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112526566970597376"
+          ]
+        },
+        "author_id": "2004841505161359360",
+        "conversation_id": "2112526574264467479",
+        "created_at": "2026-10-20T12:49:18.000Z",
+        "display_text_range": [
+          0,
+          119
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T13:49:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112526574264467479"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/AEstGkH6LL",
+              "end": 143,
+              "expanded_url": "https://x.com/FogAfterHours/status/2112526574264467479/photo/1",
+              "media_key": "3_2112526566970597376",
+              "start": 120,
+              "url": "https://t.co/AEstGkH6LL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112526574264467479",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112526566970597376"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "ngl满足了很多胆小的、怯懦的、见不得光的、阴暗的下水道老鼠发泄的心，包括你😂\n\n但ngl承载的美好和交互的便利性，是你这种带有偏见的人无法理解的。我在这里和一些比较羞涩的老师隔空交流，让我感到非常开心和满足，也给了我很多思考事情的角度～\n\ntwitter等社交平台也一样，是一个两面性的平台。我这几天通过一些意外的流量，收获了很多朋友的关注和互动，我非常爽，爽爆了，我恨不得给每个愿意评论点赞浏览我的老师磕一个！我从小就期待别人能看到我的想法，有人愿意和我交流一些想法。我连写一篇日记，小作文都希望语文老师可以多写几句夸我的评语。现在偶然有一个分享和记录自己一些想法的契机，我就顺势写了一些东西。所以你说的是很对的，我不否认。\n\n但用到“网红”这个词，是不是把你自己的自卑和偏见展示的的太明显了，而且你是不是太高看我了，产生了无法自我承认但也无法摆脱的嫉妒之心。我不知道发这种ngl能给你带来哪种内心上的满足感，它可能只能维系你的自卑和恶人情绪，但你的这条给了我很大的满足感，让我能直面自己的欲望并且痛骂你发泄出来，这条也会被我的一些好朋友们看到，并且她他它们（人称代词根据互动观众性别人数排序，没有媚女媚男媚任何生物）给予我鼓励，你是不是更不爽了？\n\n写到这我又经历了一次内心高潮😉，我现在需要的就是这种精神满足感，我很享受\n\n但我想再说一下，就是我的真的觉得我写的东西很碎碎念，也有很多车轱辘话，是我没有好好斟酌的，我只是一个记录自己普通想法的普通人，谢谢愿意给我反馈的每一个人🥳祝每个人都幸福🥰\n\n🫂"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1331,
+          "like_count": 54,
+          "quote_count": 1,
+          "reply_count": 21,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "ngl满足了很多胆小的、怯懦的、见不得光的、阴暗的下水道老鼠发泄的心，包括你😂\n\n但ngl承载的美好和交互的便利性，是你这种带有偏见的人无法理解的。我在这里和一些比较羞涩的老师隔空交流，让我感到非常开心和满足，也给了我很多思考事情的角度～ https://t.co/AEstGkH6LL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2112677302513623202",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 803,
+          "following_count": 580,
+          "like_count": 11878,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 2681
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-27T09:07:41.000Z",
+        "description": "神父官方忏悔渠道：https://t.co/McdPgDmV8V",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yeseli_",
+                "end": 32,
+                "expanded_url": "https://ngl.link/yeseli_",
+                "start": 9,
+                "url": "https://t.co/McdPgDmV8V"
+              }
+            ]
+          }
+        },
+        "id": "2004841505161359360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112620545867231290",
+        "name": "yeseli_🫂",
+        "pinned_tweet_id": "2112212235171057770",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094124141989470208/cr2rJYGz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3076,
+          "following_count": 1865,
+          "like_count": 29164,
+          "listed_count": 0,
+          "media_count": 95,
+          "tweet_count": 2963
+        },
+        "url": "",
+        "username": "FogAfterHours",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

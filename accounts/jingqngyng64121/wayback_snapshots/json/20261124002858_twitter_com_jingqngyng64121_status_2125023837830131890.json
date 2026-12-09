@@ -1,0 +1,245 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2124903411950968928",
+    "created_at": "2026-11-24T00:28:58.000Z",
+    "display_text_range": [
+      15,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T01:28:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125023837830131890"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2114973531176112128",
+          "start": 0,
+          "username": "Yuki1161_pcpy"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125023837830131890",
+    "in_reply_to_user_id": "2114973531176112128",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124903411950968928",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yuki1161_pcpy 是"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2124903411950968928",
+        "created_at": "2026-11-24T00:28:58.000Z",
+        "display_text_range": [
+          15,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T01:28:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125023837830131890"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2114973531176112128",
+              "start": 0,
+              "username": "Yuki1161_pcpy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125023837830131890",
+        "in_reply_to_user_id": "2114973531176112128",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124903411950968928",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yuki1161_pcpy 是"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2114973531176112128",
+        "conversation_id": "2124903411950968928",
+        "created_at": "2026-11-23T16:30:26.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T17:30:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124903411950968928"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124903411950968928",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 494,
+          "like_count": 19,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "岐哥是好男孩吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2125023837830131890",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2122284503825871258",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117087525814890496/l6dobyQ2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 855,
+          "following_count": 624,
+          "like_count": 13461,
+          "listed_count": 0,
+          "media_count": 94,
+          "tweet_count": 3053
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-27T06:54:14.000Z",
+        "description": "早已逝去之人 早已宽恕之罪\n岐哥10世/唯一 @Cecey33\n🐱💊🔪🩸📷/混乱中立/欢迎探讨\n另一个我 @Yuki114514_DXM",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "Cecey33"
+              },
+              {
+                "end": 68,
+                "start": 53,
+                "username": "Yuki114514_DXM"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuki3mepcpy",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuki3mepcpy",
+                "start": 0,
+                "url": "https://t.co/RSnRV8boVj"
+              }
+            ]
+          }
+        },
+        "id": "2114973531176112128",
+        "is_identity_verified": false,
+        "location": "衫之宫区 北校 C栋天台",
+        "most_recent_tweet_id": "2125022941285143033",
+        "name": "岐哥¹⁰#心宿二",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114973531176112128/1794128113",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119461316771688448/0e8ISQeT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 283,
+          "following_count": 261,
+          "like_count": 104,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 193
+        },
+        "url": "https://t.co/RSnRV8boVj",
+        "username": "Yuki1161_pcpy",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

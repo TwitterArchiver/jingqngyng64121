@@ -1,0 +1,304 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2116896320904716288"
+      ],
+      "media_source_tweet_id": [
+        "2116896330564219312"
+      ]
+    },
+    "author_id": "1992506703678705664",
+    "conversation_id": "2116906818215858627",
+    "created_at": "2026-11-01T14:54:50.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T15:54:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116906818215858627"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2054196065172344832",
+          "start": 3,
+          "username": "GptRainy"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/PwY7vxheOm",
+          "end": 66,
+          "expanded_url": "https://x.com/GptRainy/status/2116896330564219312/photo/1",
+          "media_key": "3_2116896320904716288",
+          "start": 43,
+          "url": "https://t.co/PwY7vxheOm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116906818215858627",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2116896320904716288"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116896330564219312",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @GptRainy: 我想笑呢我每次吃pr就特别想打扫卫生收拾房间洗衣服。。。 https://t.co/PwY7vxheOm"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 548,
+        "media_key": "3_2116896320904716288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWC5_PHbYAA-fpW.jpg",
+        "width": 762
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116896320904716288"
+          ],
+          "media_source_tweet_id": [
+            "2116896330564219312"
+          ]
+        },
+        "author_id": "1992506703678705664",
+        "conversation_id": "2116906818215858627",
+        "created_at": "2026-11-01T14:54:50.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T15:54:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116906818215858627"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2054196065172344832",
+              "start": 3,
+              "username": "GptRainy"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/PwY7vxheOm",
+              "end": 66,
+              "expanded_url": "https://x.com/GptRainy/status/2116896330564219312/photo/1",
+              "media_key": "3_2116896320904716288",
+              "start": 43,
+              "url": "https://t.co/PwY7vxheOm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116906818215858627",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116896320904716288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116896330564219312",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @GptRainy: 我想笑呢我每次吃pr就特别想打扫卫生收拾房间洗衣服。。。 https://t.co/PwY7vxheOm"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116896320904716288"
+          ]
+        },
+        "author_id": "2054196065172344832",
+        "conversation_id": "2116896330564219312",
+        "created_at": "2026-11-01T14:13:09.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T15:13:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116896330564219312"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PwY7vxheOm",
+              "end": 52,
+              "expanded_url": "https://x.com/GptRainy/status/2116896330564219312/photo/1",
+              "media_key": "3_2116896320904716288",
+              "start": 29,
+              "url": "https://t.co/PwY7vxheOm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116896330564219312",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116896320904716288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 232,
+          "like_count": 16,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "我想笑呢我每次吃pr就特别想打扫卫生收拾房间洗衣服。。。 https://t.co/PwY7vxheOm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2116906818215858627",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116003519211954176/M-DdtCzB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 837,
+          "following_count": 602,
+          "like_count": 12648,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 2858
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-12T13:44:50.000Z",
+        "description": "19 · t-girl · Indie LLM dev\n｜Proud Shandongese｜Dr_g Abuser｜Socialist｜Traveler｜Transit nerd｜Smoker｜VOCALOID｜Cat mom🐈｜🇵🇸🇺🇦｜Abundance for all. Accelerate.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "angelkawaii.xyz",
+                "end": 23,
+                "expanded_url": "http://angelkawaii.xyz",
+                "start": 0,
+                "url": "https://t.co/LS2oOiyMOR"
+              }
+            ]
+          }
+        },
+        "id": "2054196065172344832",
+        "is_identity_verified": false,
+        "location": "Shandong",
+        "most_recent_tweet_id": "2116896330564219312",
+        "name": "小雨🏳️‍⚧️🏳️‍🌈",
+        "pinned_tweet_id": "2116095419784806811",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2054196065172344832/1791781845",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109511557835358208/kypJfwZt_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2207,
+          "following_count": 990,
+          "like_count": 3761,
+          "listed_count": 0,
+          "media_count": 465,
+          "tweet_count": 2029
+        },
+        "url": "https://t.co/LS2oOiyMOR",
+        "username": "GptRainy",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

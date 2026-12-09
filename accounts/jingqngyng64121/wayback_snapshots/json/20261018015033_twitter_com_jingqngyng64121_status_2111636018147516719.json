@@ -1,0 +1,219 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2111517650664992814",
+    "created_at": "2026-10-18T01:50:33.000Z",
+    "display_text_range": [
+      14,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T02:50:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111636018147516719"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1805978078914723840",
+          "start": 0,
+          "username": "DogDie_three"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111636018147516719",
+    "in_reply_to_user_id": "1805978078914723840",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111517650664992814",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DogDie_three 我现在离开手机就心慌"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2111517650664992814",
+        "created_at": "2026-10-18T01:50:33.000Z",
+        "display_text_range": [
+          14,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T02:50:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111636018147516719"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1805978078914723840",
+              "start": 0,
+              "username": "DogDie_three"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111636018147516719",
+        "in_reply_to_user_id": "1805978078914723840",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111517650664992814",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DogDie_three 我现在离开手机就心慌"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1805978078914723840",
+        "conversation_id": "2111517650664992814",
+        "created_at": "2026-10-17T18:00:12.000Z",
+        "display_text_range": [
+          0,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T19:00:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111517650664992814"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111517650664992814",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 391,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我的网瘾严重到退学玩手机的程度"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2111636018147516719",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 795,
+          "following_count": 566,
+          "like_count": 11667,
+          "listed_count": 0,
+          "media_count": 79,
+          "tweet_count": 2630
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-06-26T14:55:14.000Z",
+        "description": "給我煙，給我藥\n💊 🩸 🎨｜同類互fo",
+        "id": "1805978078914723840",
+        "is_identity_verified": false,
+        "location": "天國",
+        "most_recent_tweet_id": "2111633316088779230",
+        "name": "咽下我的衣冠冢",
+        "pinned_tweet_id": "2105737700783579271",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1805978078914723840/1719413972",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1805978249018920960/rE6iae4O_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 326,
+          "following_count": 314,
+          "like_count": 3548,
+          "listed_count": 0,
+          "media_count": 94,
+          "tweet_count": 1148
+        },
+        "url": "",
+        "username": "DogDie_three",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

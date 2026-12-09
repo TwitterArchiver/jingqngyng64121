@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2112888354954248333",
+    "created_at": "2026-10-21T13:05:47.000Z",
+    "display_text_range": [
+      10,
+      24
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-21T14:05:47.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112893110053450142"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1454495858083307521",
+          "start": 0,
+          "username": "BBY16lab"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112893110053450142",
+    "in_reply_to_user_id": "1454495858083307521",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112888354954248333",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@BBY16lab 看起来好好吃哦...🥢夹一块"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1440,
+        "media_key": "3_2112888327947059200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVJ8vV1agAAXbyG.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2112888354954248333",
+        "created_at": "2026-10-21T13:05:47.000Z",
+        "display_text_range": [
+          10,
+          24
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T14:05:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112893110053450142"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1454495858083307521",
+              "start": 0,
+              "username": "BBY16lab"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112893110053450142",
+        "in_reply_to_user_id": "1454495858083307521",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112888354954248333",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@BBY16lab 看起来好好吃哦...🥢夹一块"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112888327947059200"
+          ]
+        },
+        "author_id": "1454495858083307521",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2112888354954248333",
+        "created_at": "2026-10-21T12:46:54.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T13:46:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112888354954248333"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/efQF9ryc4l",
+              "end": 38,
+              "expanded_url": "https://x.com/BBY16lab/status/2112888354954248333/photo/1",
+              "media_key": "3_2112888327947059200",
+              "start": 15,
+              "url": "https://t.co/efQF9ryc4l"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112888354954248333",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112888327947059200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 30,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "锡想要，锡得到!（我的钱包… https://t.co/efQF9ryc4l"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2112893110053450142",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 804,
+          "following_count": 582,
+          "like_count": 11928,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 2692
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-10-30T17:10:26.000Z",
+        "description": "锡/锡锡/小锡   友一切 成分复杂\n真心碎碎念…  （内容可能会比较混乱 涉及自伤💊等行为）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/tatewa",
+                "end": 23,
+                "expanded_url": "https://ngl.link/tatewa",
+                "start": 0,
+                "url": "https://t.co/ubKpF5IuxD"
+              }
+            ]
+          }
+        },
+        "id": "1454495858083307521",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112891116916003264",
+        "name": "锡色蝶",
+        "pinned_tweet_id": "2100137256354742486",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1454495858083307521/1642517325",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1926128381436833793/eLQht1TC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1421,
+          "following_count": 1035,
+          "like_count": 33316,
+          "listed_count": 4,
+          "media_count": 228,
+          "tweet_count": 4924
+        },
+        "url": "https://t.co/ubKpF5IuxD",
+        "username": "BBY16lab",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

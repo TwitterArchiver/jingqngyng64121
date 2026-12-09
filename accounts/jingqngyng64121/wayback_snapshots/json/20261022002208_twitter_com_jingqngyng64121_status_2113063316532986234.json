@@ -1,0 +1,228 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2113063316532986234",
+    "created_at": "2026-10-22T00:22:08.000Z",
+    "display_text_range": [
+      0,
+      135
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T01:22:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113063316532986234"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2105813592591269888",
+          "start": 3,
+          "username": "piendeath"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113063316532986234",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4512
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112583431854969178",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @piendeath: cutting myself on purpose ✅✅✅✅👍🏻👍🏻✅✅✅✅☺️☺️☺️☺️☺️☺️☺️☺️☺️👌🏻👌🏻👌🏻\ncutting myself by accident 😢😢😢😢😢😢😭😭😭😮😮😭😭😭😭🙁😭🙁🙁🙁🙁🙁🙁🙁🙁🙁❌❌❌❌"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2113063316532986234",
+        "created_at": "2026-10-22T00:22:08.000Z",
+        "display_text_range": [
+          0,
+          135
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T01:22:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113063316532986234"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2105813592591269888",
+              "start": 3,
+              "username": "piendeath"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113063316532986234",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4512
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112583431854969178",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @piendeath: cutting myself on purpose ✅✅✅✅👍🏻👍🏻✅✅✅✅☺️☺️☺️☺️☺️☺️☺️☺️☺️👌🏻👌🏻👌🏻\ncutting myself by accident 😢😢😢😢😢😢😭😭😭😮😮😭😭😭😭🙁😭🙁🙁🙁🙁🙁🙁🙁🙁🙁❌❌❌❌"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2105813592591269888",
+        "conversation_id": "2112583431854969178",
+        "created_at": "2026-10-20T16:35:14.000Z",
+        "display_text_range": [
+          0,
+          120
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T17:35:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112583431854969178"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112583431854969178",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 228,
+          "impression_count": 61896,
+          "like_count": 13928,
+          "quote_count": 27,
+          "reply_count": 10,
+          "retweet_count": 4512
+        },
+        "reply_settings": "everyone",
+        "text": "cutting myself on purpose ✅✅✅✅👍🏻👍🏻✅✅✅✅☺️☺️☺️☺️☺️☺️☺️☺️☺️👌🏻👌🏻👌🏻\ncutting myself by accident 😢😢😢😢😢😢😭😭😭😮😮😭😭😭😭🙁😭🙁🙁🙁🙁🙁🙁🙁🙁🙁❌❌❌❌"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2113063316532986234",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 809,
+          "following_count": 584,
+          "like_count": 11981,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 2702
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-02T00:15:02.000Z",
+        "description": "⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀\n⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ιnternet αngel ♡\n⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ ⠀ en・pl・한・日本語 🆗\n⠀",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pienful.straw.page",
+                "end": 23,
+                "expanded_url": "https://pienful.straw.page",
+                "start": 0,
+                "url": "https://t.co/itRGDwwJwk"
+              }
+            ]
+          }
+        },
+        "id": "2105813592591269888",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113012941541032406",
+        "name": "hina♪",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2105813592591269888/1792514382",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112620877565063169/ugtGenHE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 411,
+          "following_count": 302,
+          "like_count": 4772,
+          "listed_count": 1,
+          "media_count": 142,
+          "tweet_count": 1745
+        },
+        "url": "https://t.co/itRGDwwJwk",
+        "username": "piendeath",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

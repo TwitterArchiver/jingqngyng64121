@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2110307483344605500",
+    "created_at": "2026-10-14T09:51:26.000Z",
+    "display_text_range": [
+      0,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T10:51:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110307483344605500"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1921808692204453888",
+          "start": 3,
+          "username": "shitimtiredx1"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110307483344605500",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 75
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110210528689991954",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @shitimtiredx1: 你是妓女我就攒钱买你，你是母狗我就收养你，你是婊子我就爱你，你是泼妇我就和你一起发疯，你是贱货我就和你一起下坠，你是穷人我就和你一起要饭，没关系你是什么样我都爱你，只要是你就好"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2110307483344605500",
+        "created_at": "2026-10-14T09:51:26.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T10:51:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110307483344605500"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1921808692204453888",
+              "start": 3,
+              "username": "shitimtiredx1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110307483344605500",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 75
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110210528689991954",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @shitimtiredx1: 你是妓女我就攒钱买你，你是母狗我就收养你，你是婊子我就爱你，你是泼妇我就和你一起发疯，你是贱货我就和你一起下坠，你是穷人我就和你一起要饭，没关系你是什么样我都爱你，只要是你就好"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1921808692204453888",
+        "conversation_id": "2110210528689991954",
+        "created_at": "2026-10-14T03:26:10.000Z",
+        "display_text_range": [
+          0,
+          88
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T04:26:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110210528689991954"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110210528689991954",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 54,
+          "impression_count": 18048,
+          "like_count": 571,
+          "quote_count": 14,
+          "reply_count": 33,
+          "retweet_count": 75
+        },
+        "reply_settings": "everyone",
+        "text": "你是妓女我就攒钱买你，你是母狗我就收养你，你是婊子我就爱你，你是泼妇我就和你一起发疯，你是贱货我就和你一起下坠，你是穷人我就和你一起要饭，没关系你是什么样我都爱你，只要是你就好"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2110307483344605500",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 791,
+          "following_count": 566,
+          "like_count": 11423,
+          "listed_count": 0,
+          "media_count": 78,
+          "tweet_count": 2559
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-12T06:04:43.000Z",
+        "description": "🚪128",
+        "id": "1921808692204453888",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110210528689991954",
+        "name": "狠话太逼真",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1921808692204453888/1784735952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2079959279969419264/nPyav38G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 246,
+          "following_count": 45,
+          "like_count": 414,
+          "listed_count": 0,
+          "media_count": 21,
+          "tweet_count": 325
+        },
+        "url": "",
+        "username": "shitimtiredx1",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

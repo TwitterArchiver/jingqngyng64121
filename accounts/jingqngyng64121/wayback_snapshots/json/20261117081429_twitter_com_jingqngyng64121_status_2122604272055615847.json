@@ -1,0 +1,299 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2122589042097496089",
+    "created_at": "2026-11-17T08:14:29.000Z",
+    "display_text_range": [
+      29,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T09:14:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122604272055615847"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2107115481236930560",
+          "start": 0,
+          "username": "Jiaaovy_2nd"
+        },
+        {
+          "end": 28,
+          "id": "2089362780633931776",
+          "start": 13,
+          "username": "chooselifehnvj"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122604272055615847",
+    "in_reply_to_user_id": "2107115481236930560",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122600959109136706",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Jiaaovy_2nd @chooselifehnvj 哦坤"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2122589042097496089",
+        "created_at": "2026-11-17T08:14:29.000Z",
+        "display_text_range": [
+          29,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T09:14:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122604272055615847"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2107115481236930560",
+              "start": 0,
+              "username": "Jiaaovy_2nd"
+            },
+            {
+              "end": 28,
+              "id": "2089362780633931776",
+              "start": 13,
+              "username": "chooselifehnvj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122604272055615847",
+        "in_reply_to_user_id": "2107115481236930560",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122600959109136706",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Jiaaovy_2nd @chooselifehnvj 哦坤"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2107115481236930560",
+        "conversation_id": "2122589042097496089",
+        "created_at": "2026-11-17T08:01:19.000Z",
+        "display_text_range": [
+          33,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T09:01:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122600959109136706"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1992506703678705664",
+              "start": 0,
+              "username": "jingqngyng64121"
+            },
+            {
+              "end": 32,
+              "id": "2089362780633931776",
+              "start": 17,
+              "username": "chooselifehnvj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122600959109136706",
+        "in_reply_to_user_id": "1992506703678705664",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122600710412050632",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jingqngyng64121 @chooselifehnvj 策划药"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2122604272055615847",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2122284503825871258",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117087525814890496/l6dobyQ2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 855,
+          "following_count": 620,
+          "like_count": 13338,
+          "listed_count": 0,
+          "media_count": 91,
+          "tweet_count": 3013
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-05T14:29:31.000Z",
+        "description": "加博尔·马泰医生说，成瘾的背后是痛苦。不要问他为什么成瘾，你要问他的痛苦是什么。\n\n一个普通的低能儿｜生产日期2013.5.28｜回信息慢且不及时\n\n🔪💊🚬 | 友一切 | 互fo查成分｜品客勿扰 \n\n保质期至2033.5.28｜请在最赏味期间享用\n\n异性加我v/q🚪30只过同类\n\n第一人格@Jiaaov_y",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 155,
+                "start": 146,
+                "username": "Jiaaov_y"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/jiaaov_y85087",
+                "end": 23,
+                "expanded_url": "https://ngl.link/jiaaov_y85087",
+                "start": 0,
+                "url": "https://t.co/AkFsXQw9TA"
+              }
+            ]
+          }
+        },
+        "id": "2107115481236930560",
+        "is_identity_verified": false,
+        "location": "第三新東京市",
+        "most_recent_tweet_id": "2122600959109136706",
+        "name": "²颜慕（寻回互fo 普瑞停售",
+        "pinned_tweet_id": "2120348562093719908",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2107115481236930560/1792300668",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111687024298295296/4WoV0Wcd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 315,
+          "following_count": 280,
+          "like_count": 1854,
+          "listed_count": 0,
+          "media_count": 67,
+          "tweet_count": 759
+        },
+        "url": "https://t.co/AkFsXQw9TA",
+        "username": "Jiaaovy_2nd",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-17T14:49:05.000Z",
+        "description": "💊都回 友所有人\n声明：本人不滥用任何物质 所有都是经医师开具处方严格按照医师指导服用 请不要问我感觉/渠道 统一回复我不知道我不清楚 因为我是按照处方服用 本人严格尊守国家法律法规 无不良影响",
+        "id": "2089362780633931776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122590609055855015",
+        "name": "桥克力",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105188862494711808/kTOei-_C_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 435,
+          "following_count": 549,
+          "like_count": 2887,
+          "listed_count": 2,
+          "media_count": 149,
+          "tweet_count": 1956
+        },
+        "url": "",
+        "username": "chooselifehnvj",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

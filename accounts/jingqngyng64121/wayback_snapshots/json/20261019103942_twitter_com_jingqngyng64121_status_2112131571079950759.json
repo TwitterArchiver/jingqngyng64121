@@ -1,0 +1,230 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2112066105829470329",
+    "created_at": "2026-10-19T10:39:42.000Z",
+    "display_text_range": [
+      8,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T11:39:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112131571079950759"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2085457755243167744",
+          "start": 0,
+          "username": "HR3EOO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112131571079950759",
+    "in_reply_to_user_id": "2085457755243167744",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112066105829470329",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HR3EOO 不要死哦，摸摸你"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2112066105829470329",
+        "created_at": "2026-10-19T10:39:42.000Z",
+        "display_text_range": [
+          8,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T11:39:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112131571079950759"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2085457755243167744",
+              "start": 0,
+              "username": "HR3EOO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112131571079950759",
+        "in_reply_to_user_id": "2085457755243167744",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112066105829470329",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HR3EOO 不要死哦，摸摸你"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2085457755243167744",
+        "conversation_id": "2112066105829470329",
+        "created_at": "2026-10-19T06:19:34.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T07:19:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112066105829470329"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112066105829470329",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "我不知道该怎么办啊，我好讨厌我好崩溃呀，我好想死，我真的好想死，好想死，好想死，好想死，好想死，要是现在能死就好了，好难过，好难受，为什么要这样对我，好难受，我好想死，好想死啊，好难受，我不想跟任何人交流，我只想一个人，要是我没来到这个世界上就好了，我不想让自己存在，我好想死，我每天都好想死啊，我好想死，这个念头一直在围着我转，我遇到任何麻烦事我就想死，我好想死，我好想死我好。好痛苦，好难受，我感觉我就是像在无病呻吟一样，其实我也没什么问题吧，为什么要天天想死呢？死只是弱者的选择，我是一个弱者啊，我好难受，我觉得自己好废物，我好想死，好想死，好想死，好想死，好想死啊，好难受，好想哭，但我不喜欢哭，感觉流泪，非常不舒服，这会让我觉得自己是一个弱者，我非常讨厌哭，好难受啊，好难受，好难过，我好难过，我也好想开心，做一个开朗的人啊。开朗的人你们才会喜欢吧，我现在一直在散播负面情绪，我每天都要发负面帖子，你们看了肯定也不好受吧，肯定觉得我发神经了吧。我好难过啊，好难受，我不需要任何人喜欢我，你们不要喜欢我了，之前是因为我可爱才喜欢我的，现在别喜欢我了，我已经不可爱了，可爱这个词真的好刺眼啊。好讨厌，我不知道为什么会这样，为什么要这样？为什么这么对我好难受，好难过，我现在都好想笑，我难受的时候只会说好难过，好想死，好讨厌～真是让人可悲的文化水平，我悲伤的时候只能说出这点，好难过，好想死，好想死啊…"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 575,
+          "like_count": 27,
+          "quote_count": 0,
+          "reply_count": 15,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我不知道该怎么办啊，我好讨厌我好崩溃呀，我好想死，我真的好想死，好想死，好想死，好想死，好想死，要是现在能死就好了，好难过，好难受，为什么要这样对我，好难受，我好想死，好想死啊，好难受，我不想跟任何人交流，我只想一个人，要是我没来到这个世界上就好了，我不想让自己存在，我好想死，我"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2112131571079950759",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 800,
+          "following_count": 575,
+          "like_count": 11761,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 2652
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-06T20:11:53.000Z",
+        "description": "=穆穆(2.0)\n2012｜女\n发碎碎念的，可能负面帖子较多\n防炸号: @FNXEOO",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 43,
+                "start": 36,
+                "username": "FNXEOO"
+              }
+            ]
+          }
+        },
+        "id": "2085457755243167744",
+        "is_identity_verified": false,
+        "location": "Your heart♡",
+        "most_recent_tweet_id": "2112084147602862331",
+        "name": "hr3eoo",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085457755243167744/1790492663",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104104851718422528/ooGu9HWn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 456,
+          "following_count": 336,
+          "like_count": 13904,
+          "listed_count": 2,
+          "media_count": 129,
+          "tweet_count": 2164
+        },
+        "url": "",
+        "username": "HR3EOO",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

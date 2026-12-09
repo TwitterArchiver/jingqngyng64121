@@ -1,0 +1,320 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2113577800045375490",
+    "created_at": "2026-10-23T10:26:30.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T11:26:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113577800045375490"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1257977880841080832",
+          "start": 3,
+          "username": "NEKONO14"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113577800045375490",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 226
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108654935210610761",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @NEKONO14: 宝宝们，请转一下，如果你的朋友想要自杀，如果你的朋友本身不想死去，她只是太绝望了，在等别人向她伸出援手，那就请不要让她在绝望的死去，这不是什么圣母，请别骂我，如果一个人真的想死，是救不回来的，如果她在绝望里面还有希望走向死亡，那就有一定的概率可以救回…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2344,
+        "media_key": "3_2108654898527277056",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUNydUSbEAAtp-B.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2344,
+        "media_key": "3_2108654908375482368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUNyd4-awAALBw1.jpg",
+        "width": 1080
+      },
+      {
+        "height": 2344,
+        "media_key": "3_2108654918596968448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUNyefDaQAASNF8.jpg",
+        "width": 1080
+      },
+      {
+        "height": 629,
+        "media_key": "3_2108654928562700288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUNyfELbQAAPVwd.jpg",
+        "width": 802
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2113577800045375490",
+        "created_at": "2026-10-23T10:26:30.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T11:26:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113577800045375490"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1257977880841080832",
+              "start": 3,
+              "username": "NEKONO14"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113577800045375490",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 226
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108654935210610761",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @NEKONO14: 宝宝们，请转一下，如果你的朋友想要自杀，如果你的朋友本身不想死去，她只是太绝望了，在等别人向她伸出援手，那就请不要让她在绝望的死去，这不是什么圣母，请别骂我，如果一个人真的想死，是救不回来的，如果她在绝望里面还有希望走向死亡，那就有一定的概率可以救回…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108654898527277056",
+            "3_2108654908375482368",
+            "3_2108654918596968448",
+            "3_2108654928562700288"
+          ]
+        },
+        "author_id": "1257977880841080832",
+        "conversation_id": "2108654935210610761",
+        "created_at": "2026-10-09T20:24:48.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T21:24:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108654935210610761"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ws1CjEm5J9",
+              "end": 165,
+              "expanded_url": "https://x.com/NEKONO14/status/2108654935210610761/photo/1",
+              "media_key": "3_2108654898527277056",
+              "start": 142,
+              "url": "https://t.co/ws1CjEm5J9"
+            },
+            {
+              "display_url": "pic.x.com/ws1CjEm5J9",
+              "end": 165,
+              "expanded_url": "https://x.com/NEKONO14/status/2108654935210610761/photo/1",
+              "media_key": "3_2108654908375482368",
+              "start": 142,
+              "url": "https://t.co/ws1CjEm5J9"
+            },
+            {
+              "display_url": "pic.x.com/ws1CjEm5J9",
+              "end": 165,
+              "expanded_url": "https://x.com/NEKONO14/status/2108654935210610761/photo/1",
+              "media_key": "3_2108654918596968448",
+              "start": 142,
+              "url": "https://t.co/ws1CjEm5J9"
+            },
+            {
+              "display_url": "pic.x.com/ws1CjEm5J9",
+              "end": 165,
+              "expanded_url": "https://x.com/NEKONO14/status/2108654935210610761/photo/1",
+              "media_key": "3_2108654928562700288",
+              "start": 142,
+              "url": "https://t.co/ws1CjEm5J9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108654935210610761",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108654898527277056"
+          },
+          {
+            "media_key": "3_2108654908375482368"
+          },
+          {
+            "media_key": "3_2108654918596968448"
+          },
+          {
+            "media_key": "3_2108654928562700288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 324,
+          "impression_count": 46095,
+          "like_count": 1072,
+          "quote_count": 20,
+          "reply_count": 59,
+          "retweet_count": 226
+        },
+        "reply_settings": "everyone",
+        "text": "宝宝们，请转一下，如果你的朋友想要自杀，如果你的朋友本身不想死去，她只是太绝望了，在等别人向她伸出援手，那就请不要让她在绝望的死去，这不是什么圣母，请别骂我，如果一个人真的想死，是救不回来的，如果她在绝望里面还有希望走向死亡，那就有一定的概率可以救回来\n请转发求求了，编辑于3月4日 https://t.co/ws1CjEm5J9"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2113577800045375490",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 811,
+          "following_count": 590,
+          "like_count": 12114,
+          "listed_count": 0,
+          "media_count": 84,
+          "tweet_count": 2744
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-05-06T10:18:06.000Z",
+        "description": "私は妃宮千早／O割クーポン／再フォーカス・再抑圧／ADHD／C-PTSD／薬理学と心理学が好き／同じような人には無限に親切／性別はお姉さん大人／お姉さんは永遠にあなたを愛します",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/mantoka",
+                "end": 23,
+                "expanded_url": "https://ngl.link/mantoka",
+                "start": 0,
+                "url": "https://t.co/RIH6N1kVpb"
+              }
+            ]
+          }
+        },
+        "id": "1257977880841080832",
+        "is_identity_verified": false,
+        "location": "惠泉女子学院",
+        "most_recent_tweet_id": "2113553719719866849",
+        "name": "御门千早",
+        "pinned_tweet_id": "2108654935210610761",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1257977880841080832/1792346585",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112988733511548928/qbd_Ye0__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 331,
+          "following_count": 148,
+          "like_count": 219,
+          "listed_count": 1,
+          "media_count": 146,
+          "tweet_count": 965
+        },
+        "url": "https://t.co/RIH6N1kVpb",
+        "username": "NEKONO14",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

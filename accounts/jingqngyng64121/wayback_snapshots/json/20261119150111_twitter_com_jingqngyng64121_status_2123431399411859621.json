@@ -1,0 +1,241 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2123431399411859621",
+    "created_at": "2026-11-19T15:01:11.000Z",
+    "display_text_range": [
+      0,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T16:01:11.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123431399411859621"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 4,
+          "start": 0,
+          "tag": "小鹿神"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/liu_lu43456/st…",
+          "end": 38,
+          "expanded_url": "https://twitter.com/liu_lu43456/status/2122486868130619392",
+          "start": 15,
+          "url": "https://t.co/sqiXizWFu7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123431399411859621",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122486868130619392",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "#小鹿神 好想吃阿片呀你懂的 https://t.co/sqiXizWFu7"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2123431399411859621",
+        "created_at": "2026-11-19T15:01:11.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T16:01:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123431399411859621"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 4,
+              "start": 0,
+              "tag": "小鹿神"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/liu_lu43456/st…",
+              "end": 38,
+              "expanded_url": "https://twitter.com/liu_lu43456/status/2122486868130619392",
+              "start": 15,
+              "url": "https://t.co/sqiXizWFu7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123431399411859621",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122486868130619392",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "#小鹿神 好想吃阿片呀你懂的 https://t.co/sqiXizWFu7"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1912916776519954432",
+        "conversation_id": "2122486868130619392",
+        "created_at": "2026-11-17T00:27:57.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T01:27:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122486868130619392"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 103,
+              "start": 99,
+              "tag": "小鹿神"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122486868130619392",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 15851,
+          "like_count": 105,
+          "quote_count": 89,
+          "reply_count": 38,
+          "retweet_count": 35
+        },
+        "reply_settings": "everyone",
+        "text": "抽奖时间到，虽然发晚了点\n11.17-11.20\n第一名：四颗1161\n第二名：三颗1161\n第三名:二颗1161\n安慰奖两个，奖品为一个1161\n规则和之前略有不同，转发引用，不低于五字，并打上 #小鹿神 tag才是视为参加，记住规则，转到引用打上tag其次新号，没有od内容者，新号或没内容不计入"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2123431399411859621",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2122284503825871258",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117087525814890496/l6dobyQ2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 861,
+          "following_count": 626,
+          "like_count": 13425,
+          "listed_count": 0,
+          "media_count": 94,
+          "tweet_count": 3037
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-04-17T17:11:35.000Z",
+        "description": "🟪MBTI:INTP-T🟣/5w4🧬/处女座♍/MtX🏳️‍⚧️/给点钱钱给我钱/平等歧视所有人/禁止政治讨论吵架/✟昇天✟平易近人/当我好友吧💗/聊天消失/难主动/行星小鹿，游荡宇宙/",
+        "id": "1912916776519954432",
+        "is_identity_verified": false,
+        "location": "石家庄市",
+        "most_recent_tweet_id": "2122491126687162768",
+        "name": "Gyouboshi小鹿＃毕宿五",
+        "pinned_tweet_id": "2089748590751359342",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1912916776519954432/1753627866",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2065994757302566912/A2aCzvVM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 692,
+          "following_count": 148,
+          "like_count": 425,
+          "listed_count": 3,
+          "media_count": 455,
+          "tweet_count": 3143
+        },
+        "url": "",
+        "username": "liu_lu43456",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

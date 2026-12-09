@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2128656386024436010",
+    "created_at": "2026-12-04T01:03:25.000Z",
+    "display_text_range": [
+      0,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-04T02:03:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128656386024436010"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1521495865067806720",
+          "start": 3,
+          "username": "ikbjnakoxw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128656386024436010",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 695
+    },
+    "referenced_tweets": [
+      {
+        "id": "2128341860271984945",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ikbjnakoxw: 中国短短几年经历了耽美被禁，选秀被禁，耽改被禁，韩娱被禁，同人展被砍，日漫被限就算了，现在连ai漫剧也要整改，但凡你稍微上头的有一点火苗中国都会掐灭，致力于把我一切感兴趣的娱乐都搞没"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2128656386024436010",
+        "created_at": "2026-12-04T01:03:25.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-04T02:03:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128656386024436010"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1521495865067806720",
+              "start": 3,
+              "username": "ikbjnakoxw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128656386024436010",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 695
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128341860271984945",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ikbjnakoxw: 中国短短几年经历了耽美被禁，选秀被禁，耽改被禁，韩娱被禁，同人展被砍，日漫被限就算了，现在连ai漫剧也要整改，但凡你稍微上头的有一点火苗中国都会掐灭，致力于把我一切感兴趣的娱乐都搞没"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1521495865067806720",
+        "conversation_id": "2128341860271984945",
+        "created_at": "2026-12-03T04:13:36.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-03T05:13:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2128341860271984945"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2128341860271984945",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 776,
+          "impression_count": 660942,
+          "like_count": 9886,
+          "quote_count": 122,
+          "reply_count": 351,
+          "retweet_count": 695
+        },
+        "reply_settings": "everyone",
+        "text": "中国短短几年经历了耽美被禁，选秀被禁，耽改被禁，韩娱被禁，同人展被砍，日漫被限就算了，现在连ai漫剧也要整改，但凡你稍微上头的有一点火苗中国都会掐灭，致力于把我一切感兴趣的娱乐都搞没"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2128656392643092524",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2122284503825871258",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117087525814890496/l6dobyQ2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 860,
+          "following_count": 632,
+          "like_count": 13551,
+          "listed_count": 0,
+          "media_count": 94,
+          "tweet_count": 3098
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-03T14:24:30.000Z",
+        "description": "明媚，大方，通透，聪慧，优雅，美丽的完美女人 自用VPN https://t.co/WeDqHK0DMZ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "kugou2.cloud/#/register?cod…",
+                "end": 52,
+                "expanded_url": "https://kugou2.cloud/#/register?code=Mey2uFxm",
+                "start": 29,
+                "url": "https://t.co/WeDqHK0DMZ"
+              }
+            ]
+          }
+        },
+        "id": "1521495865067806720",
+        "is_identity_verified": false,
+        "location": "天上人间",
+        "most_recent_tweet_id": "2128562523465294044",
+        "name": "菡",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1521495865067806720/1792259110",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127306471532847105/JjSryTpF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9848,
+          "following_count": 321,
+          "like_count": 7875,
+          "listed_count": 14,
+          "media_count": 569,
+          "tweet_count": 5281
+        },
+        "url": "",
+        "username": "ikbjnakoxw",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

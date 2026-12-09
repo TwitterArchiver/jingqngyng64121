@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2117851872237367599",
+    "created_at": "2026-11-04T09:26:30.000Z",
+    "display_text_range": [
+      15,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-04T10:26:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117911355927994695"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1529373912764514304",
+          "start": 0,
+          "username": "AigXiApbPKiX3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117911355927994695",
+    "in_reply_to_user_id": "1529373912764514304",
+    "lang": "und",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117851872237367599",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AigXiApbPKiX3 20g..."
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 400,
+        "media_key": "3_2117851861936222208",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWQfDC2bsAAmcZQ.jpg",
+        "width": 400
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2117851872237367599",
+        "created_at": "2026-11-04T09:26:30.000Z",
+        "display_text_range": [
+          15,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T10:26:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117911355927994695"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1529373912764514304",
+              "start": 0,
+              "username": "AigXiApbPKiX3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117911355927994695",
+        "in_reply_to_user_id": "1529373912764514304",
+        "lang": "und",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117851872237367599",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AigXiApbPKiX3 20g..."
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117851861936222208"
+          ]
+        },
+        "author_id": "1529373912764514304",
+        "conversation_id": "2117851872237367599",
+        "created_at": "2026-11-04T05:30:08.000Z",
+        "display_text_range": [
+          0,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T06:30:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117851872237367599"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/7DG7EQlXAi",
+              "end": 58,
+              "expanded_url": "https://x.com/AigXiApbPKiX3/status/2117851872237367599/photo/1",
+              "media_key": "3_2117851861936222208",
+              "start": 35,
+              "url": "https://t.co/7DG7EQlXAi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117851872237367599",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117851861936222208"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 278,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "普瑞巴林原粉\n20g\n我从未觉得如此疯魔\n春风 你最后到底看到了什么 https://t.co/7DG7EQlXAi"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2117911355927994695",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117087525814890496/l6dobyQ2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 848,
+          "following_count": 610,
+          "like_count": 12802,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 2882
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-25T08:08:57.000Z",
+        "description": "世界に迷惑をかげましょう",
+        "id": "1529373912764514304",
+        "is_identity_verified": false,
+        "location": "IP属地：支那",
+        "most_recent_tweet_id": "2117900894868283735",
+        "name": "レリック",
+        "pinned_tweet_id": "2099148720801767704",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1529373912764514304/1767080737",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2009458384773492736/PjBe_ohx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 393,
+          "following_count": 844,
+          "like_count": 39674,
+          "listed_count": 1,
+          "media_count": 252,
+          "tweet_count": 1969
+        },
+        "url": "",
+        "username": "AigXiApbPKiX3",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

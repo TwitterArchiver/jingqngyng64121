@@ -1,0 +1,349 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2118097498640453667",
+    "created_at": "2026-11-05T04:52:46.000Z",
+    "display_text_range": [
+      29,
+      38
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T05:52:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118204857194779045"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2114973531176112128",
+          "start": 0,
+          "username": "Yuki1161_pcpy"
+        },
+        {
+          "end": 28,
+          "id": "1956350631981236224",
+          "start": 15,
+          "username": "nerorel_1330"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118204857194779045",
+    "in_reply_to_user_id": "2114973531176112128",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118097498640453667",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yuki1161_pcpy @nerorel_1330 我尿了 我来找你了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3596,
+        "media_key": "3_2118097476733550592",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWT-btRawAAb8T1.jpg",
+        "width": 1839
+      },
+      {
+        "height": 3826,
+        "media_key": "3_2118097488825733120",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWT-caUa0AADIRN.jpg",
+        "width": 1841
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2118097498640453667",
+        "created_at": "2026-11-05T04:52:46.000Z",
+        "display_text_range": [
+          29,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T05:52:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118204857194779045"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2114973531176112128",
+              "start": 0,
+              "username": "Yuki1161_pcpy"
+            },
+            {
+              "end": 28,
+              "id": "1956350631981236224",
+              "start": 15,
+              "username": "nerorel_1330"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118204857194779045",
+        "in_reply_to_user_id": "2114973531176112128",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118097498640453667",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yuki1161_pcpy @nerorel_1330 我尿了 我来找你了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118097476733550592",
+            "3_2118097488825733120"
+          ]
+        },
+        "author_id": "2114973531176112128",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118097498640453667",
+        "created_at": "2026-11-04T21:46:10.000Z",
+        "display_text_range": [
+          0,
+          82
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-04T22:46:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118097498640453667"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uoM1VTHNmW",
+              "end": 106,
+              "expanded_url": "https://x.com/Yuki1161_pcpy/status/2118097498640453667/photo/1",
+              "media_key": "3_2118097476733550592",
+              "start": 83,
+              "url": "https://t.co/uoM1VTHNmW"
+            },
+            {
+              "display_url": "pic.x.com/uoM1VTHNmW",
+              "end": 106,
+              "expanded_url": "https://x.com/Yuki1161_pcpy/status/2118097498640453667/photo/1",
+              "media_key": "3_2118097488825733120",
+              "start": 83,
+              "url": "https://t.co/uoM1VTHNmW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118097498640453667",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2118097476733550592"
+          },
+          {
+            "media_key": "3_2118097488825733120"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 923,
+          "like_count": 54,
+          "quote_count": 0,
+          "reply_count": 27,
+          "retweet_count": 40
+        },
+        "reply_settings": "everyone",
+        "text": "不幸的，岐哥9世已经无法与您互动，让我们为他默哀八秒钟\n求互关帮转.....巡回、、、、\n转发关注 评论抽5个8.8r  100fo之后开奖\n\n帮助悲惨老实人，请🥺 https://t.co/uoM1VTHNmW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2118204857194779045",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117087525814890496/l6dobyQ2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 846,
+          "following_count": 610,
+          "like_count": 12827,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 2896
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-27T06:54:14.000Z",
+        "description": "早已逝去之人 早已宽恕之罪\n岐哥10世/爱人 @Cecey33",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 23,
+                "username": "Cecey33"
+              }
+            ]
+          }
+        },
+        "id": "2114973531176112128",
+        "is_identity_verified": false,
+        "location": "衫之宫区 北校 C栋天台",
+        "most_recent_tweet_id": "2118122698429944109",
+        "name": "岐哥¹⁰#心宿二",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114973531176112128/1793828863",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114974933390622720/6_UMDm-w_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 74,
+          "following_count": 38,
+          "like_count": 5,
+          "listed_count": 0,
+          "media_count": 3,
+          "tweet_count": 9
+        },
+        "url": "",
+        "username": "Yuki1161_pcpy",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-15T13:42:02.000Z",
+        "description": "05/顺女/LGBTQ+🌈友好/💊🚬💉/日常/键政\n主要是发些碎碎念，实际上备忘录躺着一大堆话\n传播药理知识，追求健康生活\n小号@HeJiaLeehh\nhttps://t.co/K8YxMOq4o7",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 75,
+                "start": 64,
+                "username": "HeJiaLeehh"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/nerorel_1330",
+                "end": 99,
+                "expanded_url": "https://ngl.link/nerorel_1330",
+                "start": 76,
+                "url": "https://t.co/K8YxMOq4o7"
+              }
+            ]
+          }
+        },
+        "id": "1956350631981236224",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118175721415954706",
+        "name": "伊藤",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1956350631981236224/1789645952",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100601519473381377/TVnRNHdJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 396,
+          "following_count": 229,
+          "like_count": 1124,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 550
+        },
+        "url": "",
+        "username": "nerorel_1330",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

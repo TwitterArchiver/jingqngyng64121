@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2120224617516367872"
+      ],
+      "media_source_tweet_id": [
+        "2120224629788967124"
+      ]
+    },
+    "author_id": "1992506703678705664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2120317211768471681",
+    "created_at": "2026-11-11T00:46:31.000Z",
+    "display_text_range": [
+      0,
+      98
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T01:46:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120317211768471681"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1843671138028634112",
+          "start": 3,
+          "username": "MZWFXS6"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/sxrGczZDL2",
+          "end": 98,
+          "expanded_url": "https://x.com/MZWFXS6/status/2120224629788967124/photo/1",
+          "media_key": "3_2120224617516367872",
+          "start": 75,
+          "url": "https://t.co/sxrGczZDL2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120317211768471681",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2120224617516367872"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 4
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120224629788967124",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @MZWFXS6: 接到热心群众举报，前ODer\n\n用户ID：-418-_\nUID：356739595\nIP：山东\n\n自查身边的人，保护好自己 https://t.co/sxrGczZDL2"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1290,
+        "media_key": "3_2120224617516367872",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWyNDmMaAAAqPf4.jpg",
+        "width": 1172
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120224617516367872"
+          ],
+          "media_source_tweet_id": [
+            "2120224629788967124"
+          ]
+        },
+        "author_id": "1992506703678705664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120317211768471681",
+        "created_at": "2026-11-11T00:46:31.000Z",
+        "display_text_range": [
+          0,
+          98
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T01:46:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120317211768471681"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1843671138028634112",
+              "start": 3,
+              "username": "MZWFXS6"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/sxrGczZDL2",
+              "end": 98,
+              "expanded_url": "https://x.com/MZWFXS6/status/2120224629788967124/photo/1",
+              "media_key": "3_2120224617516367872",
+              "start": 75,
+              "url": "https://t.co/sxrGczZDL2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120317211768471681",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120224617516367872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120224629788967124",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @MZWFXS6: 接到热心群众举报，前ODer\n\n用户ID：-418-_\nUID：356739595\nIP：山东\n\n自查身边的人，保护好自己 https://t.co/sxrGczZDL2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120224617516367872"
+          ]
+        },
+        "author_id": "1843671138028634112",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2120224629788967124",
+        "created_at": "2026-11-10T18:38:38.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T19:38:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120224629788967124"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sxrGczZDL2",
+              "end": 85,
+              "expanded_url": "https://x.com/MZWFXS6/status/2120224629788967124/photo/1",
+              "media_key": "3_2120224617516367872",
+              "start": 62,
+              "url": "https://t.co/sxrGczZDL2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120224629788967124",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120224617516367872"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2069,
+          "like_count": 24,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "接到热心群众举报，前ODer\n\n用户ID：-418-_\nUID：356739595\nIP：山东\n\n自查身边的人，保护好自己 https://t.co/sxrGczZDL2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2120317211768471681",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117087525814890496/l6dobyQ2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 848,
+          "following_count": 617,
+          "like_count": 13102,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 2937
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-08T15:14:00.000Z",
+        "description": "独立思考 明辨是非",
+        "id": "1843671138028634112",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120224629788967124",
+        "name": "XY小鸢",
+        "pinned_tweet_id": "2117545619510464638",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1843671138028634112/1786209064",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1903932146886291456/9167aXhJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 444,
+          "following_count": 402,
+          "like_count": 2254,
+          "listed_count": 0,
+          "media_count": 6,
+          "tweet_count": 126
+        },
+        "url": "",
+        "username": "MZWFXS6",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

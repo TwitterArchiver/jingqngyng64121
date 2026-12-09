@@ -1,0 +1,302 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2112504369442922571",
+    "created_at": "2026-10-20T12:26:39.000Z",
+    "display_text_range": [
+      29,
+      31
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T13:26:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112520873035047222"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2090508242518487040",
+          "start": 0,
+          "username": "Raindropmuii"
+        },
+        {
+          "end": 28,
+          "id": "1626209229542666240",
+          "start": 14,
+          "username": "Himenoskyland"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112520873035047222",
+    "in_reply_to_user_id": "2090508242518487040",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112504369442922571",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Raindropmuii @Himenoskyland 顿顿"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2112504369442922571",
+        "created_at": "2026-10-20T12:26:39.000Z",
+        "display_text_range": [
+          29,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T13:26:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112520873035047222"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2090508242518487040",
+              "start": 0,
+              "username": "Raindropmuii"
+            },
+            {
+              "end": 28,
+              "id": "1626209229542666240",
+              "start": 14,
+              "username": "Himenoskyland"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112520873035047222",
+        "in_reply_to_user_id": "2090508242518487040",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112504369442922571",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Raindropmuii @Himenoskyland 顿顿"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090508242518487040",
+        "conversation_id": "2112504369442922571",
+        "created_at": "2026-10-20T11:21:04.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T12:21:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112504369442922571"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2112504369442922571",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 968,
+          "like_count": 45,
+          "quote_count": 0,
+          "reply_count": 38,
+          "retweet_count": 33
+        },
+        "reply_settings": "everyone",
+        "text": "庆祝百fo抽奖帖\n一等奖:66CNY 一名\n二等奖:33CNY 一名\n三等奖:11CNY 三名\n关注转发点赞评论即可参与  10月24日零点开奖 由Gork开奖"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2112520873035047222",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 803,
+          "following_count": 583,
+          "like_count": 11839,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 2677
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-20T18:40:04.000Z",
+        "description": "=三三\n一个双相和重度焦虑的问题儿童。\n我的天呐，不挽春大人@S4UFML",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 37,
+                "start": 30,
+                "username": "S4UFML"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/raindropmuii",
+                "end": 23,
+                "expanded_url": "https://ngl.link/raindropmuii",
+                "start": 0,
+                "url": "https://t.co/QjTwJgM8Ho"
+              }
+            ]
+          }
+        },
+        "id": "2090508242518487040",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112518565798814021",
+        "name": "Ritsuka",
+        "pinned_tweet_id": "2111613257035460674",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090508242518487040/1791773858",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108458595805466624/hhk-MYSV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 180,
+          "following_count": 174,
+          "like_count": 1834,
+          "listed_count": 0,
+          "media_count": 34,
+          "tweet_count": 989
+        },
+        "url": "https://t.co/QjTwJgM8Ho",
+        "username": "Raindropmuii",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-16T13:18:24.000Z",
+        "description": "我叫姬野真｜读陀｜打喷｜oder｜分裂情感性障碍｜ftx｜enby🏳️‍⚧️｜he/they｜欢迎oder和酷儿互fo！\n提问箱：https://t.co/xj61wXuyyi",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/skyland57437",
+                "end": 88,
+                "expanded_url": "https://ngl.link/skyland57437",
+                "start": 65,
+                "url": "https://t.co/xj61wXuyyi"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+Y_aYh0eqcfZmY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+Y_aYh0eqcfZmYjZl",
+                "start": 0,
+                "url": "https://t.co/SeILV16VVi"
+              }
+            ]
+          }
+        },
+        "id": "1626209229542666240",
+        "is_identity_verified": false,
+        "location": "🚪52/88/288",
+        "most_recent_tweet_id": "2112517878515953872",
+        "name": "小真",
+        "pinned_tweet_id": "2097616666016489840",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1626209229542666240/1792418257",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112161336679612416/iH17y-UC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 717,
+          "following_count": 282,
+          "like_count": 2310,
+          "listed_count": 1,
+          "media_count": 81,
+          "tweet_count": 1374
+        },
+        "url": "https://t.co/SeILV16VVi",
+        "username": "Himenoskyland",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

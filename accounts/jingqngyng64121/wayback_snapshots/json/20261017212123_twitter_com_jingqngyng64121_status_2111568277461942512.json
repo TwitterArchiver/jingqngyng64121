@@ -1,0 +1,326 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111492791008452608"
+      ],
+      "media_source_tweet_id": [
+        "2111492803700429005"
+      ]
+    },
+    "author_id": "1992506703678705664",
+    "conversation_id": "2111568277461942512",
+    "created_at": "2026-10-17T21:21:23.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T22:21:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111568277461942512"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "2059149411007991808",
+          "start": 3,
+          "username": "wndsfefoumxlw6"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/sDa3xDL4q6",
+          "end": 53,
+          "expanded_url": "https://x.com/wndsfefoumxlw6/status/2111492803700429005/photo/1",
+          "media_key": "3_2111492791008452608",
+          "start": 30,
+          "url": "https://t.co/sDa3xDL4q6"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111568277461942512",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111492791008452608"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111492803700429005",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @wndsfefoumxlw6: 根本就没有这种网吧 https://t.co/sDa3xDL4q6"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2481,
+        "media_key": "3_2111492791008452608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU2HgZnbYAAikZv.jpg",
+        "width": 1395
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111492791008452608"
+          ],
+          "media_source_tweet_id": [
+            "2111492803700429005"
+          ]
+        },
+        "author_id": "1992506703678705664",
+        "conversation_id": "2111568277461942512",
+        "created_at": "2026-10-17T21:21:23.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T22:21:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111568277461942512"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2059149411007991808",
+              "start": 3,
+              "username": "wndsfefoumxlw6"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/sDa3xDL4q6",
+              "end": 53,
+              "expanded_url": "https://x.com/wndsfefoumxlw6/status/2111492803700429005/photo/1",
+              "media_key": "3_2111492791008452608",
+              "start": 30,
+              "url": "https://t.co/sDa3xDL4q6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111568277461942512",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111492791008452608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111492803700429005",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @wndsfefoumxlw6: 根本就没有这种网吧 https://t.co/sDa3xDL4q6"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111492791008452608"
+          ]
+        },
+        "author_id": "2059149411007991808",
+        "conversation_id": "2111492803700429005",
+        "created_at": "2026-10-17T16:21:28.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T17:21:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111492803700429005"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/sDa3xDL4q6",
+              "end": 33,
+              "expanded_url": "https://x.com/wndsfefoumxlw6/status/2111492803700429005/photo/1",
+              "media_key": "3_2111492791008452608",
+              "start": 10,
+              "url": "https://t.co/sDa3xDL4q6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111492803700429005",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111492791008452608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 4723,
+          "like_count": 146,
+          "quote_count": 1,
+          "reply_count": 18,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "根本就没有这种网吧 https://t.co/sDa3xDL4q6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2111568277461942512",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 795,
+          "following_count": 566,
+          "like_count": 11600,
+          "listed_count": 0,
+          "media_count": 78,
+          "tweet_count": 2612
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-05-26T05:48:02.000Z",
+        "description": "mtx/19/寻找人生的意义中…@NicoleTravabgk\n主人：@MercuricCyanide\n自用梯子https://t.co/89bWiflqis",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 31,
+                "start": 16,
+                "username": "NicoleTravabgk"
+              },
+              {
+                "end": 51,
+                "start": 35,
+                "username": "MercuricCyanide"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "一分机场.com/#/register?cod…",
+                "end": 79,
+                "expanded_url": "https://xn--4gqx1hgtfdmt.com/#/register?code=A0AcLjlJ",
+                "start": 56,
+                "url": "https://t.co/89bWiflqis"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/abbxjss",
+                "end": 23,
+                "expanded_url": "https://t.me/abbxjss",
+                "start": 0,
+                "url": "https://t.co/nSeU2CutUo"
+              }
+            ]
+          }
+        },
+        "id": "2059149411007991808",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111526270383370345",
+        "name": "洛",
+        "pinned_tweet_id": "2068301713518559522",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2059149411007991808/1780217819",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2068983175825768448/d4A3YDEC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1804,
+          "following_count": 347,
+          "like_count": 9517,
+          "listed_count": 3,
+          "media_count": 577,
+          "tweet_count": 4587
+        },
+        "url": "https://t.co/nSeU2CutUo",
+        "username": "wndsfefoumxlw6",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

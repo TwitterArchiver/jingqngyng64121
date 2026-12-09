@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2115649051291181370",
+    "created_at": "2026-10-29T12:04:39.000Z",
+    "display_text_range": [
+      17,
+      95
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T13:04:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115776826802913286"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1992964789300289536",
+          "start": 0,
+          "username": "Qv5s7TGiem94746"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115776826802913286",
+    "in_reply_to_user_id": "1992964789300289536",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115757640613814361",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Qv5s7TGiem94746 主要是我前几天犯病被叫家长了，在我没意识的时候那个领导问我妈知不知道我玩推特，问她知不知道我在吃什么药，前提是我之前已经被知晓吃的药是什么了，所以我挺怕的。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2115649051291181370",
+        "created_at": "2026-10-29T12:04:39.000Z",
+        "display_text_range": [
+          17,
+          95
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T13:04:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115776826802913286"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1992964789300289536",
+              "start": 0,
+              "username": "Qv5s7TGiem94746"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115776826802913286",
+        "in_reply_to_user_id": "1992964789300289536",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115757640613814361",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Qv5s7TGiem94746 主要是我前几天犯病被叫家长了，在我没意识的时候那个领导问我妈知不知道我玩推特，问她知不知道我在吃什么药，前提是我之前已经被知晓吃的药是什么了，所以我挺怕的。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992964789300289536",
+        "conversation_id": "2115649051291181370",
+        "created_at": "2026-10-29T10:48:25.000Z",
+        "display_text_range": [
+          17,
+          94
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T11:48:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115757640613814361"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1992506703678705664",
+              "start": 0,
+              "username": "jingqngyng64121"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115757640613814361",
+        "in_reply_to_user_id": "1992506703678705664",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 36,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115649051291181370",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jingqngyng64121 不会，校园网只能知道你翻墙，梯子会加密内容，别说校园网了，哪怕运营商也只能知道你用了什么软件，而不能知道你具体写了哪些，当然了你用什么输入法，这个算特例。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2115776826802913286",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 831,
+          "following_count": 610,
+          "like_count": 12405,
+          "listed_count": 0,
+          "media_count": 86,
+          "tweet_count": 2834
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-24T14:34:54.000Z",
+        "description": "泛性恋男，友跨\n不知道为什么突然就变成社会民主主义了\n虽然我一直追随新自由主义导师\n高效政府，宪政主义，自由意志，程序合法，权力民授。\n检验政府产业政策是否优异的唯一标准是利润率几何，补贴出效率拉胯总是见到，补贴出不挣钱的高新技术产业是第一次见，还效率很高，就是不挣钱。",
+        "id": "1992964789300289536",
+        "is_identity_verified": false,
+        "location": "没错，巴西人给我发台胞证了",
+        "most_recent_tweet_id": "2115773222356758958",
+        "name": "山田梅花🇺🇦🇧🇷🇪🇺",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992964789300289536/1791301638",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107497936930361344/1xiHwFAq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 187,
+          "following_count": 192,
+          "like_count": 2026,
+          "listed_count": 1,
+          "media_count": 32,
+          "tweet_count": 878
+        },
+        "url": "",
+        "username": "Qv5s7TGiem94746",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

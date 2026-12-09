@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2123436697635705012",
+    "created_at": "2026-11-19T15:22:14.000Z",
+    "display_text_range": [
+      0,
+      53
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T16:22:14.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123436697635705012"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1553187825507393536",
+          "start": 3,
+          "username": "terimeta_ch"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123436697635705012",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 129
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123084479040549233",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @terimeta_ch: じゃ、自殺するねーん！\nいい人生でした。私へ、お疲れ様！\n\nありがとう！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2123436697635705012",
+        "created_at": "2026-11-19T15:22:14.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T16:22:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123436697635705012"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1553187825507393536",
+              "start": 3,
+              "username": "terimeta_ch"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123436697635705012",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 129
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123084479040549233",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @terimeta_ch: じゃ、自殺するねーん！\nいい人生でした。私へ、お疲れ様！\n\nありがとう！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1553187825507393536",
+        "conversation_id": "2123084479040549233",
+        "created_at": "2026-11-18T16:02:39.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T17:02:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123084479040549233"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123084479040549233",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 524,
+          "impression_count": 1611905,
+          "like_count": 2958,
+          "quote_count": 53,
+          "reply_count": 277,
+          "retweet_count": 129
+        },
+        "reply_settings": "everyone",
+        "text": "じゃ、自殺するねーん！\nいい人生でした。私へ、お疲れ様！\n\nありがとう！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2123436697635705012",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2122284503825871258",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117087525814890496/l6dobyQ2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 861,
+          "following_count": 626,
+          "like_count": 13438,
+          "listed_count": 0,
+          "media_count": 94,
+          "tweet_count": 3039
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-07-30T01:18:31.000Z",
+        "description": "病み垢/♀/済/病み垢フォロバ/片思い気分/仲良くしてね❣\n星になるまで殴り書き",
+        "id": "1553187825507393536",
+        "is_identity_verified": false,
+        "location": "💍います",
+        "most_recent_tweet_id": "2123084479040549233",
+        "name": "てりめたﾁｬﾝ",
+        "pinned_tweet_id": "2110991005898166537",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110985002473447424/1qYasN9j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 275,
+          "following_count": 104,
+          "like_count": 1828,
+          "listed_count": 9,
+          "media_count": 1,
+          "tweet_count": 545
+        },
+        "url": "",
+        "username": "terimeta_ch",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

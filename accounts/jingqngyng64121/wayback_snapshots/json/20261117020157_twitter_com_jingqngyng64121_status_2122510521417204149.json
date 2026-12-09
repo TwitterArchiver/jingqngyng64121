@@ -1,0 +1,387 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121442681926946816",
+        "3_2121442681931149312"
+      ],
+      "media_source_tweet_id": [
+        "2121442694723768776",
+        "2121442694723768776"
+      ]
+    },
+    "author_id": "1992506703678705664",
+    "conversation_id": "2122510521417204149",
+    "created_at": "2026-11-17T02:01:57.000Z",
+    "display_text_range": [
+      0,
+      77
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T03:01:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122510521417204149"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 45,
+          "start": 41,
+          "tag": "门槛妹"
+        },
+        {
+          "end": 49,
+          "start": 46,
+          "tag": "女高"
+        },
+        {
+          "end": 53,
+          "start": 50,
+          "tag": "金主"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2121430550976372736",
+          "start": 3,
+          "username": "xiaozaoqvq_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/GzPnJJeSyC",
+          "end": 77,
+          "expanded_url": "https://x.com/xiaozaoqvq_/status/2121442694723768776/photo/1",
+          "media_key": "3_2121442681926946816",
+          "start": 54,
+          "url": "https://t.co/GzPnJJeSyC"
+        },
+        {
+          "display_url": "pic.x.com/GzPnJJeSyC",
+          "end": 77,
+          "expanded_url": "https://x.com/xiaozaoqvq_/status/2121442694723768776/photo/2",
+          "media_key": "3_2121442681931149312",
+          "start": 54,
+          "url": "https://t.co/GzPnJJeSyC"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122510521417204149",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2121442681926946816"
+      },
+      {
+        "media_key": "3_2121442681931149312"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121442694723768776",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @xiaozaoqvq_: P1是我的课表 求哥哥入个🚪吧 吃不上饭了呜呜 #门槛妹 #女高 #金主 https://t.co/GzPnJJeSyC"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1177,
+        "media_key": "3_2121442681926946816",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXDg4RubkAArt4Z.jpg",
+        "width": 1290
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2121442681931149312",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXDg4RvbsAApzEQ.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121442681926946816",
+            "3_2121442681931149312"
+          ],
+          "media_source_tweet_id": [
+            "2121442694723768776",
+            "2121442694723768776"
+          ]
+        },
+        "author_id": "1992506703678705664",
+        "conversation_id": "2122510521417204149",
+        "created_at": "2026-11-17T02:01:57.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T03:01:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122510521417204149"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 45,
+              "start": 41,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 49,
+              "start": 46,
+              "tag": "女高"
+            },
+            {
+              "end": 53,
+              "start": 50,
+              "tag": "金主"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2121430550976372736",
+              "start": 3,
+              "username": "xiaozaoqvq_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GzPnJJeSyC",
+              "end": 77,
+              "expanded_url": "https://x.com/xiaozaoqvq_/status/2121442694723768776/photo/1",
+              "media_key": "3_2121442681926946816",
+              "start": 54,
+              "url": "https://t.co/GzPnJJeSyC"
+            },
+            {
+              "display_url": "pic.x.com/GzPnJJeSyC",
+              "end": 77,
+              "expanded_url": "https://x.com/xiaozaoqvq_/status/2121442694723768776/photo/2",
+              "media_key": "3_2121442681931149312",
+              "start": 54,
+              "url": "https://t.co/GzPnJJeSyC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122510521417204149",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121442681926946816"
+          },
+          {
+            "media_key": "3_2121442681931149312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121442694723768776",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @xiaozaoqvq_: P1是我的课表 求哥哥入个🚪吧 吃不上饭了呜呜 #门槛妹 #女高 #金主 https://t.co/GzPnJJeSyC"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121442681926946816",
+            "3_2121442681931149312"
+          ]
+        },
+        "author_id": "2121430550976372736",
+        "conversation_id": "2121442694723768776",
+        "created_at": "2026-11-14T03:18:47.000Z",
+        "display_text_range": [
+          0,
+          36
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T04:18:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121442694723768776"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 28,
+              "start": 24,
+              "tag": "门槛妹"
+            },
+            {
+              "end": 32,
+              "start": 29,
+              "tag": "女高"
+            },
+            {
+              "end": 36,
+              "start": 33,
+              "tag": "金主"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/GzPnJJeSyC",
+              "end": 60,
+              "expanded_url": "https://x.com/xiaozaoqvq_/status/2121442694723768776/photo/1",
+              "media_key": "3_2121442681926946816",
+              "start": 37,
+              "url": "https://t.co/GzPnJJeSyC"
+            },
+            {
+              "display_url": "pic.x.com/GzPnJJeSyC",
+              "end": 60,
+              "expanded_url": "https://x.com/xiaozaoqvq_/status/2121442694723768776/photo/2",
+              "media_key": "3_2121442681931149312",
+              "start": 37,
+              "url": "https://t.co/GzPnJJeSyC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121442694723768776",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121442681926946816"
+          },
+          {
+            "media_key": "3_2121442681931149312"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 662,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "P1是我的课表 求哥哥入个🚪吧 吃不上饭了呜呜 #门槛妹 #女高 #金主 https://t.co/GzPnJJeSyC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2122510521417204149",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2122284503825871258",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117087525814890496/l6dobyQ2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 855,
+          "following_count": 620,
+          "like_count": 13323,
+          "listed_count": 0,
+          "media_count": 91,
+          "tweet_count": 3007
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-14T02:31:45.000Z",
+        "description": "",
+        "id": "2121430550976372736",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122408372037361992",
+        "name": "小早",
+        "pinned_tweet_id": "2121442694723768776",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2121430550976372736/1794623594",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121431009589960704/v0n81aGv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15,
+          "following_count": 4,
+          "like_count": 4,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 26
+        },
+        "url": "",
+        "username": "xiaozaoqvq_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

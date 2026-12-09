@@ -1,0 +1,254 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2121393554560016708",
+    "created_at": "2026-11-14T00:03:31.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-14T01:03:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121393554560016708"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2118365387645726720",
+          "start": 3,
+          "username": "17sisyphus"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121393554560016708",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121370851778183477",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @17sisyphus: 这破星球真无聊，没有龙，没有精灵，没有法师，什么都没有，全是傻逼"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2121393554560016708",
+        "created_at": "2026-11-14T00:03:31.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T01:03:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121393554560016708"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2118365387645726720",
+              "start": 3,
+              "username": "17sisyphus"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121393554560016708",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121370851778183477",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @17sisyphus: 这破星球真无聊，没有龙，没有精灵，没有法师，什么都没有，全是傻逼"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2118365387645726720",
+        "conversation_id": "2121370851778183477",
+        "created_at": "2026-11-13T22:33:18.000Z",
+        "display_text_range": [
+          0,
+          32
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T23:33:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121370851778183477"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/0nemoresec/sta…",
+              "end": 56,
+              "expanded_url": "https://twitter.com/0nemoresec/status/2121347863288656232",
+              "start": 33,
+              "url": "https://t.co/zGtPGDTqFW"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121370851778183477",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 55,
+          "like_count": 6,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121347863288656232",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这破星球真无聊，没有龙，没有精灵，没有法师，什么都没有，全是傻逼 https://t.co/zGtPGDTqFW"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2121393554560016708",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117087525814890496/l6dobyQ2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 845,
+          "following_count": 617,
+          "like_count": 13190,
+          "listed_count": 0,
+          "media_count": 90,
+          "tweet_count": 2962
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-05T15:36:46.000Z",
+        "description": "无性别enby/🛸Trip report🛸/偏爱@Numiouoo \n药理help/互动互fo/友全部💞/社交障碍(私信若慢回致歉)\n所有内容仅供参考科普⚠️支持科学减害⚠️提倡遵循医嘱！",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 33,
+                "start": 24,
+                "username": "Numiouoo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/fanwei_17",
+                "end": 23,
+                "expanded_url": "https://ngl.link/fanwei_17",
+                "start": 0,
+                "url": "https://t.co/3mq0crCVjB"
+              }
+            ]
+          }
+        },
+        "id": "2118365387645726720",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121381186530652354",
+        "name": "反冑的Sisyphus (3.0互fo寻回",
+        "pinned_tweet_id": "2118445191988449763",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2118365387645726720/1793902829",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118867069320224768/Kn5nFHLp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 328,
+          "following_count": 139,
+          "like_count": 166,
+          "listed_count": 1,
+          "media_count": 9,
+          "tweet_count": 61
+        },
+        "url": "https://t.co/3mq0crCVjB",
+        "username": "17sisyphus",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

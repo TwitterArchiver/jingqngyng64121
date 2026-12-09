@@ -1,0 +1,264 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2113593596876079343",
+    "created_at": "2026-10-23T12:26:36.000Z",
+    "display_text_range": [
+      9,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-23T13:26:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113608022127968391"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "1517113519522873344",
+          "start": 0,
+          "username": "xxNYAS_"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113608022127968391",
+    "in_reply_to_user_id": "1517113519522873344",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113593596876079343",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xxNYAS_ 哎呦美甲好漂亮"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2113593592216190976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVT-LH-WgAACFXx.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2113593596876079343",
+        "created_at": "2026-10-23T12:26:36.000Z",
+        "display_text_range": [
+          9,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T13:26:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113608022127968391"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1517113519522873344",
+              "start": 0,
+              "username": "xxNYAS_"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113608022127968391",
+        "in_reply_to_user_id": "1517113519522873344",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113593596876079343",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xxNYAS_ 哎呦美甲好漂亮"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113593592216190976"
+          ]
+        },
+        "author_id": "1517113519522873344",
+        "conversation_id": "2113593596876079343",
+        "created_at": "2026-10-23T11:29:16.000Z",
+        "display_text_range": [
+          0,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-23T12:29:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113593596876079343"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BF51AM1BmF",
+              "end": 38,
+              "expanded_url": "https://x.com/xxNYAS_/status/2113593596876079343/photo/1",
+              "media_key": "3_2113593592216190976",
+              "start": 15,
+              "url": "https://t.co/BF51AM1BmF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113593596876079343",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113593592216190976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 163,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "老大我今天曠課在家裡打遊戲吧 https://t.co/BF51AM1BmF"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2113608022127968391",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 812,
+          "following_count": 590,
+          "like_count": 12125,
+          "listed_count": 0,
+          "media_count": 85,
+          "tweet_count": 2748
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-21T12:10:42.000Z",
+        "description": "にゃんぱいあスキ/♀/AB型/うお座.雙魚\n🩹⛓️🌧️❄️🥛🤍💉🩺\n安唯実明やすいみあき:@MEASUREMEN7加油加油\n主播殿下:@eliza_to_show11注意身體",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 57,
+                "start": 45,
+                "username": "MEASUREMEN7"
+              },
+              {
+                "end": 83,
+                "start": 67,
+                "username": "eliza_to_show11"
+              }
+            ]
+          }
+        },
+        "id": "1517113519522873344",
+        "is_identity_verified": false,
+        "location": "ダンボール",
+        "most_recent_tweet_id": "2113601515977900364",
+        "name": "すこやすい.",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1517113519522873344/1766330831",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2028627863331586048/onHzy_Oo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1932,
+          "following_count": 1208,
+          "like_count": 19658,
+          "listed_count": 7,
+          "media_count": 416,
+          "tweet_count": 3852
+        },
+        "url": "",
+        "username": "xxNYAS_",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

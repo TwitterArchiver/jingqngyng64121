@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2110350241258221896",
+    "created_at": "2026-10-14T12:41:20.000Z",
+    "display_text_range": [
+      0,
+      100
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-14T13:41:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110350241258221896"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2004841505161359360",
+          "start": 3,
+          "username": "FogAfterHours"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110350241258221896",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110297078907740646",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @FogAfterHours: 我无法接受我以老年痴呆的方式死去，这对还在乎我的人是一种情感的折磨，我宁愿在清醒中离开，也不想给别人带来过度的伤害和折磨，并且这种情感可能是对方一生中都难以释怀的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2110350241258221896",
+        "created_at": "2026-10-14T12:41:20.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T13:41:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110350241258221896"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2004841505161359360",
+              "start": 3,
+              "username": "FogAfterHours"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110350241258221896",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110297078907740646",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @FogAfterHours: 我无法接受我以老年痴呆的方式死去，这对还在乎我的人是一种情感的折磨，我宁愿在清醒中离开，也不想给别人带来过度的伤害和折磨，并且这种情感可能是对方一生中都难以释怀的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2004841505161359360",
+        "conversation_id": "2110297078907740646",
+        "created_at": "2026-10-14T09:10:05.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T10:10:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110297078907740646"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2110297078907740646",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 532,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "我无法接受我以老年痴呆的方式死去，这对还在乎我的人是一种情感的折磨，我宁愿在清醒中离开，也不想给别人带来过度的伤害和折磨，并且这种情感可能是对方一生中都难以释怀的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2110350241258221896",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 791,
+          "following_count": 566,
+          "like_count": 11434,
+          "listed_count": 0,
+          "media_count": 78,
+          "tweet_count": 2565
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-27T09:07:41.000Z",
+        "description": "匿名提问🙋：https://t.co/McdPgDnsYt",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yeseli_",
+                "end": 29,
+                "expanded_url": "https://ngl.link/yeseli_",
+                "start": 6,
+                "url": "https://t.co/McdPgDnsYt"
+              }
+            ]
+          }
+        },
+        "id": "2004841505161359360",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110349401466286281",
+        "name": "yeseli_",
+        "pinned_tweet_id": "2109665714097324373",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094124141989470208/cr2rJYGz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3105,
+          "following_count": 2027,
+          "like_count": 22056,
+          "listed_count": 0,
+          "media_count": 41,
+          "tweet_count": 1589
+        },
+        "url": "",
+        "username": "FogAfterHours",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

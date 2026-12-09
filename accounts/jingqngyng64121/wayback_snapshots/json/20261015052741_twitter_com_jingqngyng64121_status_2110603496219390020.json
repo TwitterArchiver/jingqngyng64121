@@ -1,0 +1,358 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2110461466080059392",
+        "3_2110461466067468288"
+      ],
+      "media_source_tweet_id": [
+        "2110461475542450448",
+        "2110461475542450448"
+      ]
+    },
+    "author_id": "1992506703678705664",
+    "conversation_id": "2110603496219390020",
+    "created_at": "2026-10-15T05:27:41.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-15T06:27:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2110603496219390020"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2103590351080771584",
+          "start": 3,
+          "username": "uwu8964"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/dgqltZPN34",
+          "end": 44,
+          "expanded_url": "https://x.com/uwu8964/status/2110461475542450448/photo/1",
+          "media_key": "3_2110461466080059392",
+          "start": 21,
+          "url": "https://t.co/dgqltZPN34"
+        },
+        {
+          "display_url": "pic.x.com/dgqltZPN34",
+          "end": 44,
+          "expanded_url": "https://x.com/uwu8964/status/2110461475542450448/photo/1",
+          "media_key": "3_2110461466067468288",
+          "start": 21,
+          "url": "https://t.co/dgqltZPN34"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2110603496219390020",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2110461466080059392"
+      },
+      {
+        "media_key": "3_2110461466067468288"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2110461475542450448",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @uwu8964: 。？这是情头吗 https://t.co/dgqltZPN34"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 479,
+        "media_key": "3_2110461466080059392",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUndhY3aIAAXF01.jpg",
+        "width": 494
+      },
+      {
+        "height": 479,
+        "media_key": "3_2110461466067468288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUndhY0aAAA-20V.jpg",
+        "width": 480
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110461466080059392",
+            "3_2110461466067468288"
+          ],
+          "media_source_tweet_id": [
+            "2110461475542450448",
+            "2110461475542450448"
+          ]
+        },
+        "author_id": "1992506703678705664",
+        "conversation_id": "2110603496219390020",
+        "created_at": "2026-10-15T05:27:41.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-15T06:27:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2110603496219390020"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2103590351080771584",
+              "start": 3,
+              "username": "uwu8964"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/dgqltZPN34",
+              "end": 44,
+              "expanded_url": "https://x.com/uwu8964/status/2110461475542450448/photo/1",
+              "media_key": "3_2110461466080059392",
+              "start": 21,
+              "url": "https://t.co/dgqltZPN34"
+            },
+            {
+              "display_url": "pic.x.com/dgqltZPN34",
+              "end": 44,
+              "expanded_url": "https://x.com/uwu8964/status/2110461475542450448/photo/1",
+              "media_key": "3_2110461466067468288",
+              "start": 21,
+              "url": "https://t.co/dgqltZPN34"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110603496219390020",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110461466080059392"
+          },
+          {
+            "media_key": "3_2110461466067468288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110461475542450448",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @uwu8964: 。？这是情头吗 https://t.co/dgqltZPN34"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2110461466080059392",
+            "3_2110461466067468288"
+          ]
+        },
+        "author_id": "2103590351080771584",
+        "conversation_id": "2110461475542450448",
+        "created_at": "2026-10-14T20:03:20.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T21:03:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2110461475542450448"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/dgqltZPN34",
+              "end": 31,
+              "expanded_url": "https://x.com/uwu8964/status/2110461475542450448/photo/1",
+              "media_key": "3_2110461466080059392",
+              "start": 8,
+              "url": "https://t.co/dgqltZPN34"
+            },
+            {
+              "display_url": "pic.x.com/dgqltZPN34",
+              "end": 31,
+              "expanded_url": "https://x.com/uwu8964/status/2110461475542450448/photo/1",
+              "media_key": "3_2110461466067468288",
+              "start": 8,
+              "url": "https://t.co/dgqltZPN34"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2110461475542450448",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2110461466080059392"
+          },
+          {
+            "media_key": "3_2110461466067468288"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 332,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "。？这是情头吗 https://t.co/dgqltZPN34"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2110603496219390020",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 791,
+          "following_count": 567,
+          "like_count": 11460,
+          "listed_count": 0,
+          "media_count": 78,
+          "tweet_count": 2572
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-25T21:01:40.000Z",
+        "description": "最愛的杯子@7q468438x8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 19,
+                "start": 5,
+                "username": "7q468438x8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/_fanqie._.toma…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/_fanqie._.tomato_/clo",
+                "start": 0,
+                "url": "https://t.co/mLNyqFM1Qa"
+              }
+            ]
+          }
+        },
+        "id": "2103590351080771584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2110602918076588518",
+        "name": "這裏沒有你想看的。",
+        "pinned_tweet_id": "2105370737829916693",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2103590351080771584/1790794541",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2105368005270228993/ORHAOaDx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 733,
+          "following_count": 315,
+          "like_count": 1287,
+          "listed_count": 3,
+          "media_count": 67,
+          "tweet_count": 783
+        },
+        "url": "https://t.co/mLNyqFM1Qa",
+        "username": "uwu8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

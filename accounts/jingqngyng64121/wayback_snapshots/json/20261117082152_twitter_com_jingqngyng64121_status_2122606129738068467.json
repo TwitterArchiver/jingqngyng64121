@@ -1,0 +1,313 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2122219091956297728"
+      ],
+      "media_source_tweet_id": [
+        "2122219702936367323"
+      ]
+    },
+    "author_id": "1992506703678705664",
+    "conversation_id": "2122606129738068467",
+    "created_at": "2026-11-17T08:21:52.000Z",
+    "display_text_range": [
+      0,
+      39
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T09:21:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122606129738068467"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2044052419932209152",
+          "start": 3,
+          "username": "philo49627"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/oBlhJLp8oL",
+          "end": 39,
+          "expanded_url": "https://x.com/philo49627/status/2122219702936367323/video/1",
+          "media_key": "13_2122219091956297728",
+          "start": 16,
+          "url": "https://t.co/oBlhJLp8oL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122606129738068467",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2122219091956297728"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122219702936367323",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @philo49627: https://t.co/oBlhJLp8oL"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 53220,
+        "height": 720,
+        "media_key": "13_2122219091956297728",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122219091956297728/img/1uQaB5W47TNyJxoD.jpg",
+        "public_metrics": {
+          "view_count": 1760
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122219091956297728/vid/avc1/480x270/VMB0OWnEMXVP4FCI.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122219091956297728/vid/avc1/640x360/1kZGKBuuVybpLxB1.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122219091956297728/vid/avc1/1280x720/4I-PvAS3TVSc2LPK.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122219091956297728/pl/GN12LPz0JQf1nOyd.m3u8?v=aea"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122219091956297728"
+          ],
+          "media_source_tweet_id": [
+            "2122219702936367323"
+          ]
+        },
+        "author_id": "1992506703678705664",
+        "conversation_id": "2122606129738068467",
+        "created_at": "2026-11-17T08:21:52.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T09:21:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122606129738068467"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2044052419932209152",
+              "start": 3,
+              "username": "philo49627"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/oBlhJLp8oL",
+              "end": 39,
+              "expanded_url": "https://x.com/philo49627/status/2122219702936367323/video/1",
+              "media_key": "13_2122219091956297728",
+              "start": 16,
+              "url": "https://t.co/oBlhJLp8oL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122606129738068467",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2122219091956297728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122219702936367323",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @philo49627: https://t.co/oBlhJLp8oL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122219091956297728"
+          ]
+        },
+        "author_id": "2044052419932209152",
+        "conversation_id": "2122219702936367323",
+        "created_at": "2026-11-16T06:46:20.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T07:46:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122219702936367323"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oBlhJLp8oL",
+              "end": 23,
+              "expanded_url": "https://x.com/philo49627/status/2122219702936367323/video/1",
+              "media_key": "13_2122219091956297728",
+              "start": 0,
+              "url": "https://t.co/oBlhJLp8oL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122219702936367323",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2122219091956297728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 12,
+          "impression_count": 2531,
+          "like_count": 70,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/oBlhJLp8oL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2122606129738068467",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2122284503825871258",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117087525814890496/l6dobyQ2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 855,
+          "following_count": 620,
+          "like_count": 13348,
+          "listed_count": 0,
+          "media_count": 91,
+          "tweet_count": 3014
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-14T13:57:39.000Z",
+        "description": "2012.04.22 山东小伙 然后呢，我的浮木不要了我 我的前途无疑是灰暗的 空悲切，，，",
+        "id": "2044052419932209152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122594533091512430",
+        "name": "NPC.#绪",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109198504698802176/Xnp0iJ_c_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 90,
+          "following_count": 230,
+          "like_count": 147,
+          "listed_count": 0,
+          "media_count": 7,
+          "tweet_count": 106
+        },
+        "url": "",
+        "username": "philo49627",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

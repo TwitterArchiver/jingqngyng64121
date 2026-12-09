@@ -1,0 +1,373 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2120004801501229456",
+    "created_at": "2026-11-19T03:29:54.000Z",
+    "display_text_range": [
+      45,
+      49
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T04:29:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123257429240766675"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2119997960876699648",
+          "start": 0,
+          "username": "user_name_0402"
+        },
+        {
+          "end": 28,
+          "id": "1715793403307610112",
+          "start": 16,
+          "username": "aichansaiko"
+        },
+        {
+          "end": 44,
+          "id": "2038693274907709440",
+          "start": 29,
+          "username": "user_name_0401"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123257429240766675",
+    "in_reply_to_user_id": "2119997960876699648",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120004801501229456",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@user_name_0402 @aichansaiko @user_name_0401 互fo嘛"
+  },
+  "errors": [
+    {
+      "detail": "User has been suspended: [user_name_0401].",
+      "parameter": "entities.mentions.username",
+      "resource_id": "user_name_0401",
+      "resource_type": "user",
+      "title": "Forbidden",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "user_name_0401"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 1210,
+        "media_key": "3_2120004793280368640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWvFIJGaEAAThlf.jpg",
+        "width": 1284
+      },
+      {
+        "height": 1284,
+        "media_key": "3_2120004793280372736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWvFIJGaIAAaoSc.jpg",
+        "width": 1284
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2120004801501229456",
+        "created_at": "2026-11-19T03:29:54.000Z",
+        "display_text_range": [
+          45,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T04:29:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123257429240766675"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2119997960876699648",
+              "start": 0,
+              "username": "user_name_0402"
+            },
+            {
+              "end": 28,
+              "id": "1715793403307610112",
+              "start": 16,
+              "username": "aichansaiko"
+            },
+            {
+              "end": 44,
+              "id": "2038693274907709440",
+              "start": 29,
+              "username": "user_name_0401"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123257429240766675",
+        "in_reply_to_user_id": "2119997960876699648",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120004801501229456",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@user_name_0402 @aichansaiko @user_name_0401 互fo嘛"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120004793280368640",
+            "3_2120004793280372736"
+          ]
+        },
+        "author_id": "2119997960876699648",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2120004801501229456",
+        "created_at": "2026-11-10T04:05:07.000Z",
+        "display_text_range": [
+          0,
+          81
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T05:05:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120004801501229456"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2038693274907709440",
+              "start": 2,
+              "username": "user_name_0401"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RiMoCMxs49",
+              "end": 105,
+              "expanded_url": "https://x.com/user_name_0402/status/2120004801501229456/photo/1",
+              "media_key": "3_2120004793280368640",
+              "start": 82,
+              "url": "https://t.co/RiMoCMxs49"
+            },
+            {
+              "display_url": "pic.x.com/RiMoCMxs49",
+              "end": 105,
+              "expanded_url": "https://x.com/user_name_0402/status/2120004801501229456/photo/2",
+              "media_key": "3_2120004793280372736",
+              "start": 82,
+              "url": "https://t.co/RiMoCMxs49"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120004801501229456",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2120004793280368640"
+          },
+          {
+            "media_key": "3_2120004793280372736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 4613,
+          "like_count": 93,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "前世@user_name_0401 吃了转生苹果\n寻回互fo\nmio、澪、ミオ\n地雷系|OD|自伤|抑郁|病み垢\n繁中/简中\n同类、女孩子大欢迎♡\n\n健全人请自避 https://t.co/RiMoCMxs49"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2123257429240766675",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2122284503825871258",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117087525814890496/l6dobyQ2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 854,
+          "following_count": 623,
+          "like_count": 13389,
+          "listed_count": 0,
+          "media_count": 94,
+          "tweet_count": 3030
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-10T03:38:44.000Z",
+        "description": "前世 @user_name_0401 \n尋回互fo\n💊|🔪|地雷女\n互fo私讯呀",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 18,
+                "start": 3,
+                "username": "user_name_0401"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "threads.com/@mio.kawa_1221…",
+                "end": 23,
+                "expanded_url": "https://www.threads.com/@mio.kawa_1221?igshid=NTc4MTIwNjQ2YQ==",
+                "start": 0,
+                "url": "https://t.co/TKCZEPe43b"
+              }
+            ]
+          }
+        },
+        "id": "2119997960876699648",
+        "is_identity_verified": false,
+        "location": "你的脑中",
+        "most_recent_tweet_id": "2123221398844051732",
+        "name": "澪★彡(2.0",
+        "pinned_tweet_id": "2120004801501229456",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2119997960876699648/1794383445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120017992235065344/9ZKScmiD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 209,
+          "following_count": 136,
+          "like_count": 42,
+          "listed_count": 0,
+          "media_count": 9,
+          "tweet_count": 88
+        },
+        "url": "https://t.co/TKCZEPe43b",
+        "username": "user_name_0402",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-10-21T18:13:31.000Z",
+        "description": "我是芙芙呀 11年 ftx非二元生理女 🇹🇼 不接線上線下",
+        "id": "1715793403307610112",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123244170244653247",
+        "name": "芙芙",
+        "pinned_tweet_id": "2118508676491153657",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1715793403307610112/1793960214",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117674149820891136/plX6pk9p_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1352,
+          "following_count": 340,
+          "like_count": 4639,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 621
+        },
+        "url": "",
+        "username": "aichansaiko",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

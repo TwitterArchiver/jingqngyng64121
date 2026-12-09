@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2118926268628717568"
+      ],
+      "media_source_tweet_id": [
+        "2118926683978023044"
+      ]
+    },
+    "author_id": "1992506703678705664",
+    "conversation_id": "2119121767637852417",
+    "created_at": "2026-11-07T17:36:15.000Z",
+    "display_text_range": [
+      0,
+      51
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T18:36:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119121767637852417"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2031216746502533120",
+          "start": 3,
+          "username": "jileshiyanshi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/WOmObboG8Y",
+          "end": 51,
+          "expanded_url": "https://x.com/jileshiyanshi/status/2118926683978023044/video/1",
+          "media_key": "13_2118926268628717568",
+          "start": 28,
+          "url": "https://t.co/WOmObboG8Y"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119121767637852417",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2118926268628717568"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118926683978023044",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @jileshiyanshi: 药片的梦，该醒了 https://t.co/WOmObboG8Y"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 30603,
+        "height": 720,
+        "media_key": "13_2118926268628717568",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118926268628717568/img/8Mf-xK2KgNEC6AaV.jpg",
+        "public_metrics": {
+          "view_count": 311
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118926268628717568/vid/avc1/480x270/r7tFcHBLgTKSmY8C.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118926268628717568/vid/avc1/640x360/tCaZl4zcVu8wcQjn.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118926268628717568/vid/avc1/1280x720/aRy-dsnAo-ELJ2jc.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118926268628717568/pl/b1eUMTNnTzOHqQMm.m3u8"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118926268628717568"
+          ],
+          "media_source_tweet_id": [
+            "2118926683978023044"
+          ]
+        },
+        "author_id": "1992506703678705664",
+        "conversation_id": "2119121767637852417",
+        "created_at": "2026-11-07T17:36:15.000Z",
+        "display_text_range": [
+          0,
+          51
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T18:36:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119121767637852417"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2031216746502533120",
+              "start": 3,
+              "username": "jileshiyanshi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/WOmObboG8Y",
+              "end": 51,
+              "expanded_url": "https://x.com/jileshiyanshi/status/2118926683978023044/video/1",
+              "media_key": "13_2118926268628717568",
+              "start": 28,
+              "url": "https://t.co/WOmObboG8Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119121767637852417",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2118926268628717568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118926683978023044",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @jileshiyanshi: 药片的梦，该醒了 https://t.co/WOmObboG8Y"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118926268628717568"
+          ]
+        },
+        "author_id": "2031216746502533120",
+        "conversation_id": "2118926683978023044",
+        "created_at": "2026-11-07T04:41:03.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T05:41:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118926683978023044"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/WOmObboG8Y",
+              "end": 32,
+              "expanded_url": "https://x.com/jileshiyanshi/status/2118926683978023044/video/1",
+              "media_key": "13_2118926268628717568",
+              "start": 9,
+              "url": "https://t.co/WOmObboG8Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118926683978023044",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2118926268628717568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 809,
+          "like_count": 26,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "药片的梦，该醒了 https://t.co/WOmObboG8Y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2119121767637852417",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117087525814890496/l6dobyQ2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 846,
+          "following_count": 616,
+          "like_count": 12997,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 2925
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-10T03:53:28.000Z",
+        "description": "本X账号不一定什么时候就没，请添加下方网址的telegram以及Discord以获得持续更新。以禁毒、法律教育及损害减少（harmreduction）为目的，通过非世俗及去道德的理念，追求真实的知识与反馈。除替代为目的，部分良性物质，以及特殊情况下的损害减少，不推荐任何人摄入我提及的物质。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "jile.bid",
+                "end": 23,
+                "expanded_url": "https://jile.bid/",
+                "start": 0,
+                "url": "https://t.co/7ZLN8vxqmC"
+              }
+            ]
+          }
+        },
+        "id": "2031216746502533120",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119024580073275532",
+        "name": "极乐实验室🍀",
+        "pinned_tweet_id": "2116003547997446334",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2031216746502533120/1793265727",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118965480308527104/mD2oCjib_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1616,
+          "following_count": 2569,
+          "like_count": 490,
+          "listed_count": 1,
+          "media_count": 30,
+          "tweet_count": 492
+        },
+        "url": "https://t.co/7ZLN8vxqmC",
+        "username": "jileshiyanshi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

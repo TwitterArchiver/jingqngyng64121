@@ -1,0 +1,322 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "16_2120176821832437760"
+      ],
+      "media_source_tweet_id": [
+        "2120176857253285953"
+      ]
+    },
+    "author_id": "1992506703678705664",
+    "conversation_id": "2120737961126039593",
+    "created_at": "2026-11-12T04:38:25.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-12T05:38:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120737961126039593"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2061445654648389633",
+          "start": 3,
+          "username": "quixotic__20"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/5A6AQ8dyub",
+          "end": 54,
+          "expanded_url": "https://x.com/quixotic__20/status/2120176857253285953/photo/1",
+          "media_key": "16_2120176821832437760",
+          "start": 31,
+          "url": "https://t.co/5A6AQ8dyub"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120737961126039593",
+    "lang": "und",
+    "media_metadata": [
+      {
+        "media_key": "16_2120176821832437760"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 83
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120176857253285953",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @quixotic__20: 10.\n+1 350mg https://t.co/5A6AQ8dyub"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 322,
+        "media_key": "16_2120176821832437760",
+        "preview_image_url": "https://pbs.twimg.com/tweet_video_thumb/HWxhlhZW0AAnrDP.jpg",
+        "public_metrics": {},
+        "type": "animated_gif",
+        "variants": [
+          {
+            "bit_rate": 0,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/tweet_video/HWxhlhZW0AAnrDP.mp4"
+          }
+        ],
+        "width": 384
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2120176821832437760"
+          ],
+          "media_source_tweet_id": [
+            "2120176857253285953"
+          ]
+        },
+        "author_id": "1992506703678705664",
+        "conversation_id": "2120737961126039593",
+        "created_at": "2026-11-12T04:38:25.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T05:38:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120737961126039593"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2061445654648389633",
+              "start": 3,
+              "username": "quixotic__20"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/5A6AQ8dyub",
+              "end": 54,
+              "expanded_url": "https://x.com/quixotic__20/status/2120176857253285953/photo/1",
+              "media_key": "16_2120176821832437760",
+              "start": 31,
+              "url": "https://t.co/5A6AQ8dyub"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120737961126039593",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "16_2120176821832437760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 83
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120176857253285953",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @quixotic__20: 10.\n+1 350mg https://t.co/5A6AQ8dyub"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "16_2120176821832437760"
+          ]
+        },
+        "author_id": "2061445654648389633",
+        "conversation_id": "2120176857253285953",
+        "created_at": "2026-11-10T15:28:48.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T16:28:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120176857253285953"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/5A6AQ8dyub",
+              "end": 36,
+              "expanded_url": "https://x.com/quixotic__20/status/2120176857253285953/photo/1",
+              "media_key": "16_2120176821832437760",
+              "start": 13,
+              "url": "https://t.co/5A6AQ8dyub"
+            },
+            {
+              "display_url": "x.com/Pyalra/status/…",
+              "end": 60,
+              "expanded_url": "https://twitter.com/Pyalra/status/2119907088335831368",
+              "start": 37,
+              "url": "https://t.co/HVbqGh6eaD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120176857253285953",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "16_2120176821832437760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 78,
+          "impression_count": 9103,
+          "like_count": 697,
+          "quote_count": 4,
+          "reply_count": 3,
+          "retweet_count": 83
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119907088335831368",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "10.\n+1 350mg https://t.co/5A6AQ8dyub https://t.co/HVbqGh6eaD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2120737961126039593",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117087525814890496/l6dobyQ2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 849,
+          "following_count": 617,
+          "like_count": 13106,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 2942
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-01T13:53:52.000Z",
+        "description": "17 | ᦠ ┄  🩸🍽  𝚝𝚠𝚝\nᨳ🩷 ₊˚⊹ (old acc @quixotic_20 )",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 34,
+                "username": "quixotic_20"
+              }
+            ]
+          }
+        },
+        "id": "2061445654648389633",
+        "is_identity_verified": false,
+        "location": "𝗚𝗠𝗧⁺⁰",
+        "most_recent_tweet_id": "2120731394573824090",
+        "name": "꒰ ᛝℛ𝔞𝔦𝔫ᛝ ꒱ྀི",
+        "pinned_tweet_id": "2111856903336669317",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061445654648389633/1792854400",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114063453501464576/5O5hbDjz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 834,
+          "following_count": 2548,
+          "like_count": 18311,
+          "listed_count": 11,
+          "media_count": 254,
+          "tweet_count": 3212
+        },
+        "url": "",
+        "username": "quixotic__20",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

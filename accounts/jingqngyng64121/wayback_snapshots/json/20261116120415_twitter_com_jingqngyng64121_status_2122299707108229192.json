@@ -1,0 +1,344 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122027721471438849"
+      ],
+      "media_source_tweet_id": [
+        "2122027738332889159"
+      ]
+    },
+    "author_id": "1992506703678705664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2122299707108229192",
+    "created_at": "2026-11-16T12:04:15.000Z",
+    "display_text_range": [
+      0,
+      89
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T13:04:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122299707108229192"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1572233987082407938",
+          "start": 3,
+          "username": "c6r5tsaritsa"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/x9XRUtyCDU",
+          "end": 89,
+          "expanded_url": "https://x.com/c6r5tsaritsa/status/2122027738332889159/photo/1",
+          "media_key": "3_2122027721471438849",
+          "start": 66,
+          "url": "https://t.co/x9XRUtyCDU"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122299707108229192",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2122027721471438849"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 67
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122027738332889159",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @c6r5tsaritsa: oh god.. im so poor.. i got only one primogem.. https://t.co/x9XRUtyCDU"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 73,
+        "media_key": "3_2122027721471438849",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXL0-D3WMAEhyD1.png",
+        "width": 313
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122027721471438849"
+          ],
+          "media_source_tweet_id": [
+            "2122027738332889159"
+          ]
+        },
+        "author_id": "1992506703678705664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2122299707108229192",
+        "created_at": "2026-11-16T12:04:15.000Z",
+        "display_text_range": [
+          0,
+          89
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T13:04:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122299707108229192"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1572233987082407938",
+              "start": 3,
+              "username": "c6r5tsaritsa"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/x9XRUtyCDU",
+              "end": 89,
+              "expanded_url": "https://x.com/c6r5tsaritsa/status/2122027738332889159/photo/1",
+              "media_key": "3_2122027721471438849",
+              "start": 66,
+              "url": "https://t.co/x9XRUtyCDU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122299707108229192",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2122027721471438849"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 67
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122027738332889159",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @c6r5tsaritsa: oh god.. im so poor.. i got only one primogem.. https://t.co/x9XRUtyCDU"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122027721471438849"
+          ]
+        },
+        "author_id": "1572233987082407938",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2122027738332889159",
+        "created_at": "2026-11-15T18:03:32.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T19:03:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122027738332889159"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/x9XRUtyCDU",
+              "end": 71,
+              "expanded_url": "https://x.com/c6r5tsaritsa/status/2122027738332889159/photo/1",
+              "media_key": "3_2122027721471438849",
+              "start": 48,
+              "url": "https://t.co/x9XRUtyCDU"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122027738332889159",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2122027721471438849"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 18,
+          "impression_count": 9765,
+          "like_count": 1388,
+          "quote_count": 8,
+          "reply_count": 24,
+          "retweet_count": 67
+        },
+        "reply_settings": "everyone",
+        "text": "oh god.. im so poor.. i got only one primogem.. https://t.co/x9XRUtyCDU"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2122299707108229192",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2122284503825871258",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117087525814890496/l6dobyQ2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 852,
+          "following_count": 613,
+          "like_count": 13311,
+          "listed_count": 0,
+          "media_count": 91,
+          "tweet_count": 3000
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-20T14:39:56.000Z",
+        "description": "@venyaars is my art acc 🧡🤍🩷nonsharing Rhinedottir yume | she/her | 19 | 🇵🇱🇸🇪🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 9,
+                "start": 0,
+                "username": "venyaars"
+              }
+            ]
+          }
+        },
+        "id": "1572233987082407938",
+        "is_identity_verified": false,
+        "location": "Rhine’s bed",
+        "most_recent_tweet_id": "2122299449229627690",
+        "name": "Noa ⚢ Rhinedottir's wife🧬",
+        "pinned_tweet_id": "2112282822505378118",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1572233987082407938/1794580964",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101618332180828160/XgEQY1Yg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 598,
+          "following_count": 544,
+          "like_count": 12135,
+          "listed_count": 15,
+          "media_count": 1269,
+          "tweet_count": 10615
+        },
+        "url": "",
+        "username": "c6r5tsaritsa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

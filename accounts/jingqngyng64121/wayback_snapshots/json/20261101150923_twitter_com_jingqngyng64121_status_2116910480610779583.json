@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2116910480610779583",
+    "created_at": "2026-11-01T15:09:23.000Z",
+    "display_text_range": [
+      0,
+      90
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-01T16:09:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116910480610779583"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1663923642852610049",
+          "start": 3,
+          "username": "yyddjuebudantei"
+        },
+        {
+          "end": 32,
+          "id": "2010190899989622786",
+          "start": 21,
+          "username": "dddw520123"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116910480610779583",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116389226766020704",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yyddjuebudantei: @dddw520123 自顾自喜欢  自顾自拉扯  自顾自放弃  在别人不知道的情况下脑内演出  脑内退幕  黯然神伤的精神病不代表东亚人"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2116910480610779583",
+        "created_at": "2026-11-01T15:09:23.000Z",
+        "display_text_range": [
+          0,
+          90
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-01T16:09:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116910480610779583"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1663923642852610049",
+              "start": 3,
+              "username": "yyddjuebudantei"
+            },
+            {
+              "end": 32,
+              "id": "2010190899989622786",
+              "start": 21,
+              "username": "dddw520123"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116910480610779583",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116389226766020704",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yyddjuebudantei: @dddw520123 自顾自喜欢  自顾自拉扯  自顾自放弃  在别人不知道的情况下脑内演出  脑内退幕  黯然神伤的精神病不代表东亚人"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1663923642852610049",
+        "conversation_id": "2116368900539773398",
+        "created_at": "2026-10-31T04:38:06.000Z",
+        "display_text_range": [
+          12,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T05:38:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116389226766020704"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2010190899989622786",
+              "start": 0,
+              "username": "dddw520123"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116389226766020704",
+        "in_reply_to_user_id": "2010190899989622786",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2523,
+          "like_count": 119,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116368900539773398",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@dddw520123 自顾自喜欢  自顾自拉扯  自顾自放弃  在别人不知道的情况下脑内演出  脑内退幕  黯然神伤的精神病不代表东亚人"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2116910480610779583",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116003519211954176/M-DdtCzB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 836,
+          "following_count": 601,
+          "like_count": 12693,
+          "listed_count": 0,
+          "media_count": 87,
+          "tweet_count": 2861
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-31T15:02:25.000Z",
+        "description": "能谤讥于市朝 闻寡人之耳者  受宫刑",
+        "id": "1663923642852610049",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116648426805068042",
+        "name": "彭博",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1663923897203408896/bunZoRSg_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 62,
+          "following_count": 1,
+          "like_count": 4,
+          "listed_count": 2,
+          "media_count": 0,
+          "tweet_count": 2781
+        },
+        "url": "",
+        "username": "yyddjuebudantei",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-11T03:24:04.000Z",
+        "description": "我就是个蛋，别跟蛋计较\n生活号互关＋@kkz0721\n文案可以拿 大部分都是自己找的 谢谢你们的喜欢！\n猎奇提问环节：https://t.co/xVvbNkC7tP",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 26,
+                "start": 18,
+                "username": "kkz0721"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/dd46468",
+                "end": 82,
+                "expanded_url": "https://ngl.link/dd46468",
+                "start": 59,
+                "url": "https://t.co/xVvbNkC7tP"
+              }
+            ]
+          }
+        },
+        "id": "2010190899989622786",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2116895521273262237",
+        "name": "蛋蛋",
+        "pinned_tweet_id": "2116884772140339508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2010190899989622786/1768103185",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110767188298878981/11mjxVQI_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 543,
+          "following_count": 27,
+          "like_count": 207,
+          "listed_count": 2,
+          "media_count": 26,
+          "tweet_count": 295
+        },
+        "url": "",
+        "username": "dddw520123",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

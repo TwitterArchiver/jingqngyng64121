@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2123065815289548800"
+      ],
+      "media_source_tweet_id": [
+        "2123066014862811631"
+      ]
+    },
+    "author_id": "1992506703678705664",
+    "conversation_id": "2123211679928557590",
+    "created_at": "2026-11-19T00:28:06.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T01:28:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123211679928557590"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "3013093352",
+          "start": 3,
+          "username": "yuda5_8964"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/ihuw3GJkmL",
+          "end": 56,
+          "expanded_url": "https://x.com/yuda5_8964/status/2123066014862811631/video/1",
+          "media_key": "13_2123065815289548800",
+          "start": 33,
+          "url": "https://t.co/ihuw3GJkmL"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123211679928557590",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "13_2123065815289548800"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 26
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123066014862811631",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @yuda5_8964: 沐雨描述的春风死法belike: https://t.co/ihuw3GJkmL"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 34423,
+        "height": 720,
+        "media_key": "13_2123065815289548800",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123065815289548800/img/aiILCJViD7Zfas6I.jpg",
+        "public_metrics": {
+          "view_count": 2623
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123065815289548800/vid/avc1/480x270/-NSPxzHrUuEWiv4P.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123065815289548800/vid/avc1/640x360/N9TjeLGx5XnsNx47.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123065815289548800/vid/avc1/1280x720/XQXtnH9TJkPByDH7.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123065815289548800/pl/UpXzm4jD79LkKXxa.m3u8?v=cfc"
+          }
+        ],
+        "width": 1280
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123065815289548800"
+          ],
+          "media_source_tweet_id": [
+            "2123066014862811631"
+          ]
+        },
+        "author_id": "1992506703678705664",
+        "conversation_id": "2123211679928557590",
+        "created_at": "2026-11-19T00:28:06.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T01:28:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123211679928557590"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "3013093352",
+              "start": 3,
+              "username": "yuda5_8964"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ihuw3GJkmL",
+              "end": 56,
+              "expanded_url": "https://x.com/yuda5_8964/status/2123066014862811631/video/1",
+              "media_key": "13_2123065815289548800",
+              "start": 33,
+              "url": "https://t.co/ihuw3GJkmL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123211679928557590",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2123065815289548800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 26
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123066014862811631",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @yuda5_8964: 沐雨描述的春风死法belike: https://t.co/ihuw3GJkmL"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2123065815289548800"
+          ]
+        },
+        "author_id": "3013093352",
+        "conversation_id": "2123066014862811631",
+        "created_at": "2026-11-18T14:49:17.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T15:49:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123066014862811631"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ihuw3GJkmL",
+              "end": 40,
+              "expanded_url": "https://x.com/yuda5_8964/status/2123066014862811631/video/1",
+              "media_key": "13_2123065815289548800",
+              "start": 17,
+              "url": "https://t.co/ihuw3GJkmL"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123066014862811631",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "13_2123065815289548800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 4181,
+          "like_count": 125,
+          "quote_count": 4,
+          "reply_count": 11,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "沐雨描述的春风死法belike: https://t.co/ihuw3GJkmL"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2123211679928557590",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2122284503825871258",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117087525814890496/l6dobyQ2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 853,
+          "following_count": 619,
+          "like_count": 13382,
+          "listed_count": 0,
+          "media_count": 93,
+          "tweet_count": 3025
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-02-08T06:24:41.000Z",
+        "description": "似掉的大号@yuda4_8964",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 16,
+                "start": 5,
+                "username": "yuda4_8964"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/yuda21436",
+                "end": 23,
+                "expanded_url": "https://ngl.link/yuda21436",
+                "start": 0,
+                "url": "https://t.co/70e7q9jEYf"
+              }
+            ]
+          }
+        },
+        "id": "3013093352",
+        "is_identity_verified": false,
+        "location": "离你-1距离",
+        "most_recent_tweet_id": "2123116520301899875",
+        "name": "𝖞𝖚𝖉𝖆🏴‍☠️(5.0)",
+        "pinned_tweet_id": "2121271562775220277",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3013093352/1793588770",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115468250868051968/WF0vPB86_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 345,
+          "following_count": 327,
+          "like_count": 9448,
+          "listed_count": 0,
+          "media_count": 139,
+          "tweet_count": 1741
+        },
+        "url": "https://t.co/70e7q9jEYf",
+        "username": "yuda5_8964",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

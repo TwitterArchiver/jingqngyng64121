@@ -1,0 +1,217 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2108115821524619693",
+    "created_at": "2026-10-08T08:42:33.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T09:42:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108115821524619693"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2036362926043570179",
+          "start": 3,
+          "username": "aruaru_bot0d"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108115821524619693",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 140
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107747888352952524",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @aruaru_bot0d: 【パキ中あるある】\nドラッグストアに行ったら咳止めコーナーをチラ見してしまう"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2108115821524619693",
+        "created_at": "2026-10-08T08:42:33.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T09:42:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108115821524619693"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2036362926043570179",
+              "start": 3,
+              "username": "aruaru_bot0d"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108115821524619693",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 140
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107747888352952524",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @aruaru_bot0d: 【パキ中あるある】\nドラッグストアに行ったら咳止めコーナーをチラ見してしまう"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2036362926043570179",
+        "conversation_id": "2107747888352952524",
+        "created_at": "2026-10-07T08:20:31.000Z",
+        "display_text_range": [
+          0,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T09:20:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107747888352952524"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107747888352952524",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 35,
+          "impression_count": 23604,
+          "like_count": 1544,
+          "quote_count": 39,
+          "reply_count": 4,
+          "retweet_count": 140
+        },
+        "reply_settings": "everyone",
+        "text": "【パキ中あるある】\nドラッグストアに行ったら咳止めコーナーをチラ見してしまう"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2108115821524619693",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 744,
+          "following_count": 536,
+          "like_count": 10633,
+          "listed_count": 0,
+          "media_count": 74,
+          "tweet_count": 2423
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-24T08:42:47.000Z",
+        "description": "※これらのツイートは全部エンタメです。\n全てジョーク、フィクションです。\n\nお薬に関する雑学、あるある、情報などを発信しています。\n\nDM、質問なんでもどうぞ！\n健忘で変な投稿しても気にしないでください",
+        "id": "2036362926043570179",
+        "is_identity_verified": false,
+        "location": "あくまで注意喚起や危険性を発信するアカウントです",
+        "most_recent_tweet_id": "2107747888352952524",
+        "name": "あるあるbot_0d",
+        "pinned_tweet_id": "2056723557250679258",
+        "profile_banner_url": "",
+        "profile_image_url": "https://abs.twimg.com/sticky/default_profile_images/default_profile_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 853,
+          "following_count": 700,
+          "like_count": 1178,
+          "listed_count": 3,
+          "media_count": 26,
+          "tweet_count": 528
+        },
+        "url": "",
+        "username": "aruaru_bot0d",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2112042781602652226",
+    "created_at": "2026-10-19T11:45:41.000Z",
+    "display_text_range": [
+      11,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T12:45:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112148174446231985"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "2102204360327671809",
+          "start": 0,
+          "username": "4nVi2ge7Y"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112148174446231985",
+    "in_reply_to_user_id": "2102204360327671809",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112042781602652226",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@4nVi2ge7Y 好长一串文字 兔兔我好喜欢你呀"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1060,
+        "media_key": "3_2112042772496777216",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU97tiUaAAATAXK.jpg",
+        "width": 1282
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2112042781602652226",
+        "created_at": "2026-10-19T11:45:41.000Z",
+        "display_text_range": [
+          11,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T12:45:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112148174446231985"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2102204360327671809",
+              "start": 0,
+              "username": "4nVi2ge7Y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112148174446231985",
+        "in_reply_to_user_id": "2102204360327671809",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112042781602652226",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@4nVi2ge7Y 好长一串文字 兔兔我好喜欢你呀"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112042772496777216"
+          ]
+        },
+        "author_id": "2102204360327671809",
+        "conversation_id": "2112042781602652226",
+        "created_at": "2026-10-19T04:46:53.000Z",
+        "display_text_range": [
+          0,
+          150
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T05:46:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112042781602652226"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/3iG6Jxo4Sl",
+              "end": 174,
+              "expanded_url": "https://x.com/4nVi2ge7Y/status/2112042781602652226/photo/1",
+              "media_key": "3_2112042772496777216",
+              "start": 151,
+              "url": "https://t.co/3iG6Jxo4Sl"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112042781602652226",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112042772496777216"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "喜欢我的说话方式...诶...小兔好开心喔...\n被喜欢了，好开心的说...>⩊<我还以为这样讲话会很奇怪呢。\n这算是哪门子喜欢啊？喜欢说话方式...喜欢怎样的说话方式？要我加强上面那些话的强度吗？\n天呐天呐哦唛糕...小兔兔我竟然被喜欢了的说，呜哇？！ ꒰՞> · <𓈒՞꒱ \n唉呀呀...你是谁呀，我也很喜欢你哦，喜欢我的人，小兔兔我每，一，个，都喜欢呢～！( ˘͈ ᵕ ˘͈♡)\n我觉得恶心到不行啊...我还应该堆砌更多乱七八糟的符号和颜文字上去的吧。\n我这样做你就会更喜欢我吗？我可以一直强逼自己做出那副样子的啊\n喜欢我的说话方式...我是怎么说话的？怎么说话才能更多被你这种人喜欢上？\n到底是为什么我要去考虑这种事，我到底是做了什么啊？！\n说话...说话...我是怎么说话的？？我不知道啊...要怎么说呢？\n我要架起这副大眼镜好好研究一下哦，这个人是怎么说的呢？哪里应该多一点软化的语气，哪里可以加入颜文字...\n这样一点点把你喜欢的我拼凑完全...\n我本来不必这样做的啊。本来不必这样做的。\n因为我以为我只是我而已...我是我...我是我，我是我。我。\n我一听见你们说喜欢我的说话方式这种话就好想让卡车把自己打字的这双手碾碎碾烂，这样在我的脸皮被剥下来的时候我连触摸自己血肉模糊的脸都没办法做到，接着再把思考这些的我的脑从鼻孔用大铁签搅得乱七八糟啊，把我的四肢砍掉，像填火鸡一样填满死老鼠、粪便、烟头、烂鞋子、猫和狗的血块...把这样的我悬吊在高楼上再甩下去弄个稀巴烂啊。\n我要怎么让上面这段话看起来可爱些，让上面的话可以被你喜欢...有这样的公式存在哦...\n啊、咦、喔、呢、咪、哩、哼...还有一些字符笑脸与哭脸，哈哈哈哈哈哈哈哈哈"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 318,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "喜欢我的说话方式...诶...小兔好开心喔...\n被喜欢了，好开心的说...&gt;⩊&lt;我还以为这样讲话会很奇怪呢。\n这算是哪门子喜欢啊？喜欢说话方式...喜欢怎样的说话方式？要我加强上面那些话的强度吗？\n天呐天呐哦唛糕...小兔兔我竟然被喜欢了的说，呜哇？！ ꒰՞&gt; · &lt;𓈒՞꒱ https://t.co/3iG6Jxo4Sl"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2112148174446231985",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 800,
+          "following_count": 576,
+          "like_count": 11788,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 2659
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-22T01:14:40.000Z",
+        "description": "愛，愛，愛",
+        "id": "2102204360327671809",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112145750000103490",
+        "name": "zT3xL8mP0vC",
+        "pinned_tweet_id": "2102583199788593529",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2102204360327671809/1790039808",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102205066707156992/t_4XPOTa_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 293,
+          "following_count": 269,
+          "like_count": 4146,
+          "listed_count": 0,
+          "media_count": 460,
+          "tweet_count": 1447
+        },
+        "url": "",
+        "username": "4nVi2ge7Y",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

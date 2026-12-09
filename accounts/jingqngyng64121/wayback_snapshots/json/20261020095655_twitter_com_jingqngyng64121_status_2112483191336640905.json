@@ -1,0 +1,389 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112002136493916160"
+      ],
+      "media_source_tweet_id": [
+        "2112446720823218283"
+      ]
+    },
+    "author_id": "1992506703678705664",
+    "conversation_id": "2112483191336640905",
+    "created_at": "2026-10-20T09:56:55.000Z",
+    "display_text_range": [
+      0,
+      116
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T10:56:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112483191336640905"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1659962043460354050",
+          "start": 3,
+          "username": "SalviaSWC"
+        }
+      ],
+      "urls": [
+        {
+          "description": "-, 视频播放量 92644、弹幕量 38、点赞数 667、投硬币枚数 1、收藏人数 109、转发人数 27, 视频作者 大狮兄AI剧场, 作者简介 抽象搞笑滑稽AI视频 禁止搬运，喜欢可以点点关注。 你的喜欢就是我的动力，视频内容理性观看，相关视频：创业自助厕所，80后宝妈创业belike之非洲卖净水，宝妈创业之沙漠雨衣，宝妈创业之魔丸出行，宝妈创业在农村菜市场卖大米，宝妈创业婴儿烟酒店！，宝妈创业日记之“比得堡”，宝妈创业开全男演讲啤酒馆，深度还原宝妈梭哈银砖。，宝妈在大学城开网吧",
+          "display_url": "b23.tv/x1jhI70",
+          "end": 92,
+          "expanded_url": "https://b23.tv/x1jhI70",
+          "images": [
+            {
+              "height": 630,
+              "url": "https://pbs.twimg.com/news_img/2112446734404341760/Elap09cA?format=jpg&name=orig",
+              "width": 1120
+            },
+            {
+              "height": 150,
+              "url": "https://pbs.twimg.com/news_img/2112446734404341760/Elap09cA?format=jpg&name=150x150",
+              "width": 150
+            }
+          ],
+          "start": 69,
+          "status": 200,
+          "title": "宝妈创业药片自助_哔哩哔哩_bilibili",
+          "unwound_url": "https://www.bilibili.com/video/BV1DeTs6rEwR/?buvid=XUE3279EB704413E83C7B57D98223A06AB082&from_spmid=united.player-video-detail.relatedvideo.0&is_story_h5=false&mid=3LE%2FQ%2BawGG60nB0h%2FY9gcg%3D%3D&p=1&plat_id=116&share_from=ugc&share_medium=android&share_plat=android&share_session_id=f4bead70-ee9b-4f54-9dab-87762f6ff94a&share_source=COPY&share_tag=s_i&spmid=united.player-video-detail.0.0&timestamp=1792340846&unique_k=x1jhI70&up_id=3706985174272022",
+          "url": "https://t.co/g0YicBaEde"
+        },
+        {
+          "display_url": "pic.x.com/767629IRoS",
+          "end": 116,
+          "expanded_url": "https://x.com/SalviaSWC/status/2112446720823218283/photo/1",
+          "media_key": "3_2112002136493916160",
+          "start": 93,
+          "url": "https://t.co/767629IRoS"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112483191336640905",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2112002136493916160"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 5
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112446720823218283",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @SalviaSWC: 绷不住了，谁来开一家这种自助药店，药片随便吃，吃饱了再走🤤（bushi）\n\n【宝妈创业药片自助-哔哩哔哩】 https://t.co/g0YicBaEde https://t.co/767629IRoS"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 542,
+        "media_key": "3_2112002136493916160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU9WwNaWAAAgWdt.jpg",
+        "width": 1200
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112002136493916160"
+          ],
+          "media_source_tweet_id": [
+            "2112446720823218283"
+          ]
+        },
+        "author_id": "1992506703678705664",
+        "conversation_id": "2112483191336640905",
+        "created_at": "2026-10-20T09:56:55.000Z",
+        "display_text_range": [
+          0,
+          116
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T10:56:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112483191336640905"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1659962043460354050",
+              "start": 3,
+              "username": "SalviaSWC"
+            }
+          ],
+          "urls": [
+            {
+              "description": "-, 视频播放量 92644、弹幕量 38、点赞数 667、投硬币枚数 1、收藏人数 109、转发人数 27, 视频作者 大狮兄AI剧场, 作者简介 抽象搞笑滑稽AI视频 禁止搬运，喜欢可以点点关注。 你的喜欢就是我的动力，视频内容理性观看，相关视频：创业自助厕所，80后宝妈创业belike之非洲卖净水，宝妈创业之沙漠雨衣，宝妈创业之魔丸出行，宝妈创业在农村菜市场卖大米，宝妈创业婴儿烟酒店！，宝妈创业日记之“比得堡”，宝妈创业开全男演讲啤酒馆，深度还原宝妈梭哈银砖。，宝妈在大学城开网吧",
+              "display_url": "b23.tv/x1jhI70",
+              "end": 92,
+              "expanded_url": "https://b23.tv/x1jhI70",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2112446734404341760/Elap09cA?format=jpg&name=orig",
+                  "width": 1120
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2112446734404341760/Elap09cA?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 69,
+              "status": 200,
+              "title": "宝妈创业药片自助_哔哩哔哩_bilibili",
+              "unwound_url": "https://www.bilibili.com/video/BV1DeTs6rEwR/?buvid=XUE3279EB704413E83C7B57D98223A06AB082&from_spmid=united.player-video-detail.relatedvideo.0&is_story_h5=false&mid=3LE%2FQ%2BawGG60nB0h%2FY9gcg%3D%3D&p=1&plat_id=116&share_from=ugc&share_medium=android&share_plat=android&share_session_id=f4bead70-ee9b-4f54-9dab-87762f6ff94a&share_source=COPY&share_tag=s_i&spmid=united.player-video-detail.0.0&timestamp=1792340846&unique_k=x1jhI70&up_id=3706985174272022",
+              "url": "https://t.co/g0YicBaEde"
+            },
+            {
+              "display_url": "pic.x.com/767629IRoS",
+              "end": 116,
+              "expanded_url": "https://x.com/SalviaSWC/status/2112446720823218283/photo/1",
+              "media_key": "3_2112002136493916160",
+              "start": 93,
+              "url": "https://t.co/767629IRoS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112483191336640905",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112002136493916160"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112446720823218283",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @SalviaSWC: 绷不住了，谁来开一家这种自助药店，药片随便吃，吃饱了再走🤤（bushi）\n\n【宝妈创业药片自助-哔哩哔哩】 https://t.co/g0YicBaEde https://t.co/767629IRoS"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112002136493916160"
+          ]
+        },
+        "author_id": "1659962043460354050",
+        "conversation_id": "2112446720823218283",
+        "created_at": "2026-10-20T07:32:00.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T08:32:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112446720823218283"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "-, 视频播放量 92644、弹幕量 38、点赞数 667、投硬币枚数 1、收藏人数 109、转发人数 27, 视频作者 大狮兄AI剧场, 作者简介 抽象搞笑滑稽AI视频 禁止搬运，喜欢可以点点关注。 你的喜欢就是我的动力，视频内容理性观看，相关视频：创业自助厕所，80后宝妈创业belike之非洲卖净水，宝妈创业之沙漠雨衣，宝妈创业之魔丸出行，宝妈创业在农村菜市场卖大米，宝妈创业婴儿烟酒店！，宝妈创业日记之“比得堡”，宝妈创业开全男演讲啤酒馆，深度还原宝妈梭哈银砖。，宝妈在大学城开网吧",
+              "display_url": "b23.tv/x1jhI70",
+              "end": 77,
+              "expanded_url": "https://b23.tv/x1jhI70",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2112446734404341760/Elap09cA?format=jpg&name=orig",
+                  "width": 1120
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2112446734404341760/Elap09cA?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 54,
+              "status": 200,
+              "title": "宝妈创业药片自助_哔哩哔哩_bilibili",
+              "unwound_url": "https://www.bilibili.com/video/BV1DeTs6rEwR/?buvid=XUE3279EB704413E83C7B57D98223A06AB082&from_spmid=united.player-video-detail.relatedvideo.0&is_story_h5=false&mid=3LE%2FQ%2BawGG60nB0h%2FY9gcg%3D%3D&p=1&plat_id=116&share_from=ugc&share_medium=android&share_plat=android&share_session_id=f4bead70-ee9b-4f54-9dab-87762f6ff94a&share_source=COPY&share_tag=s_i&spmid=united.player-video-detail.0.0&timestamp=1792340846&unique_k=x1jhI70&up_id=3706985174272022",
+              "url": "https://t.co/g0YicBaEde"
+            },
+            {
+              "display_url": "pic.x.com/767629IRoS",
+              "end": 101,
+              "expanded_url": "https://x.com/SalviaSWC/status/2112446720823218283/photo/1",
+              "media_key": "3_2112002136493916160",
+              "start": 78,
+              "url": "https://t.co/767629IRoS"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112446720823218283",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2112002136493916160"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1036,
+          "like_count": 54,
+          "quote_count": 1,
+          "reply_count": 5,
+          "retweet_count": 5
+        },
+        "reply_settings": "everyone",
+        "text": "绷不住了，谁来开一家这种自助药店，药片随便吃，吃饱了再走🤤（bushi）\n\n【宝妈创业药片自助-哔哩哔哩】 https://t.co/g0YicBaEde https://t.co/767629IRoS"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2112483191336640905",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 804,
+          "following_count": 583,
+          "like_count": 11838,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 2676
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-20T16:39:35.000Z",
+        "description": "非必要不键政🏳️|不卖药🚫|欢迎任何人🌈|包容各种做法☮|互fo🉑🥰|没回fo的话，请私信我哦📬|\n\n脑婆:@DXM8964LXM\n\n丨药物知识开源化💊|来FreeODwiki看看吧！https://t.co/ki2TerCl7C |Say Know to Drugs 😼",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 54,
+                "username": "DXM8964LXM"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "github.com/SalviaSWC/Free…",
+                "end": 115,
+                "expanded_url": "https://github.com/SalviaSWC/FreeODwiki",
+                "start": 92,
+                "url": "https://t.co/ki2TerCl7C"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "freeodwiki.org",
+                "end": 23,
+                "expanded_url": "https://freeodwiki.org",
+                "start": 0,
+                "url": "https://t.co/20q0OtAeQd"
+              }
+            ]
+          }
+        },
+        "id": "1659962043460354050",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112446720823218283",
+        "name": "鼠尾草～🌿",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1659962043460354050/1773318440",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034583473692852224/nE4xPVUJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5737,
+          "following_count": 1039,
+          "like_count": 26338,
+          "listed_count": 10,
+          "media_count": 608,
+          "tweet_count": 8309
+        },
+        "url": "https://t.co/20q0OtAeQd",
+        "username": "SalviaSWC",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

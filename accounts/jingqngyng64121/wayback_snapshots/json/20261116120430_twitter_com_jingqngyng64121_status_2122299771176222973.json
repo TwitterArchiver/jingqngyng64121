@@ -1,0 +1,229 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2121987041764532259",
+    "created_at": "2026-11-16T12:04:30.000Z",
+    "display_text_range": [
+      14,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T13:04:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122299771176222973"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2061887387266125824",
+          "start": 0,
+          "username": "Kumorimomoko"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122299771176222973",
+    "in_reply_to_user_id": "2061887387266125824",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121987041764532259",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Kumorimomoko 我想做爱pr我恨你"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2121987041764532259",
+        "created_at": "2026-11-16T12:04:30.000Z",
+        "display_text_range": [
+          14,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T13:04:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122299771176222973"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2061887387266125824",
+              "start": 0,
+              "username": "Kumorimomoko"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122299771176222973",
+        "in_reply_to_user_id": "2061887387266125824",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121987041764532259",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Kumorimomoko 我想做爱pr我恨你"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2061887387266125824",
+        "conversation_id": "2121987041764532259",
+        "created_at": "2026-11-15T15:21:50.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T16:21:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121987041764532259"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121987041764532259",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 6864,
+          "like_count": 72,
+          "quote_count": 1,
+          "reply_count": 14,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "我真的再也不想od了普瑞巴林真的把我变成了一条母狗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2122299771176222973",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2122284503825871258",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117087525814890496/l6dobyQ2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 852,
+          "following_count": 613,
+          "like_count": 13311,
+          "listed_count": 0,
+          "media_count": 91,
+          "tweet_count": 3001
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-02T19:08:37.000Z",
+        "description": "桃糍/Kumori｜10｜重抑重焦解离ADHD｜爱好欧迪歌手日风早巽｜你的态度=我的态度｜不回你评论是因为我智商低不知道该回什么\n希望大家都能幸福\n🚪52纯绿可以获得一个电子宠物\n男朋友@zka2in",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 100,
+                "start": 93,
+                "username": "zka2in"
+              }
+            ]
+          }
+        },
+        "id": "2061887387266125824",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122285306443690012",
+        "name": "普瑞巴林老婆",
+        "pinned_tweet_id": "2120038710393909620",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061887387266125824/1793435006",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120110132952702976/jrNhCnC2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 475,
+          "following_count": 310,
+          "like_count": 557,
+          "listed_count": 1,
+          "media_count": 124,
+          "tweet_count": 1225
+        },
+        "url": "",
+        "username": "Kumorimomoko",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

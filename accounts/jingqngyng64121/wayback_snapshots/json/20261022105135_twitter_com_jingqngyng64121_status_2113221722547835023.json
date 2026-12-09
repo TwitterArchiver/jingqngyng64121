@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2113108201734598962",
+    "created_at": "2026-10-22T10:51:35.000Z",
+    "display_text_range": [
+      12,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T11:51:35.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113221722547835023"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2083656811111161856",
+          "start": 0,
+          "username": "clem090216"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113221722547835023",
+    "in_reply_to_user_id": "2083656811111161856",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113108201734598962",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@clem090216 不要啊"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 6461,
+        "height": 1920,
+        "media_key": "13_2113108168498872320",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2113108168498872320/img/4nq-5nD-rsaWlYgC.jpg",
+        "public_metrics": {
+          "view_count": 5042
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113108168498872320/vid/avc1/320x568/xB8ahrLcfFzY8ILL.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113108168498872320/vid/avc1/480x852/jJYSJ3crc7MfM0-7.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113108168498872320/vid/avc1/720x1280/l5E9MHYfoGCPPzld.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2113108168498872320/vid/avc1/1080x1920/3YhBuQuS05yfuzWM.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2113108168498872320/pl/tjPZE5CmJ_xfeear.m3u8"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2113108201734598962",
+        "created_at": "2026-10-22T10:51:35.000Z",
+        "display_text_range": [
+          12,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T11:51:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113221722547835023"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2083656811111161856",
+              "start": 0,
+              "username": "clem090216"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113221722547835023",
+        "in_reply_to_user_id": "2083656811111161856",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113108201734598962",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@clem090216 不要啊"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2113108168498872320"
+          ]
+        },
+        "author_id": "2083656811111161856",
+        "conversation_id": "2113108201734598962",
+        "created_at": "2026-10-22T03:20:29.000Z",
+        "display_text_range": [
+          0,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T04:18:59.000Z",
+          "edits_remaining": 4,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113107824725402007",
+          "2113108201734598962"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kyCRwNfltv",
+              "end": 69,
+              "expanded_url": "https://x.com/clem090216/status/2113108201734598962/video/1",
+              "media_key": "13_2113108168498872320",
+              "start": 46,
+              "url": "https://t.co/kyCRwNfltv"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113108201734598962",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2113108168498872320"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 7263,
+          "like_count": 172,
+          "quote_count": 0,
+          "reply_count": 51,
+          "retweet_count": 6
+        },
+        "reply_settings": "everyone",
+        "text": "说实话，我不知道我有没有勇气跳下去，我不知道这一跳会不会彻底死亡，但我相信这一切都是值得的 https://t.co/kyCRwNfltv"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2113221722547835023",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 809,
+          "following_count": 587,
+          "like_count": 11992,
+          "listed_count": 0,
+          "media_count": 82,
+          "tweet_count": 2710
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-01T20:53:50.000Z",
+        "description": "一周目:@clem0216 / 同类互fo / 09 / 重抑中焦 / od重度依赖 / oder  / 准高三 / 查成分回fo / 没回fo请私 / msk还我1800fo大号 / 目标是成为两千fo的小v / 可以叫我小波奇 / 妹妹高三淡网中 / 反od，药娘(串子",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 4,
+                "username": "clem0216"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/clem02162",
+                "end": 23,
+                "expanded_url": "https://ngl.link/clem02162",
+                "start": 0,
+                "url": "https://t.co/5OhPTV5NAn"
+              }
+            ]
+          }
+        },
+        "id": "2083656811111161856",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113171198410715192",
+        "name": "波奇酱🍥(2.0寻回反od药娘)",
+        "pinned_tweet_id": "2112459466083909890",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110191170949410816/prxwHgbm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 602,
+          "following_count": 537,
+          "like_count": 2171,
+          "listed_count": 1,
+          "media_count": 32,
+          "tweet_count": 327
+        },
+        "url": "https://t.co/5OhPTV5NAn",
+        "username": "clem090216",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

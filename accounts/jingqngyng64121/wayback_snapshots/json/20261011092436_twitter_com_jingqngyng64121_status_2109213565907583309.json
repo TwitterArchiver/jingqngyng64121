@@ -1,0 +1,332 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108897382557687808"
+      ],
+      "media_source_tweet_id": [
+        "2108897389876765161"
+      ]
+    },
+    "author_id": "1992506703678705664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+          "id": "1557696888568045569",
+          "name": "Food & Beverage Business"
+        }
+      }
+    ],
+    "conversation_id": "2109213565907583309",
+    "created_at": "2026-10-11T09:24:36.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-11T10:24:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2109213565907583309"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "714729220371587073",
+          "start": 3,
+          "username": "Bonggoni123"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/m48JvebL3T",
+          "end": 52,
+          "expanded_url": "https://x.com/Bonggoni123/status/2108897389876765161/photo/1",
+          "media_key": "3_2108897382557687808",
+          "start": 29,
+          "url": "https://t.co/m48JvebL3T"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109213565907583309",
+    "lang": "ko",
+    "media_metadata": [
+      {
+        "media_key": "3_2108897382557687808"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1861
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108897389876765161",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Bonggoni123: 다양한 인종의 부랄들 https://t.co/m48JvebL3T"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2992,
+        "media_key": "3_2108897382557687808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HURO_vsaIAAtxTN.jpg",
+        "width": 2992
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108897382557687808"
+          ],
+          "media_source_tweet_id": [
+            "2108897389876765161"
+          ]
+        },
+        "author_id": "1992506703678705664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2109213565907583309",
+        "created_at": "2026-10-11T09:24:36.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T10:24:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109213565907583309"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "714729220371587073",
+              "start": 3,
+              "username": "Bonggoni123"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/m48JvebL3T",
+              "end": 52,
+              "expanded_url": "https://x.com/Bonggoni123/status/2108897389876765161/photo/1",
+              "media_key": "3_2108897382557687808",
+              "start": 29,
+              "url": "https://t.co/m48JvebL3T"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109213565907583309",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2108897382557687808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1861
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108897389876765161",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Bonggoni123: 다양한 인종의 부랄들 https://t.co/m48JvebL3T"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108897382557687808"
+          ]
+        },
+        "author_id": "714729220371587073",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2108897389876765161",
+        "created_at": "2026-10-10T12:28:13.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T13:28:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108897389876765161"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/m48JvebL3T",
+              "end": 35,
+              "expanded_url": "https://x.com/Bonggoni123/status/2108897389876765161/photo/1",
+              "media_key": "3_2108897382557687808",
+              "start": 12,
+              "url": "https://t.co/m48JvebL3T"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108897389876765161",
+        "lang": "ko",
+        "media_metadata": [
+          {
+            "media_key": "3_2108897382557687808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 414,
+          "impression_count": 624887,
+          "like_count": 16998,
+          "quote_count": 135,
+          "reply_count": 13,
+          "retweet_count": 1861
+        },
+        "reply_settings": "everyone",
+        "text": "다양한 인종의 부랄들 https://t.co/m48JvebL3T"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2109213565907583309",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 783,
+          "following_count": 550,
+          "like_count": 11150,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 2513
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-03-29T08:21:40.000Z",
+        "description": "미친 여우들의 만남",
+        "id": "714729220371587073",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2109199031746380000",
+        "name": "봉고니",
+        "pinned_tweet_id": "1892809465768136925",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/714729220371587073/1616982752",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1501764090049351680/X_1wSSsC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 13995,
+          "following_count": 530,
+          "like_count": 49767,
+          "listed_count": 32,
+          "media_count": 21927,
+          "tweet_count": 91430
+        },
+        "url": "",
+        "username": "Bonggoni123",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

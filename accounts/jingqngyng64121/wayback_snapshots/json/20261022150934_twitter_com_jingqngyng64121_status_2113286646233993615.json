@@ -1,0 +1,283 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113286624574668800"
+      ]
+    },
+    "author_id": "1992506703678705664",
+    "conversation_id": "2113203955476091349",
+    "created_at": "2026-10-22T15:09:34.000Z",
+    "display_text_range": [
+      10,
+      27
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T16:09:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113286646233993615"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "1944046901940432897",
+          "start": 0,
+          "username": "rikki0ds"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/NaWuOU98mn",
+          "end": 51,
+          "expanded_url": "https://x.com/jingqngyng64121/status/2113286646233993615/photo/1",
+          "media_key": "3_2113286624574668800",
+          "start": 28,
+          "url": "https://t.co/NaWuOU98mn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113286646233993615",
+    "in_reply_to_user_id": "1944046901940432897",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2113286624574668800"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113284554622640170",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@rikki0ds 诶我想说的是这个哦这个xmoney https://t.co/NaWuOU98mn"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2113286624574668800",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVPm_QZbgAAWvrO.jpg",
+        "width": 946
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113286624574668800"
+          ]
+        },
+        "author_id": "1992506703678705664",
+        "conversation_id": "2113203955476091349",
+        "created_at": "2026-10-22T15:09:34.000Z",
+        "display_text_range": [
+          10,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T16:09:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113286646233993615"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "1944046901940432897",
+              "start": 0,
+              "username": "rikki0ds"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NaWuOU98mn",
+              "end": 51,
+              "expanded_url": "https://x.com/jingqngyng64121/status/2113286646233993615/photo/1",
+              "media_key": "3_2113286624574668800",
+              "start": 28,
+              "url": "https://t.co/NaWuOU98mn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113286646233993615",
+        "in_reply_to_user_id": "1944046901940432897",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2113286624574668800"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113284554622640170",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@rikki0ds 诶我想说的是这个哦这个xmoney https://t.co/NaWuOU98mn"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1944046901940432897",
+        "conversation_id": "2113203955476091349",
+        "created_at": "2026-10-22T15:01:15.000Z",
+        "display_text_range": [
+          17,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T16:01:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113284554622640170"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1992506703678705664",
+              "start": 0,
+              "username": "jingqngyng64121"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113284554622640170",
+        "in_reply_to_user_id": "1992506703678705664",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113203955476091349",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jingqngyng64121 我感觉是不是性交易"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2113286646233993615",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 811,
+          "following_count": 587,
+          "like_count": 12037,
+          "listed_count": 0,
+          "media_count": 83,
+          "tweet_count": 2721
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-12T14:51:29.000Z",
+        "description": "发一些碎碎念自娱自乐\nLesbians，喜欢Tsuki1uv\n可爱的你们找我玩吧！",
+        "id": "1944046901940432897",
+        "is_identity_verified": false,
+        "location": "Tsuki的b",
+        "most_recent_tweet_id": "2113284554622640170",
+        "name": "rikki",
+        "pinned_tweet_id": "2067981230143082765",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1944046901940432897/1788252142",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107091274717343745/PH00cphd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 324,
+          "following_count": 157,
+          "like_count": 9409,
+          "listed_count": 0,
+          "media_count": 85,
+          "tweet_count": 696
+        },
+        "url": "",
+        "username": "rikki0ds",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

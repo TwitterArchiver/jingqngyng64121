@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10045225402",
+          "name": "X"
+        }
+      }
+    ],
+    "conversation_id": "2121062252015190107",
+    "created_at": "2026-11-13T02:07:02.000Z",
+    "display_text_range": [
+      0,
+      70
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T03:07:02.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121062252015190107"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1849946540778848256",
+          "start": 3,
+          "username": "vtsvieira"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121062252015190107",
+    "lang": "pt",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3739
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120960521725768048",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @vtsvieira: metade do Twitter quer acasalar e a outra quer se matar"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2121062252015190107",
+        "created_at": "2026-11-13T02:07:02.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T03:07:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121062252015190107"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1849946540778848256",
+              "start": 3,
+              "username": "vtsvieira"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121062252015190107",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3739
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120960521725768048",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @vtsvieira: metade do Twitter quer acasalar e a outra quer se matar"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1849946540778848256",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2120960521725768048",
+        "created_at": "2026-11-12T19:22:48.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T20:22:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120960521725768048"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2120960521725768048",
+        "lang": "pt",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 444,
+          "impression_count": 324895,
+          "like_count": 23100,
+          "quote_count": 524,
+          "reply_count": 262,
+          "retweet_count": 3739
+        },
+        "reply_settings": "everyone",
+        "text": "metade do Twitter quer acasalar e a outra quer se matar"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2121062252015190107",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117087525814890496/l6dobyQ2_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 846,
+          "following_count": 617,
+          "like_count": 13149,
+          "listed_count": 0,
+          "media_count": 88,
+          "tweet_count": 2950
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-25T22:50:14.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "beacons.ai/vtsvieira",
+                "end": 23,
+                "expanded_url": "https://beacons.ai/vtsvieira",
+                "start": 0,
+                "url": "https://t.co/1ptSczg1c3"
+              }
+            ]
+          }
+        },
+        "id": "1849946540778848256",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121052541542695244",
+        "name": "vieira",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1849946540778848256/1789361761",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083400180120891392/2lyBHZ_j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3326,
+          "following_count": 34,
+          "like_count": 73,
+          "listed_count": 0,
+          "media_count": 26,
+          "tweet_count": 487
+        },
+        "url": "https://t.co/1ptSczg1c3",
+        "username": "vtsvieira",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

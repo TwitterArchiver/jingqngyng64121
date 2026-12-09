@@ -1,0 +1,288 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2108818162653523997",
+    "created_at": "2026-10-10T08:02:36.000Z",
+    "display_text_range": [
+      10,
+      14
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-10T09:02:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108830542452101389"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 9,
+          "id": "2104998556901994496",
+          "start": 0,
+          "username": "Yui17496"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108830542452101389",
+    "in_reply_to_user_id": "2104998556901994496",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108818162653523997",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Yui17496 笑死我了"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 942,
+        "media_key": "3_2108818145058357248",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUQG7hAaAAA7gsG.jpg",
+        "width": 960
+      },
+      {
+        "height": 1037,
+        "media_key": "3_2108818151505059840",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUQG75Ba4AA99-D.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1392,
+        "media_key": "3_2108818157247066112",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUQG8Oaa8AAkme5.jpg",
+        "width": 1196
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2108818162653523997",
+        "created_at": "2026-10-10T08:02:36.000Z",
+        "display_text_range": [
+          10,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T09:02:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108830542452101389"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2104998556901994496",
+              "start": 0,
+              "username": "Yui17496"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108830542452101389",
+        "in_reply_to_user_id": "2104998556901994496",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108818162653523997",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Yui17496 笑死我了"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108818145058357248",
+            "3_2108818151505059840",
+            "3_2108818157247066112"
+          ]
+        },
+        "author_id": "2104998556901994496",
+        "conversation_id": "2108818162653523997",
+        "created_at": "2026-10-10T07:13:24.000Z",
+        "display_text_range": [
+          0,
+          4
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T08:13:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108818162653523997"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qdSTaD0MS2",
+              "end": 28,
+              "expanded_url": "https://x.com/Yui17496/status/2108818162653523997/photo/1",
+              "media_key": "3_2108818145058357248",
+              "start": 5,
+              "url": "https://t.co/qdSTaD0MS2"
+            },
+            {
+              "display_url": "pic.x.com/qdSTaD0MS2",
+              "end": 28,
+              "expanded_url": "https://x.com/Yui17496/status/2108818162653523997/photo/1",
+              "media_key": "3_2108818151505059840",
+              "start": 5,
+              "url": "https://t.co/qdSTaD0MS2"
+            },
+            {
+              "display_url": "pic.x.com/qdSTaD0MS2",
+              "end": 28,
+              "expanded_url": "https://x.com/Yui17496/status/2108818162653523997/photo/1",
+              "media_key": "3_2108818157247066112",
+              "start": 5,
+              "url": "https://t.co/qdSTaD0MS2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108818162653523997",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2108818145058357248"
+          },
+          {
+            "media_key": "3_2108818151505059840"
+          },
+          {
+            "media_key": "3_2108818157247066112"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 26,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "好吓人😭 https://t.co/qdSTaD0MS2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2108830544381546903",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 774,
+          "following_count": 548,
+          "like_count": 10963,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 2487
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-29T18:16:54.000Z",
+        "description": "翻訳器対話/Sorry about the translator conversation\n交个朋友吗？\n友達になろうか？\nWant to be friends?\nMöchten wir Freunde werden?",
+        "id": "2104998556901994496",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2108829913801449921",
+        "name": "Yui",
+        "pinned_tweet_id": "2105002165395657051",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2104998556901994496/1790751459",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104999114870333440/s_cHVll-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 261,
+          "following_count": 302,
+          "like_count": 358,
+          "listed_count": 1,
+          "media_count": 46,
+          "tweet_count": 796
+        },
+        "url": "",
+        "username": "Yui17496",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

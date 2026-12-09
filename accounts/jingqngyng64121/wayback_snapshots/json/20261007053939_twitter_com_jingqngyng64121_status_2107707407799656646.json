@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2107707407799656646",
+    "created_at": "2026-10-07T05:39:39.000Z",
+    "display_text_range": [
+      0,
+      52
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-07T06:39:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107707407799656646"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1773119589062418432",
+          "start": 3,
+          "username": "Ed5JelrpAd93177"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107707407799656646",
+    "lang": "ko",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 11698
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107423161515970805",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Ed5JelrpAd93177: 누가 내 인생의 운전대를 나한테 맡긴거야\n난 면허가 없어"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2107707407799656646",
+        "created_at": "2026-10-07T05:39:39.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T06:39:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107707407799656646"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1773119589062418432",
+              "start": 3,
+              "username": "Ed5JelrpAd93177"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107707407799656646",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 11698
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107423161515970805",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Ed5JelrpAd93177: 누가 내 인생의 운전대를 나한테 맡긴거야\n난 면허가 없어"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1773119589062418432",
+        "conversation_id": "2107423161515970805",
+        "created_at": "2026-10-06T10:50:10.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T11:50:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107423161515970805"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2107423161515970805",
+        "lang": "ko",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1343,
+          "impression_count": 551971,
+          "like_count": 24771,
+          "quote_count": 756,
+          "reply_count": 10,
+          "retweet_count": 11698
+        },
+        "reply_settings": "everyone",
+        "text": "누가 내 인생의 운전대를 나한테 맡긴거야\n난 면허가 없어"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2107707407799656646",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 739,
+          "following_count": 530,
+          "like_count": 10507,
+          "listed_count": 0,
+          "media_count": 74,
+          "tweet_count": 2396
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-03-27T22:47:18.000Z",
+        "description": "부계: @haeju_2",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 12,
+                "start": 4,
+                "username": "haeju_2"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "instagram.com/haeju_.2/?utm_…",
+                "end": 23,
+                "expanded_url": "https://www.instagram.com/haeju_.2/?utm_source=ig_web_button_share_sheet",
+                "start": 0,
+                "url": "https://t.co/V3OnDbe2gj"
+              }
+            ]
+          }
+        },
+        "id": "1773119589062418432",
+        "is_identity_verified": false,
+        "location": "폐쇄병동",
+        "most_recent_tweet_id": "2107701879396606191",
+        "name": "해줘",
+        "pinned_tweet_id": "2062533651313914356",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1773119589062418432/1779642598",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2060725368802492416/_qkGu633_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3115,
+          "following_count": 233,
+          "like_count": 15711,
+          "listed_count": 5,
+          "media_count": 75,
+          "tweet_count": 628
+        },
+        "url": "https://t.co/V3OnDbe2gj",
+        "username": "Ed5JelrpAd93177",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

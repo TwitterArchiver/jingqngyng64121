@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1992506703678705664",
+    "conversation_id": "2109458437642006787",
+    "created_at": "2026-10-12T01:37:38.000Z",
+    "display_text_range": [
+      0,
+      1
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-12T02:37:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2109458437642006787"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/zqoxc/status/2…",
+          "end": 25,
+          "expanded_url": "https://twitter.com/zqoxc/status/2109263420612812889",
+          "start": 2,
+          "url": "https://t.co/BKf2q6ATIF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2109458437642006787",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2109263420612812889",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "接 https://t.co/BKf2q6ATIF"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2109263414648578048",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUWb5nfbIAA925t.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1992506703678705664",
+        "conversation_id": "2109458437642006787",
+        "created_at": "2026-10-12T01:37:38.000Z",
+        "display_text_range": [
+          0,
+          1
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-12T02:37:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109458437642006787"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/zqoxc/status/2…",
+              "end": 25,
+              "expanded_url": "https://twitter.com/zqoxc/status/2109263420612812889",
+              "start": 2,
+              "url": "https://t.co/BKf2q6ATIF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109458437642006787",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109263420612812889",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "接 https://t.co/BKf2q6ATIF"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2109263414648578048"
+          ]
+        },
+        "author_id": "2039753742711746560",
+        "conversation_id": "2109263420612812889",
+        "created_at": "2026-10-11T12:42:42.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T13:42:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109263420612812889"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pLGNBWayTq",
+              "end": 34,
+              "expanded_url": "https://x.com/zqoxc/status/2109263420612812889/photo/1",
+              "media_key": "3_2109263414648578048",
+              "start": 11,
+              "url": "https://t.co/pLGNBWayTq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2109263420612812889",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2109263414648578048"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 4506,
+          "like_count": 327,
+          "quote_count": 3,
+          "reply_count": 5,
+          "retweet_count": 9
+        },
+        "reply_settings": "everyone",
+        "text": "同級生がod始めて神 https://t.co/pLGNBWayTq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2109458437642006787",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 787,
+          "following_count": 562,
+          "like_count": 11238,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 2529
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-02T17:16:34.000Z",
+        "description": "メロそうな人をフォローしてTLを僕好みに変えてやる❗️\n〚♂￤09￤病み￤恋愛×￤愚痴のみ〛⁡",
+        "id": "2039753742711746560",
+        "is_identity_verified": false,
+        "location": "エンカとか×、いいね交換~dmぐらいが1番嬉しい",
+        "most_recent_tweet_id": "2109284541227786246",
+        "name": "^_ ̫ _^",
+        "pinned_tweet_id": "2107677436850983243",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2039753742711746560/1777386526",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107676806639996928/YvSsUId3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 151,
+          "following_count": 274,
+          "like_count": 708,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 39
+        },
+        "url": "",
+        "username": "zqoxc",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

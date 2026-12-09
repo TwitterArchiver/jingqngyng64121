@@ -1,0 +1,394 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2108082766235729920",
+        "3_2108082801987989504"
+      ],
+      "media_source_tweet_id": [
+        "2108082816345120914",
+        "2108082816345120914"
+      ]
+    },
+    "author_id": "1992506703678705664",
+    "conversation_id": "2108198329628905912",
+    "created_at": "2026-10-08T14:10:24.000Z",
+    "display_text_range": [
+      0,
+      91
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-08T15:10:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2108198329628905912"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 42,
+          "start": 32,
+          "tag": "国際レズビアンデー"
+        },
+        {
+          "end": 67,
+          "start": 43,
+          "tag": "InternationalLesbianDay"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 13,
+          "id": "879887364",
+          "start": 3,
+          "username": "lchannel_"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/6XLQSZqcX2",
+          "end": 91,
+          "expanded_url": "https://x.com/lchannel_/status/2108082816345120914/photo/1",
+          "media_key": "3_2108082766235729920",
+          "start": 68,
+          "url": "https://t.co/6XLQSZqcX2"
+        },
+        {
+          "display_url": "pic.x.com/6XLQSZqcX2",
+          "end": 91,
+          "expanded_url": "https://x.com/lchannel_/status/2108082816345120914/photo/1",
+          "media_key": "3_2108082801987989504",
+          "start": 68,
+          "url": "https://t.co/6XLQSZqcX2"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2108198329628905912",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "alt_text": "レズビアンデーのバナー",
+        "media_key": "3_2108082766235729920"
+      },
+      {
+        "alt_text": "レズビアンフラッグ",
+        "media_key": "3_2108082801987989504"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2018
+    },
+    "referenced_tweets": [
+      {
+        "id": "2108082816345120914",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @lchannel_: 10月8日は🩷レズビアン🧡の日\n\n#国際レズビアンデー\n#InternationalLesbianDay https://t.co/6XLQSZqcX2"
+  },
+  "includes": {
+    "media": [
+      {
+        "alt_text": "レズビアンデーのバナー",
+        "height": 1200,
+        "media_key": "3_2108082766235729920",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUFqG1aagAAZhrW.jpg",
+        "width": 1200
+      },
+      {
+        "alt_text": "レズビアンフラッグ",
+        "height": 382,
+        "media_key": "3_2108082801987989504",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HUFqI6masAA95nw.jpg",
+        "width": 680
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108082766235729920",
+            "3_2108082801987989504"
+          ],
+          "media_source_tweet_id": [
+            "2108082816345120914",
+            "2108082816345120914"
+          ]
+        },
+        "author_id": "1992506703678705664",
+        "conversation_id": "2108198329628905912",
+        "created_at": "2026-10-08T14:10:24.000Z",
+        "display_text_range": [
+          0,
+          91
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T15:10:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108198329628905912"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 42,
+              "start": 32,
+              "tag": "国際レズビアンデー"
+            },
+            {
+              "end": 67,
+              "start": 43,
+              "tag": "InternationalLesbianDay"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 13,
+              "id": "879887364",
+              "start": 3,
+              "username": "lchannel_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6XLQSZqcX2",
+              "end": 91,
+              "expanded_url": "https://x.com/lchannel_/status/2108082816345120914/photo/1",
+              "media_key": "3_2108082766235729920",
+              "start": 68,
+              "url": "https://t.co/6XLQSZqcX2"
+            },
+            {
+              "display_url": "pic.x.com/6XLQSZqcX2",
+              "end": 91,
+              "expanded_url": "https://x.com/lchannel_/status/2108082816345120914/photo/1",
+              "media_key": "3_2108082801987989504",
+              "start": 68,
+              "url": "https://t.co/6XLQSZqcX2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108198329628905912",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "alt_text": "レズビアンデーのバナー",
+            "media_key": "3_2108082766235729920"
+          },
+          {
+            "alt_text": "レズビアンフラッグ",
+            "media_key": "3_2108082801987989504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2018
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108082816345120914",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @lchannel_: 10月8日は🩷レズビアン🧡の日\n\n#国際レズビアンデー\n#InternationalLesbianDay https://t.co/6XLQSZqcX2"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2108082766235729920",
+            "3_2108082801987989504"
+          ]
+        },
+        "author_id": "879887364",
+        "conversation_id": "2108082816345120914",
+        "created_at": "2026-10-08T06:31:24.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T07:31:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108082816345120914"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 27,
+              "start": 17,
+              "tag": "国際レズビアンデー"
+            },
+            {
+              "end": 52,
+              "start": 28,
+              "tag": "InternationalLesbianDay"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6XLQSZqcX2",
+              "end": 76,
+              "expanded_url": "https://x.com/lchannel_/status/2108082816345120914/photo/1",
+              "media_key": "3_2108082766235729920",
+              "start": 53,
+              "url": "https://t.co/6XLQSZqcX2"
+            },
+            {
+              "display_url": "pic.x.com/6XLQSZqcX2",
+              "end": 76,
+              "expanded_url": "https://x.com/lchannel_/status/2108082816345120914/photo/1",
+              "media_key": "3_2108082801987989504",
+              "start": 53,
+              "url": "https://t.co/6XLQSZqcX2"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2108082816345120914",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "alt_text": "レズビアンデーのバナー",
+            "media_key": "3_2108082766235729920"
+          },
+          {
+            "alt_text": "レズビアンフラッグ",
+            "media_key": "3_2108082801987989504"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 377,
+          "impression_count": 186459,
+          "like_count": 7573,
+          "quote_count": 627,
+          "reply_count": 4,
+          "retweet_count": 2018
+        },
+        "reply_settings": "everyone",
+        "text": "10月8日は🩷レズビアン🧡の日\n\n#国際レズビアンデー\n#InternationalLesbianDay https://t.co/6XLQSZqcX2"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-11-23T08:13:29.000Z",
+        "description": "08｜爱评论爱点赞｜我o｜全包容｜bi｜清水推｜生活推｜精神病｜可以叫我阳｜✝️昇天✝️｜凉席猫爪别骂我",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/kawaiiyang",
+                "end": 23,
+                "expanded_url": "https://ngl.link/kawaiiyang",
+                "start": 0,
+                "url": "https://t.co/YBypjEJiNT"
+              }
+            ]
+          }
+        },
+        "id": "1992506703678705664",
+        "is_identity_verified": false,
+        "location": "距离你0.01km",
+        "most_recent_tweet_id": "2108198329628905912",
+        "name": "kawaii✝️",
+        "pinned_tweet_id": "2082495107966943510",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1992506703678705664/1767786895",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2041124868553609216/vxjMMYj3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 743,
+          "following_count": 537,
+          "like_count": 10715,
+          "listed_count": 0,
+          "media_count": 75,
+          "tweet_count": 2432
+        },
+        "url": "https://t.co/YBypjEJiNT",
+        "username": "jingqngyng64121",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-10-14T11:16:57.000Z",
+        "description": "LGBTQ+、フェミニズム周辺の話題をピックアップしてツイートします。国内／海外ニュース、新しいバーやイベント、アート、映画、エンタメ他。LGBT情報の収集が趣味の私から「今日はこれ読んでみて」というあなたへのご提案。Lネタ多め。芸能人著名人の敬称は略します。ツイ消し多々。L（彼女 she/her）🌈",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lchannel.net",
+                "end": 23,
+                "expanded_url": "https://lchannel.net/",
+                "start": 0,
+                "url": "https://t.co/JjSbTmzief"
+              }
+            ]
+          }
+        },
+        "id": "879887364",
+        "is_identity_verified": false,
+        "location": "Japan",
+        "most_recent_tweet_id": "2108191643782520926",
+        "name": "LChannel",
+        "pinned_tweet_id": "1975083277708112341",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/879887364/1551948483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1870760817509163008/gNSyZ7og_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22449,
+          "following_count": 439,
+          "like_count": 99758,
+          "listed_count": 194,
+          "media_count": 410,
+          "tweet_count": 65218
+        },
+        "url": "https://t.co/JjSbTmzief",
+        "username": "lchannel_",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
